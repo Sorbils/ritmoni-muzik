@@ -1,7 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:01:05+03:00",
+  "updated": "2026-12-30T17:22:18+03:00",
   "songs": [
+    {
+      "id": "akustik-001",
+      "title": "Tahta Sandalyede Bir Akşam",
+      "genre": "Akustik",
+      "mood": "sıcak, samimi",
+      "bpm": 88,
+      "durationSec": 191.3,
+      "sizeBytes": 4617403,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Balkonda tahta bir sandalye\nAkşam serinliğinde otururum orada\nGitarım kucağımda, birkaç akor\nGünün hikâyesini çalarım kendime\n\nTahta sandalyede bir akşam\nGitarımla baş başa kalırım\nTahta sandalyede bir akşam\nŞarkılar içimden usulca dökülür\n\nKarşı balkonda komşu çay içer\nSelam verir, ben de selam veririm\nBir şarkı çalarım, o dinler\nSonra gülümser, içeri girer\n\nTahta sandalyede bir akşam\nGitarımla baş başa kalırım\nTahta sandalyede bir akşam\nŞarkılar içimden usulca dökülür\n\nBasit şeyler mutlu eder insanı\nBir sandalye, bir gitar, bir akşam\n\nBir sandalye, bir gitar"
+    },
     {
       "id": "akustik-002",
       "title": "Gitarla Gelen Akşam",
@@ -269,6 +283,90 @@
       "lyrics": "Aynı şehirdeyiz ama çok uzağız\nSen öbür uçta, ben bu uçta yaşarım\nAynı gökyüzüne bakarız belki geceleri\nAma yollarımız hiç kesişmez artık\n\nŞehrin öbür ucunda bir yerde sen varsın\nBen burada seni düşünür, seni anarım\nŞehrin öbür ucunda, bir vapur, bir otobüs\nAma aramızdaki mesafe yollardan uzun\n\nBazen kalabalığın içinde seni görür gibi olurum\nKoşarım ardından, döner bakarım, başkasıdır\nSonra gülerim kendi hâlime, biraz da hüzünle\nİnsan sevdiğini her yerde arar işte\n\nŞehrin öbür ucunda bir yerde sen varsın\nBen burada seni düşünür, seni anarım\nŞehrin öbür ucunda, bir vapur, bir otobüs\nAma aramızdaki mesafe yollardan uzun\n\nBelki bir gün karşılaşırız bir durakta\nBelki o gün yeniden başlar her şey\n\nŞehrin öbür ucunda"
     },
     {
+      "id": "arabeskrap-001",
+      "title": "Kırık Kalpler Sokağı",
+      "genre": "Arabesk Rap",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 190.5,
+      "sizeBytes": 4599442,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bu sokakta herkesin bir yarası var\nKiminin annesi hasta, kiminin işi dar\nBen de aşka inandım, verdim kalbimi\nBir gün çekip gitti, aldı her şeyimi\nGece camda yağmur, radyoda eski bir şarkı\nBabamın plakları, eski ustaların acıları\nAnladım ki bu dert bize miras kalmış\nKalemim konuşur artık, kalbim susmuş\n\nKırık kalpler sokağı, burada yaşarız\nGözyaşını saklarız, yine de gülümseriz\nKırık kalpler sokağı, aşk bize uğramaz\nBir şarkı söyleriz, derdimizi kimse anlamaz\n\nFotoğrafın cüzdanda, hâlâ atamadım\nKendime söz verdim, yine tutamadım\nArkadaşlar der ki \"Unut gitsin artık\"\nUnutmak kolay mı, o benim ilk baharım\nMahallenin köşesi, bekledim saatlerce\nGelmedin, anladım, bitti bu hikâye\nAma bil ki burada bir kalp hâlâ atar\nSenin adını söyler her nefeste bir daha\n\nKırık kalpler sokağı, burada yaşarız\nGözyaşını saklarız, yine de gülümseriz\nKırık kalpler sokağı, aşk bize uğramaz\nBir şarkı söyleriz, derdimizi kimse anlamaz\n\nDerdimizi kimse anlamaz"
+    },
+    {
+      "id": "arabeskrap-002",
+      "title": "Anam Ağlamasın",
+      "genre": "Arabesk Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 189.0,
+      "sizeBytes": 4562083,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Küçükken sorardım \"Anne neden yorgunsun?\"\nGülerdi, derdi ki \"Sen büyü, mutlu ol\"\nEllerinde nasır, yüzünde çizgiler\nBir ömür verdi bize, istemedi bir şey\nŞimdi büyüdüm, uzaktayım evden\nTelefonda sesi titrer, saklar benden\n\"İyiyim oğlum\" der, bilirim değil\nBu şarkı ona, bu satırlar onun için\n\nAnam ağlamasın, ben ağlarım yerine\nBütün dertler gelsin, bana gelsin, ona değil\nAnam ağlamasın, yüzü hep gülsün\nOnun duası olsun, gerisi hep sürsün\n\nBayramda öptüm elini, kokusu aynı\nMutfağında çorba, sofrası hep dolu\nBir gün zengin olursam, ilk ona ev alacağım\nBahçesinde çiçek, penceresinde güneş\nHayat sert vursa da ayaktayım hâlâ\nÇünkü arkamda o var, kalkanım, sığınağım\nAnneler ölmesin, eksilmesin dünyadan\nOnlarsız bu hayat kalır yarım, karanlık\n\nAnam ağlamasın, ben ağlarım yerine\nBütün dertler gelsin, bana gelsin, ona değil\nAnam ağlamasın, yüzü hep gülsün\nOnun duası olsun, gerisi hep sürsün\n\nAnam ağlamasın"
+    },
+    {
+      "id": "arabeskrap-003",
+      "title": "Son Mektup",
+      "genre": "Arabesk Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 191.8,
+      "sizeBytes": 4627528,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabeskrap-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bu son mektubum sana, okursan eğer\nKalbimi döktüm kâğıda, her satırı bir değer\nYıllarca bekledim, dönersin diye\nKapıyı hiç kilitlemedim, ışık hep yandı gece\nSen yeni bir hayat kurmuşsun, duydum\nBen eski bir odada, eski bir şarkıda kaldım\nKızgın değilim, sadece yorgunum\nBu son kez yazıyorum, sonra susacağım\n\nSon mektup bu, cevap bekleme\nGözyaşım mürekkep oldu, düştü kâğıda\nSon mektup bu, unut istersen\nBen unutmam seni, bu kalp hep yarım\n\nHatırlar mısın ilk tanıştığımız günü\nVapurda simit, martılar, senin gülüşün\nSöz vermiştik, bir ömür beraber\nKader başka yazdı, ne yaparsın, kader\nŞimdi kalemi bırakıyorum masaya\nPencereden bakıyorum karanlık sokağa\nMutlu ol, dileğim bu, son dileğim\nBelki başka bir hayatta yine karşılaşırız\n\nSon mektup bu, cevap bekleme\nGözyaşım mürekkep oldu, düştü kâğıda\nSon mektup bu, unut istersen\nBen unutmam seni, bu kalp hep yarım\n\nBu kalp hep yarım"
+    },
+    {
+      "id": "dertlirap-001",
+      "title": "Yorgun Gözler",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.2,
+      "sizeBytes": 4662161,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gece üçte yine uyanığım\nTavana bakıp seni düşünüyorum\nTelefonda eski mesajlar\nOkudukça biraz daha yanıyorum\nSöz vermiştin, \"Hep yanındayım\"\nŞimdi başka şehirde başka biriyle\nBen burada aynı odada\nAynı şarkı, aynı keder, aynı gece\n\nYorgun gözler, uykusuz geceler\nSen gittin ya, susar bütün şehirler\nYorgun gözler, dolar her sabah\nSensiz bu hayat bana ağır gelir, ah\n\nArkadaşlar der ki \"Toparlan artık\"\nGülümsüyorum, içim yanık\nKimse görmez bu kalbin yarasını\nRap'e döküyorum, başka çarem yok ki\nYağmur yağar camıma usul usul\nHer damla bir anı, her anı bir suç\nSevdim diye mi cezalandım böyle\nSöyle bana, bu yalnızlık ne kadar sürecek\n\nYorgun gözler, uykusuz geceler\nSen gittin ya, susar bütün şehirler\nYorgun gözler, dolar her sabah\nSensiz bu hayat bana ağır gelir, ah\n\nSensiz bu hayat ağır gelir"
+    },
+    {
+      "id": "dertlirap-002",
+      "title": "Kalbim Paramparça",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.1,
+      "sizeBytes": 4661546,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir sabah kalktım, yanımda yoktun\nMasada bir not, iki satır, soğuk\n\"Beni arama\" yazmışsın\nKalbimi bırakmışsın kapının önünde, kırık\nSevdim seni her şeyimle\nKendimi unuttum senin gülüşünle\nŞimdi aynada bir yabancı\nGözlerinin altında senin yokluğun\n\nKalbim paramparça, toplayamam\nHer parçasında sen varsın, atamam\nKalbim paramparça, sensiz yaşayamam\nGitmeyi bildin de dönmeyi bilmedin\n\nHatırlar mısın sahil yolunu\nEllerimiz birbirine sarılı\nŞimdi o yolda tek başıma\nMartılar bile soruyor seni bana\nArıyorum, telefon kapalı\nYazıyorum, mesajlar iletilmedi\nBelki de böylesi daha iyi\nAma bu kalp anlamıyor, inatçı\n\nKalbim paramparça, toplayamam\nHer parçasında sen varsın, atamam\nKalbim paramparça, sensiz yaşayamam\nGitmeyi bildin de dönmeyi bilmedin\n\nDönmeyi bilmedin"
+    },
+    {
+      "id": "dertlirap-003",
+      "title": "Sigara Dumanı",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 191.5,
+      "sizeBytes": 4620000,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Balkonda tek başıma, şehir ışıkları\nDumanla beraber uçar hatıraları\nBir zamanlar burada sen de vardın\nBaşını omzuma koyar, gülerdin\nŞimdi sandalyen boş, çayın soğuk\nKalbimde bir sızı, adı yokluk\nHerkes uyurken ben uyanığım\nSanki sen gelecekmişsin gibi bakıyorum yola\n\nSigara dumanı gibi geçtin hayatımdan\nKokun kaldı sadece, bir de yaran\nSigara dumanı, savrulur rüzgâra\nSen de öyle gittin, döner misin bir daha\n\nAnnem sorar \"Oğlum neyin var?\"\nDiyemem ki anne, içim kan ağlar\nBabam bilir aslında, susar\nBir bakışıyla anlar, omzuma vurur\nYıllar geçecek, biliyorum\nUnutacağım belki, belki unutamayacağım\nAma bu gece değil, bu gece senin\nSon bir kez daha seni anıyorum\n\nSigara dumanı gibi geçtin hayatımdan\nKokun kaldı sadece, bir de yaran\nSigara dumanı, savrulur rüzgâra\nSen de öyle gittin, döner misin bir daha\n\nDöner misin bir daha"
+    },
+    {
       "id": "halay-001",
       "title": "Düğün Avlusu Şen Olsun",
       "genre": "Halay",
@@ -283,6 +381,20 @@
       "lyrics": "Davul vurdu, zurna çaldı, avlu doldu\nDüğün başladı, herkes halaya durdu\nGelin geldi, damat geldi, alkışlar yükseldi\nKöyün gençleri el ele tutuştu\n\nHaydi halaya, haydi oyuna\nDüğün avlusu şen olsun bugün\nHaydi halaya, haydi oyuna\nDavul zurna çalsın, oynasın bütün köy\n\nHalay başı mendil sallar, adımlar uyumlu\nBir sağa, bir sola, ritim hiç bozulmaz\nYaşlılar kenarda izler, gülümser\nÇocuklar araya karışır, onlar da oynar\n\nHaydi halaya, haydi oyuna\nDüğün avlusu şen olsun bugün\nHaydi halaya, haydi oyuna\nDavul zurna çalsın, oynasın bütün köy\n\nZurna coşar, davul hızlanır\nHalay uzar, gece yarısına kadar\n\nOynasın bütün köy!"
     },
     {
+      "id": "halay-002",
+      "title": "Mendil Salla Halay Başı",
+      "genre": "Halay",
+      "mood": "hareketli, neşeli",
+      "bpm": 124,
+      "durationSec": 193.6,
+      "sizeBytes": 4672655,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Halay başı öne çıktı, mendili elinde\nSalladı mendili, herkes uydu ritme\nAyaklar yere vurur, omuzlar sallanır\nHalay uzar gider, meydan canlanır\n\nMendil salla halay başı, salla durmadan\nBiz de seninle oynarız hiç yorulmadan\nMendil salla halay başı, coşsun meydan\nDavul vursun, zurna çalsın, gülsün her yan\n\nBir adım ileri, iki adım yana\nHalayın düzeni hiç şaşmaz asla\nEl ele, omuz omuza, birlikte\nBu oyunda herkes kardeş gibi\n\nMendil salla halay başı, salla durmadan\nBiz de seninle oynarız hiç yorulmadan\nMendil salla halay başı, coşsun meydan\nDavul vursun, zurna çalsın, gülsün her yan\n\nCoşsun meydan!"
+    },
+    {
       "id": "halay-003",
       "title": "Davul Zurna Meydana Geldi",
       "genre": "Halay",
@@ -295,6 +407,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Uzaktan duyuldu davulun sesi\nÇocuklar koştu, haber verdi herkese\nDavulcu geldi, zurnacı yanında\nMeydan bir anda doldu insanlarla\n\nDavul zurna meydana geldi\nOyun havası başladı, herkes güldü\nDavul zurna meydana geldi\nHaydi kalk, sen de katıl halaya\n\nEsnaf dükkânından çıktı, izledi\nTeyzeler pencereden mendil salladı\nGençler halka oldu, başladı oyun\nMeydan şenlendi, unutuldu yorgunluk\n\nDavul zurna meydana geldi\nOyun havası başladı, herkes güldü\nDavul zurna meydana geldi\nHaydi kalk, sen de katıl halaya\n\nVur davulcu, üfle zurnacı\nBu neşe hiç bitmesin\n\nHaydi kalk, katıl halaya!"
+    },
+    {
+      "id": "halay-004",
+      "title": "Köy Meydanında Bayram",
+      "genre": "Halay",
+      "mood": "bayram neşesi, sıcak",
+      "bpm": 118,
+      "durationSec": 194.2,
+      "sizeBytes": 4688551,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bayram sabahı köy meydanı süslendi\nÇocuklar yeni giysileriyle koştu\nBüyükler toplandı, hâl hatır soruldu\nSonra davul çaldı, bayram şenlendi\n\nKöy meydanında bayram var bugün\nEl ele tutuştuk, halaya durduk\nKöy meydanında bayram var bugün\nKüsler barıştı, gönüller bir oldu\n\nŞekerler dağıtıldı, kolonyalar döküldü\nSofralar kuruldu, herkes payını aldı\nAkşam olunca yine başladı halay\nBayram neşesi sardı bütün köyü\n\nKöy meydanında bayram var bugün\nEl ele tutuştuk, halaya durduk\nKöy meydanında bayram var bugün\nKüsler barıştı, gönüller bir oldu\n\nGönüller bir oldu"
     },
     {
       "id": "halay-005",
@@ -589,6 +715,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Akşam olunca değişir bu şehrin yüzü\nVitrinler parlar, caddeler giyer ışığı\nKöprüden geçerim, altımda akar sular\nKalbimde bir heyecan, cebimde planlar\n\nKalabalık içinde bir ritim duyarım\nAdımlarımı ona göre ayarlarım\n\nŞehrin ışıkları yanınca başlar gece\nHer köşede bir hikâye, her yüzde bir heves\nŞehrin ışıkları yanınca dans eder sokak\nGel benimle, bu gece bizim olacak\n\nMeydanda müzisyenler çalar eski bir ezgi\nÇocuklar koşar, simitçi bağırır keyifle\nYorgunluk kalır geride, iş biter, gün döner\nBu şehir geceleri yeniden doğar\n\nŞehrin ışıkları yanınca başlar gece\nHer köşede bir hikâye, her yüzde bir heves\nŞehrin ışıkları yanınca dans eder sokak\nGel benimle, bu gece bizim olacak\n\nIşıklar sönse de içimde kalır\nBu şehrin ritmi hiç susmaz\n\nYanar ışıklar, başlar gece"
+    },
+    {
+      "id": "pop-003",
+      "title": "Yaz Defterine Yaz",
+      "genre": "Pop",
+      "mood": "özgür, yaz neşesi",
+      "bpm": 112,
+      "durationSec": 191.8,
+      "sizeBytes": 4625957,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir defter aldım, kapağı gök mavisi\nİçine yazdım denizin bütün sesini\nKumda bıraktığımız izleri sildi dalga\nAma aklımda kaldı o uzun yaz akşamı\n\nGüneş batarken zaman yavaşlar\nHer an bir hatıra olur, saklanır\n\nYaz defterine yaz, unutma bu günü\nTuzlu rüzgârı, kahkahayı, gün batımını\nYaz defterine yaz, kalsın sayfalarda\nBir yaz daha geçse de silinmez hatıra\n\nBisikletle indik sahil yolundan\nDondurma eridi elimizde, güldük buna\nAkşam serinliğinde oturduk iskelede\nYıldızlar tek tek çıktı gökyüzüne\n\nYaz defterine yaz, unutma bu günü\nTuzlu rüzgârı, kahkahayı, gün batımını\nYaz defterine yaz, kalsın sayfalarda\nBir yaz daha geçse de silinmez hatıra\n\nYaz defterine yaz, unutma"
     },
     {
       "id": "pop-004",
@@ -899,6 +1039,20 @@
       "lyrics": "Acele etme, zamanımız var\nOtur yanıma, anlat bana gününü\nDışarıda hayat hızlı akıyor\nAma burada, seninle, her şey yavaş\n\nSevgi aceleye gelmez\nSabırla büyür, güzelleşir\n\nYavaşça sev beni, usul usul\nHer anın tadını çıkaralım birlikte\nYavaşça sev beni, acele etmeden\nKalbim seni beklemeyi bilir\n\nBir çay demleyelim, karşılıklı içelim\nPencereden yağmuru izleyelim\nKonuşmasak da olur, susmak da güzel\nYeter ki yanımda ol sen\n\nYavaşça sev beni, usul usul\nHer anın tadını çıkaralım birlikte\nYavaşça sev beni, acele etmeden\nKalbim seni beklemeyi bilir\n\nYavaşça, usul usul"
     },
     {
+      "id": "slow-005",
+      "title": "Kış Akşamında İkimiz",
+      "genre": "Slow",
+      "mood": "huzurlu, sıcak",
+      "bpm": 70,
+      "durationSec": 190.0,
+      "sizeBytes": 4585980,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dışarıda kar, içeride soba\nPencerede buğu, camda desenler\nSen kitap okursun, ben sana bakarım\nKış akşamı böyle güzel geçer\n\nDünya dışarıda soğuk olabilir\nAma bu evde sıcaklık var\n\nKış akşamında ikimiz\nBir battaniye, iki fincan çay\nKış akşamında ikimiz\nMutluluk dediğin bu kadar sade\n\nRadyoda hafif bir müzik çalar\nKedimiz kıvrılmış sobanın yanında\nSen başını kaldırır, gülümsersin\nBen de gülümserim sana\n\nKış akşamında ikimiz\nBir battaniye, iki fincan çay\nKış akşamında ikimiz\nMutluluk dediğin bu kadar sade\n\nKar yağmaya devam etsin\nBiz burada birlikteyiz\n\nİkimiz, birlikteyiz"
+    },
+    {
       "id": "slow-006",
       "title": "Sana Sakladığım Şarkı",
       "genre": "Slow",
@@ -939,6 +1093,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Uzun bir kış geçirdim, içim üşüdü\nSonra sen geldin, her şey değişti\nAğaçlar çiçek açtı, kuşlar döndü\nSanki bahar seninle geldi şehre\n\nSen gülünce güneş açar\nSen konuşunca içim ısınır\n\nSeninle gelen bahar içimde\nÇiçekler açar kalbimde yeniden\nSeninle gelen bahar, hoş geldin\nHayat seninle daha renkli\n\nParkta yürüdük, erik ağaçları altında\nBeyaz çiçekler döküldü saçlarına\nSen güldün, topladın birini\nTaktın yakama, hatıra olsun diye\n\nSeninle gelen bahar içimde\nÇiçekler açar kalbimde yeniden\nSeninle gelen bahar, hoş geldin\nHayat seninle daha renkli\n\nMevsimler geçer, yıllar geçer\nAma seninle her gün bahar\n\nSeninle her gün bahar"
+    },
+    {
+      "id": "slow-009",
+      "title": "Kalbim Sana Emanet",
+      "genre": "Slow",
+      "mood": "sadık, romantik",
+      "bpm": 66,
+      "durationSec": 193.6,
+      "sizeBytes": 4673343,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sana güveniyorum, biliyorum bunu\nKalbimi verdim sana, korkmadan\nSen de bana verdin kendi kalbini\nBirbirimize emanet olduk\n\nSevgi güvenle büyür\nGüven sevgiyle güçlenir\n\nKalbim sana emanet, iyi bak ona\nO seninle huzur buldu, seninle güldü\nKalbim sana emanet, seninki de bana\nBirbirimizi koruyalım ömür boyu\n\nZor günler olur, bilirim\nAma birlikte aşarız hepsini\nElimi tuttuğun sürece\nHiçbir şey korkutamaz beni\n\nKalbim sana emanet, iyi bak ona\nO seninle huzur buldu, seninle güldü\nKalbim sana emanet, seninki de bana\nBirbirimizi koruyalım ömür boyu\n\nÖmür boyu, birlikte"
     },
     {
       "id": "slow-010",
@@ -1053,6 +1221,34 @@
       "lyrics": "Dağların ardında bir köy var, benim köyüm\nEvleri taştan, damları düz, bacası tüter\nSabah horoz sesiyle uyanır, akşam sessizleşir\nOrada doğdum, orada büyüdüm, orası benim yerim\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nDedem anlatırdı eski günleri, ocağın başında\nKış geceleri uzun olurdu, masallar bitmezdi\nNinem sacda gözleme yapardı, kokusu yayılırdı\nO günleri düşündükçe içim bir hoş olur\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nOrası benim yerim"
     },
     {
+      "id": "turku-007",
+      "title": "Bağbozumu Türküsü",
+      "genre": "Türkü",
+      "mood": "sıcak, şenlikli",
+      "bpm": 104,
+      "durationSec": 194.7,
+      "sizeBytes": 4699280,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sonbahar geldi, üzümler oldu bağda\nSalkımlar sarkar asmadan, ballı gibi tatlı\nSepetler doldu, kızlar türkü söyler\nBağbozumu vakti geldi, herkes bağa gider\n\nBağbozumu geldi, bağlar şenlendi\nÜzümler toplandı, pekmez kaynadı\nBağbozumu geldi, sofralar kuruldu\nPaylaştıkça çoğaldı bağın bereketi\n\nKazanlar kuruldu, pekmez kaynar ağır ağır\nÇocuklar ceviz kırar, yaşlılar sohbet eder\nAkşam serinliğinde otururuz bağ evinde\nBir dilim ekmek, bir tas pekmez, yeter bize\n\nBağbozumu geldi, bağlar şenlendi\nÜzümler toplandı, pekmez kaynadı\nBağbozumu geldi, sofralar kuruldu\nPaylaştıkça çoğaldı bağın bereketi\n\nKabak kemane çalar, darbuka eşlik eder\nBağın içinde türküler yankılanır\n\nBağın bereketi"
+    },
+    {
+      "id": "turku-008",
+      "title": "Turnalar Geçerken",
+      "genre": "Türkü",
+      "mood": "özlemli, umutlu",
+      "bpm": 84,
+      "durationSec": 194.3,
+      "sizeBytes": 4688061,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Turnalar geçer gökyüzünden, sıra sıra dizilmiş\nKanatları selam verir, sılaya doğru gider\nBir haber sorayım dedim, kondular mı köyüme\nTurnalar uçtu gitti, cevap vermedi bana\n\nTurnalar geçerken gökyüzünden\nSelam götürün benden sılaya\nTurnalar geçerken bahar gelir\nUmudum da sizinle uçar gider\n\nHer bahar gelirler, her güz giderler\nYolları uzun, kanatları yorulmaz\nBen de onlar gibi bir gün yola düşerim\nSılamın toprağına yeniden basarım\n\nTurnalar geçerken gökyüzünden\nSelam götürün benden sılaya\nTurnalar geçerken bahar gelir\nUmudum da sizinle uçar gider\n\nSelam götürün sılaya"
+    },
+    {
       "id": "turku-009",
       "title": "Anamın Ocağı",
       "genre": "Türkü",
@@ -1067,6 +1263,20 @@
       "lyrics": "Anamın ocağı tüter her sabah erkenden\nSacın üstünde gözleme, çaydanlıkta dem\nKapıdan girince sarılır, öper yanaklarımdan\nYorgunluğum geçer, içim ısınır birden\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nGeceleri masal anlatırdı, saçımı okşardı\nHasta olsam başımda beklerdi sabaha kadar\nŞimdi ben büyüdüm, o biraz yaşlandı\nAma ocağı hâlâ aynı sıcaklıkta yanar\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nSıcak yuvam benim"
     },
     {
+      "id": "turku-010",
+      "title": "Kervan Geçer Ovadan",
+      "genre": "Türkü",
+      "mood": "yolculuk, hikâye",
+      "bpm": 96,
+      "durationSec": 194.4,
+      "sizeBytes": 4691831,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kervan geçer ovadan, çan sesleri uzaktan\nDeveler ağır ağır yürür, yolcular yorgun\nBir handa mola verir, ateş yakar akşamdan\nYıldızların altında anlatılır hikâyeler\n\nKervan geçer ovadan, yol uzun, menzil uzak\nHer yolcunun içinde bir umut, bir merak\nKervan geçer ovadan, tozu kalır havada\nGiden gider, kalan bekler yol kenarında\n\nSabah olur, kervan yine düşer yola\nGüneş doğar ovanın ucundan usulca\nKimisi ticarete gider, kimisi sılaya\nHerkesin bir derdi, herkesin bir yolu var\n\nKervan geçer ovadan, yol uzun, menzil uzak\nHer yolcunun içinde bir umut, bir merak\nKervan geçer ovadan, tozu kalır havada\nGiden gider, kalan bekler yol kenarında\n\nMey çalar hancı, gece derinleşir\nYolcular dinler, dalar düşüncelere\n\nYol uzun, menzil uzak"
+    },
+    {
       "id": "turku-011",
       "title": "Yar Gitti Ben Kaldım",
       "genre": "Türkü",
@@ -1079,6 +1289,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Aman aman, yar gitti ben kaldım\n\nYar gitti ben kaldım bu viran evde\nOcağım söndü, kalmadı bir kor\nDağlara sordum, dağlar da sustu\nGönlümün yarası her gün daha zor\n\nAğlama gözlerim, ağlama yeter\nGidenin ardından ağlamak neye yarar\nYar gitti ben kaldım, kaldım bir başıma\nBu dert beni bir gün mezara koyar\n\nÇeşme başında bekledim seni\nTestimi doldurdum, döndüm boş elle\nHerkes yarini almış götürür\nBenim yarim kaldı gurbet ellerde\n\nAğlama gözlerim, ağlama yeter\nGidenin ardından ağlamak neye yarar\nYar gitti ben kaldım, kaldım bir başıma\nBu dert beni bir gün mezara koyar\n\nAman yar, aman"
+    },
+    {
+      "id": "turku-012",
+      "title": "Kara Toprak Bilir Derdimi",
+      "genre": "Türkü",
+      "mood": "melancholic minor",
+      "bpm": 70,
+      "durationSec": 194.0,
+      "sizeBytes": 4683252,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-012.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-012.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kimseye diyemem içimdeki yarayı\nKara toprak bilir, bir de ben bilirim\nGündüz gülerim de el âlem görsün\nGece olunca yanar, inlerim\n\nKara toprak bilir derdimi\nKimseler anlamaz hâlimi\nBir ömür taşıdım bu yükü\nKara toprak alsın gamımı\n\nAnam der ki \"Oğul, neden solgunsun?\"\nDiyemem ki ana, yüreğim yanık\nBabamın türküsü dilimde kaldı\nBen de onun gibi oldum yaralı\n\nKara toprak bilir derdimi\nKimseler anlamaz hâlimi\nBir ömür taşıdım bu yükü\nKara toprak alsın gamımı\n\nKara toprak alsın gamımı"
     }
   ]
 }
