@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:30:11+03:00",
+  "updated": "2026-12-30T18:35:40+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -715,6 +715,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Kitabın arasından düştü bir fotoğraf\nİkimiz, deniz kenarında, yaz günü\nArkasına bir şey yazmışsın\n\"Sonsuza kadar\" yazmışsın, tarih atmışsın\nO yaz sonsuza kadar sürecek sandık\nKumda yürüdük, gün batımını izledik\nŞimdi o fotoğrafa bakıyorum\nArkasındaki yazı yalan oldu\n\nEski fotoğrafın arkası\nBir söz, bir tarih, bir yalan\nEski fotoğrafın arkası\nSonsuza kadar sürmedi, bitti\n\nYırtmak istedim, yapamadım\nÇekmecede sakladım, yine çıkardım\nBazı şeyler atılmaz, biliyorum\nBazı anılar kalır, acıtsa da\nBelki bir gün gülerim bakınca\n\"Ne güzel günlerdi\" derim belki\nAma şimdilik her bakışta\nO yazı içimi yakıyor\n\nEski fotoğrafın arkası\nBir söz, bir tarih, bir yalan\nEski fotoğrafın arkası\nSonsuza kadar sürmedi, bitti\n\nSonsuza kadar sürmedi"
+    },
+    {
+      "id": "dertlirap-023",
+      "title": "Boş Cüzdan Boş Kalp",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.2,
+      "sizeBytes": 4673644,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-023.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-023.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Cüzdanım boş, kalbim de boş\nİkisi de aynı anda tükendi\nSevdiğim kız \"Olmaz\" dedi\n\"Geleceğin yok\" dedi, gitti\nHaklı mıydı, bilmiyorum\nAma çalıştım, çok çalıştım\nİki iş, üç iş, yine yetmedi\nBu düzende sevmek bile lüks\n\nBoş cüzdan, boş kalp\nİkisi de ağır, ikisi de dert\nBoş cüzdan, boş kalp\nHangisi daha çok acıtır, bilmem\n\nBabam da böyle yaşadı, hatırlarım\nParası yoktu ama onuru vardı\nŞimdi ben de aynı yoldayım\nCebim boş ama başım dik\nBir gün dolar belki bu cüzdan\nAma o kalp dolar mı, bilmem\nGiden geri gelmez, biliyorum\nYine de çalışırım, yine de yaşarım\n\nBoş cüzdan, boş kalp\nİkisi de ağır, ikisi de dert\nBoş cüzdan, boş kalp\nHangisi daha çok acıtır, bilmem\n\nBaşım dik, yine de"
+    },
+    {
+      "id": "dertlirap-024",
+      "title": "Yağmurda Yürüdüm",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 194.2,
+      "sizeBytes": 4698393,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-024.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-024.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yağmurda yürüdüm saatlerce\nŞemsiyem yoktu, umurumda değildi\nIslanmak iyi geldi, sakladı yüzümü\nGözyaşlarım yağmura karıştı\nSeninle yürüdüğümüz sokaklar\nHer biri bir anı, her biri bir yara\nŞu kafede oturmuştuk ilk kez\nŞimdi camında başka bir çift gülüyor\n\nYağmurda yürüdüm, seni düşündüm\nHer damlada biraz daha üşüdüm\nYağmurda yürüdüm, eve varmadım\nÇünkü ev dediğim yerde sen yoktun\n\nBir saçak altına sığındım biraz\nTelefonuma baktım, arayan yok\nEskiden sen arardın böyle havalarda\n\"Islanma\" derdin, \"Şemsiye al\" derdin\nŞimdi kimse sormuyor ıslanıp ıslanmadığımı\nKimse merak etmiyor nerede olduğumu\nYağmur dindi, ben yürümeye devam ettim\nBelki bir gün diner içimdeki bu yağmur da\n\nYağmurda yürüdüm, seni düşündüm\nHer damlada biraz daha üşüdüm\nYağmurda yürüdüm, eve varmadım\nÇünkü ev dediğim yerde sen yoktun\n\nEv dediğim yerde sen yoktun"
+    },
+    {
+      "id": "dertlirap-025",
+      "title": "Anneme Söylemeyin",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 193.5,
+      "sizeBytes": 4682081,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-025.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-025.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Hastanedeyim, koridorda bekliyorum\nDoktor içeride, kapı kapalı\nKardeşim aradı, \"Nasıl?\" dedi\n\"İyi\" dedim, \"Anneme söylemeyin\"\nKalbim sıkışıyor, nefesim dar\nAma annem duymasın, üzülmesin\nO zaten çok çekti bu hayatta\nBir de benim derdimi taşımasın\n\nAnneme söylemeyin\nBen iyiyim, merak etmesin\nAnneme söylemeyin\nAğlamasın yine benim için\n\nÇocukken düşsem saklardım yaramı\n\"Bir şey yok\" derdim, gülümserdim\nŞimdi de öyle, değişmedi\nAnnemin gözyaşına dayanamam\nDoktor çıktı, yüzü ciddi\n\"Biraz zaman\" dedi, \"Sabır\"\nTamam, sabrederim, alışkınım\nYeter ki annem bilmesin\n\nAnneme söylemeyin\nBen iyiyim, merak etmesin\nAnneme söylemeyin\nAğlamasın yine benim için\n\nAnnem bilmesin"
     },
     {
       "id": "halay-001",
