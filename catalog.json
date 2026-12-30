@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:44:37+03:00",
+  "updated": "2026-12-30T16:46:20+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -827,6 +827,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Sabah beşte kalkar fırıncı, yakar ateşi\nElleri hamurda, yüzünde alın teri\nSıcak ekmek kokusu yayılır sokağa\nEmeğin kokusu bu, bilir herkes mahallede\nBen de çalışırım, alın terimle kazanırım\nKimsenin hakkına göz dikmem, paylaşırım\n\nEkmek kavgası değil, ekmek payı bu\nBirlikte çalışınca bereketli olur sofra\nEkmek kavgası değil, ekmek payı bu\nEmek veren herkes hak eder mutluluğu\n\nPazarda manav, tezgahta taze domates\nBalıkçı sabah döner denizden, teknesi dolu\nTerzi diker sabırla, öğretmen anlatır\nHerkes bir iş yapar, herkes değer katar\nBen de katarım payımı, küçük olsa bile\nBirlikte olunca büyür her emek\n\nEkmek kavgası değil, ekmek payı bu\nBirlikte çalışınca bereketli olur sofra\nEkmek kavgası değil, ekmek payı bu\nEmek veren herkes hak eder mutluluğu\n\nAlın teriyle kazanılır, emek değerlidir\nPaylaşınca çoğalır, biliriz bunu\n\nEmek veren hak eder"
+    },
+    {
+      "id": "slow-001",
+      "title": "Bir Fincan Kahve Kadar",
+      "genre": "Slow",
+      "mood": "romantik, sıcak",
+      "bpm": 68,
+      "durationSec": 194.0,
+      "sizeBytes": 4684281,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabahları seninle içtiğim kahve\nGünün en güzel anıydı benim için\nSen karşımda oturur, gülümserdin\nDünya o anda dururdu sanki\n\nKüçük şeylerdi bizi mutlu eden\nBir bakış, bir söz, bir fincan kahve\n\nBir fincan kahve kadar sıcak sevgin\nİçimi ısıtır, kalbimi sarar\nBir fincan kahve kadar sade ama derin\nSeninle her sabah yeniden başlar\n\nŞimdi kahvemi yalnız içiyorum bazen\nAma fincanın karşısında senin yerin\nGözlerimi kapatınca görürüm seni\nO gülümsemen hiç silinmez aklımdan\n\nBir fincan kahve kadar sıcak sevgin\nİçimi ısıtır, kalbimi sarar\nBir fincan kahve kadar sade ama derin\nSeninle her sabah yeniden başlar\n\nBir gün yine karşımda oturursun\nKahvemiz soğur ama sohbet bitmez\n\nSeninle her sabah"
+    },
+    {
+      "id": "slow-002",
+      "title": "Ay Işığında Yürüdük",
+      "genre": "Slow",
+      "mood": "romantik, dingin",
+      "bpm": 72,
+      "durationSec": 191.8,
+      "sizeBytes": 4629178,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gece sessizdi, sokaklar boştu\nAy ışığı yolumuzu aydınlattı\nEl ele yürüdük sahil boyunca\nDalgaların sesi eşlik etti bize\n\nZaman yavaşladı o gece\nSadece sen vardın, sadece biz\n\nAy ışığında yürüdük seninle\nGölgelerimiz yan yana uzandı\nAy ışığında yürüdük seninle\nO gece kalbimde hep saklı kaldı\n\nBir bankta oturduk, denize baktık\nSen başını omzuma yasladın\nHiç konuşmadık, gerek yoktu\nSessizlik bile güzeldi seninle\n\nAy ışığında yürüdük seninle\nGölgelerimiz yan yana uzandı\nAy ışığında yürüdük seninle\nO gece kalbimde hep saklı kaldı\n\nO gece hep saklı kaldı"
+    },
+    {
+      "id": "slow-003",
+      "title": "Ellerin Sıcacık",
+      "genre": "Slow",
+      "mood": "romantik, iç ısıtan",
+      "bpm": 66,
+      "durationSec": 193.9,
+      "sizeBytes": 4675810,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kış günü dışarıda kar yağıyordu\nSen ellerimi tuttun, ısıttın\nO an anladım, üşümek ne demek bilmem\nSen yanımda olduğun sürece\n\nSen de benim ellerimi tutardın\nSoğuk günlerde cebine koyardın\nBirlikte yürürdük kar altında\nAyak izlerimiz yan yana kalırdı\n\nEllerin sıcacık, kalbim sıcacık\nSeninle kış bile bahar gibi\nEllerin sıcacık, bırakma hiç\nBu sıcaklık ömrümce sürsün\n\nKar yağar, yıllar geçer\nAma ellerimiz hiç ayrılmaz\n\nEllerin sıcacık, kalbim sıcacık\nSeninle kış bile bahar gibi\nEllerin sıcacık, bırakma hiç\nBu sıcaklık ömrümce sürsün\n\nBırakma hiç"
     }
   ]
 }
