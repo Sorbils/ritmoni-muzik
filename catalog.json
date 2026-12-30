@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:47:59+03:00",
+  "updated": "2026-12-30T17:55:55+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -505,6 +505,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Kül tablası doldu, saat yine üç\nSokak ıssız, içimde koca bir hiç\nSenin bıraktığın kazak hâlâ askıda\nKokusu gitmiş ama yeri duruyor kapıda\nKimseye kızmıyorum, kendime bile\nSadece yoruldum bu bitmeyen çile\nArkadaşlar arar, açmam telefonu\nSesim titrerse anlarlar, istemem soru\n\nKül tablası doldu, gece bitmedi\nSen gideli içimde yangın dinmedi\nBir nefes daha, bir anı daha\nSensiz bu oda bana dar geliyor, ah\n\nMasanın üstünde yarım kalmış defter\nİçinde senin adın, her sayfada bir yer\nSilmek istedim, elim varmadı\nKalem kırıldı, mürekkep akmadı\nSabah olacak, biliyorum, yine aynı\nAynada solgun bir yüz, gözler kanlı\nYine de kalkarım, işe giderim\nİçimdeki bu şarkıyı kimseye vermem\n\nKül tablası doldu, gece bitmedi\nSen gideli içimde yangın dinmedi\nBir nefes daha, bir anı daha\nSensiz bu oda bana dar geliyor, ah\n\nSensiz bu oda dar geliyor"
+    },
+    {
+      "id": "dertlirap-007",
+      "title": "Annemin Elleri",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 194.1,
+      "sizeBytes": 4681288,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Annemin elleri çatlak, sabun kokar\nSabah beşte kalkar, sobayı yakar\nBiz üşümeyelim diye kendi üşür\nSofrada en son o yer, en büyük pay bize düşer\nÇocukken anlamazdım neden yorgun\nŞimdi anlıyorum, sırtında bir ömür\nBabamın yokluğu onun omzunda\nGülümser yine de, saklar acısını\n\nAnnemin elleri, nasırlı ama sıcak\nO eller tuttu beni, düşmedim hiç\nAnnemin elleri, öperim her gece\nSenin hakkını ödeyemem, anne\n\nŞimdi büyüdüm, çalışıyorum uzakta\nHer ay gönderirim, az da olsa\nTelefonda \"Oğlum, sen ye\" der yine\nKendi derdini söylemez, sorar beni de\nBir gün alacağım onu bu mahalleden\nDeniz görecek, dinlenecek biraz\nO güne kadar sözüm söz\nAnnemin elleri için yaşarım ben\n\nAnnemin elleri, nasırlı ama sıcak\nO eller tuttu beni, düşmedim hiç\nAnnemin elleri, öperim her gece\nSenin hakkını ödeyemem, anne\n\nHakkını ödeyemem, anne"
+    },
+    {
+      "id": "dertlirap-008",
+      "title": "Soğuk Kaldırım",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 188.9,
+      "sizeBytes": 4574132,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Soğuk kaldırımda oturdum yine\nMontum ince, rüzgâr kesiyor teni\nCebimde son param, eve dönüş yok\nBu şehir bana yabancı, ben ona dargın gibi\nBabam \"Adam ol\" derdi, oldum mu bilmem\nKarnım aç ama kimseye eğilmem\nGündüz inşaatta, gece bu sokakta\nHayallerim üşüyor, sarılırım onlara\n\nSoğuk kaldırım, ıslak ayakkabı\nKimse görmez bu gecenin hesabını\nSoğuk kaldırım, başım dizlerimde\nBir gün ısınır mı bu kalp, söyle bana\n\nKarşı apartmanda ışıklar yanar\nBir aile sofrada, çocuklar güler\nBen bakarım uzaktan, kıskanmam ama\nİçimde bir yer sızlar, adı yuva\nSabah olur, kalkarım, silkelenirim\nYüzümü yıkarım çeşmede, yürürüm\nKimse bilmez nerede uyuduğumu\nAma bir gün herkes duyacak adımı\n\nSoğuk kaldırım, ıslak ayakkabı\nKimse görmez bu gecenin hesabını\nSoğuk kaldırım, başım dizlerimde\nBir gün ısınır mı bu kalp, söyle bana\n\nBir gün ısınır mı bu kalp"
     },
     {
       "id": "halay-001",
