@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:39:26+03:00",
+  "updated": "2026-12-30T16:40:58+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -729,6 +729,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Söyleyemediklerimi yazarım bir deftere\nKalemim konuşur benim yerime geceleri\nKelimeler dizilir, olur bir melodi\nİçimdeki ses sonunda bulur kendini\nKimse bilmez kaç sayfa doldurdum\nAma her satırda biraz daha büyüdüm\n\nKalemimle konuşurum, o anlar beni\nKâğıda dökerim içimdeki her şeyi\nKalemimle konuşurum, susmam artık\nSözlerim benim, sesim artık açık\n\nBir zamanlar çekinirdim söz almaktan\nŞimdi sahnede söylerim yazdıklarımı rahatça\nKız kardeşim dinler, gözleri parlar\nDer ki abla, sen de yazabilirsin yarınlara\nBen de yazarım, hem kendim hem onun için\nHayaller kâğıtta başlar, sonra gerçek olur\n\nKalemimle konuşurum, o anlar beni\nKâğıda dökerim içimdeki her şeyi\nKalemimle konuşurum, susmam artık\nSözlerim benim, sesim artık açık\n\nBir kalem, bir defter, bir de cesaret\nGerisi gelir, yeter ki inan\n\nKalemim konuşur, ben dinlerim"
+    },
+    {
+      "id": "rap-004",
+      "title": "Mahalle Sahası",
+      "genre": "Rap",
+      "mood": "samimi, neşeli",
+      "bpm": 96,
+      "durationSec": 185.9,
+      "sizeBytes": 4486033,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Güneş batmadan akşam topu başlar\nMahalle sahası dolar, herkes yerini alır\nKale direği iki taş, top eski ama sağlam\nForma yok, önemli olan dostluk tamam\nBir pas, bir çalım, bir gol, sonra sevinç\nKaybeden de güler, çünkü oyun bitmez hiç\n\nMahalle sahası, bizim stadyumumuz\nBurada herkes eşit, herkes dostumuz\nMahalle sahası, akşamları dolar\nTop yuvarlanır, dostluk hiç solmaz\n\nBüyükler kenarda oturur, çay içer, izler\nKüçükler top toplar, sırasını bekler\nHava kararınca anneler seslenir\nYarın yine buradayız, kimse erken gitmez\nYıllar geçse de unutmam o akşamları\nMahalle sahası öğretti bana paylaşmayı\n\nMahalle sahası, bizim stadyumumuz\nBurada herkes eşit, herkes dostumuz\nMahalle sahası, akşamları dolar\nTop yuvarlanır, dostluk hiç solmaz\n\nYarın yine buradayız"
+    },
+    {
+      "id": "rap-005",
+      "title": "Gece Mesaisi",
+      "genre": "Rap",
+      "mood": "azimli, gece",
+      "bpm": 84,
+      "durationSec": 193.9,
+      "sizeBytes": 4676402,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Herkes uyurken ben hâlâ masadayım\nEkranın ışığı, bir bardak çay yanımda\nGece mesaisi, sessiz ama yorucu\nYarın için bugünden hazırlanıyorum\nPencereden bakarım, sokak lambası yanar\nŞehir susar, benim içimde bir ses var\n\nGece mesaisi, kimse görmez ama bilirim\nEmek verdiğim her saat yarını getirir\nGece mesaisi, yorulsam da bırakmam\nSabah olduğunda güneş benimle doğar\n\nBabam da böyle çalışırdı gençliğinde\nElleri yorulurdu ama yüzü gülerdi yine\nOndan öğrendim işini severek yapmayı\nAzimle yürümeyi, pes etmemeyi\nSaat üç, gözlerim ağırlaşır biraz\nBir yudum çay, sonra devam, biraz daha\n\nGece mesaisi, kimse görmez ama bilirim\nEmek verdiğim her saat yarını getirir\nGece mesaisi, yorulsam da bırakmam\nSabah olduğunda güneş benimle doğar\n\nSabah olur, güneş doğar"
     }
   ]
 }
