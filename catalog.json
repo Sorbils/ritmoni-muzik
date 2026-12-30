@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:48:06+03:00",
+  "updated": "2026-12-30T16:49:43+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -897,6 +897,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Bir şarkı yazdım senin için\nKimseye dinletmedim yıllarca\nİçinde senin gülüşün, senin sesin\nİçinde sana söyleyemediklerim\n\nBugün cesaretimi topladım\nBu şarkıyı sana söyleyeceğim\n\nSana sakladığım şarkı bu\nHer notasında sen varsın\nSana sakladığım şarkı bu\nDinle, kalbim senin için çalıyor\n\nBelki sesim titrer söylerken\nBelki kelimeler karışır birbirine\nAma bil ki her kelime gerçek\nHer nota kalbimden geliyor\n\nSana sakladığım şarkı bu\nHer notasında sen varsın\nSana sakladığım şarkı bu\nDinle, kalbim senin için çalıyor\n\nKalbim senin için çalıyor"
+    },
+    {
+      "id": "slow-007",
+      "title": "Mum Işığında Bir Akşam",
+      "genre": "Slow",
+      "mood": "romantik, sıcak",
+      "bpm": 64,
+      "durationSec": 193.7,
+      "sizeBytes": 4675988,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Elektrikler kesildi bir akşam\nSen mumları yaktın, oda aydınlandı\nMum ışığında yüzün başka güzeldi\nGölgeler duvarda dans ediyordu\n\nKaranlık bile güzel oldu\nSen yanımda olduğun için\n\nMum ışığında bir akşam geçirdik\nKonuştuk, güldük, hayaller kurduk\nMum ışığında bir akşam geçirdik\nO akşamı hiç unutmayacağım\n\nIşıklar geri geldi sonra\nAma biz mumları söndürmedik\nBiraz daha oturduk öylece\nO sıcaklığı bırakmak istemedik\n\nMum ışığında bir akşam geçirdik\nKonuştuk, güldük, hayaller kurduk\nMum ışığında bir akşam geçirdik\nO akşamı hiç unutmayacağım\n\nHiç unutmayacağım"
+    },
+    {
+      "id": "slow-008",
+      "title": "Seninle Gelen Bahar",
+      "genre": "Slow",
+      "mood": "romantik, umutlu",
+      "bpm": 76,
+      "durationSec": 192.5,
+      "sizeBytes": 4644568,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Uzun bir kış geçirdim, içim üşüdü\nSonra sen geldin, her şey değişti\nAğaçlar çiçek açtı, kuşlar döndü\nSanki bahar seninle geldi şehre\n\nSen gülünce güneş açar\nSen konuşunca içim ısınır\n\nSeninle gelen bahar içimde\nÇiçekler açar kalbimde yeniden\nSeninle gelen bahar, hoş geldin\nHayat seninle daha renkli\n\nParkta yürüdük, erik ağaçları altında\nBeyaz çiçekler döküldü saçlarına\nSen güldün, topladın birini\nTaktın yakama, hatıra olsun diye\n\nSeninle gelen bahar içimde\nÇiçekler açar kalbimde yeniden\nSeninle gelen bahar, hoş geldin\nHayat seninle daha renkli\n\nMevsimler geçer, yıllar geçer\nAma seninle her gün bahar\n\nSeninle her gün bahar"
     }
   ]
 }
