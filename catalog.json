@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:01:12+03:00",
+  "updated": "2026-12-30T18:06:31+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -575,6 +575,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Gündüz gülerim, herkes mutlu sanır\nŞakalar yaparım, ortamı ısıtırım\nAma kapı kapanınca değişir her şey\nKaranlıkta kendi kendimle konuşurum\nKimse bilmez geceleri ne çektiğimi\nYastığa anlattıklarımı, iç çekişlerimi\nGüçlü görünmek zorunda kaldım hep\nÇünkü kimse zayıf birini sevmedi\n\nKimse bilmez geceleri\nNasıl ağladığımı, nasıl sustuğumu\nKimse bilmez geceleri\nGündüz taktığım maskenin ardını\n\nAnnem bile sormaz artık, alıştı\n\"İyiyim\" derim, o da inanır gibi yapar\nBelki o da bilir, ama sormaz\nÇünkü cevabı duymaktan korkar\nBir gün birine anlatacağım hepsini\nBelki bu şarkıyla, belki bir dosta\nO güne kadar taşırım bu yükü\nGeceler benim, sırlarım da benimle\n\nKimse bilmez geceleri\nNasıl ağladığımı, nasıl sustuğumu\nKimse bilmez geceleri\nGündüz taktığım maskenin ardını\n\nMaskenin ardını kimse bilmez"
+    },
+    {
+      "id": "dertlirap-012",
+      "title": "Boş Kalan Yatak",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 76,
+      "durationSec": 192.7,
+      "sizeBytes": 4661577,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-012.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-012.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yatağın yarısı boş, yorgan soğuk\nSenin tarafında hâlâ bir çukur\nUyurken hep bana dönerdin\nŞimdi duvara dönük uyuyorum, suskun\nSabahları kahve iki kişilik\nAlışkanlık işte, elim gidiyor\nSonra fark ediyorum, sen yoksun\nBir fincan lavaboda soğuyor\n\nBoş kalan yatak, soğuk yorgan\nSensiz geceler bitmiyor, inan\nBoş kalan yatak, senin yerin\nHâlâ seni bekliyor, gel artık\n\nYastığında bir tel saç buldum\nAvucumda tuttum, bırakamadım\nKomşular sorar \"Hanım nerede?\"\n\"Annesine gitti\" derim, yalan\nAslında gittin, dönmeyeceksin\nBoşanma kâğıdı masada duruyor\nİmzalamadım hâlâ, imzalayamam\nBoş kalan yatak beni bırakmıyor\n\nBoş kalan yatak, soğuk yorgan\nSensiz geceler bitmiyor, inan\nBoş kalan yatak, senin yerin\nHâlâ seni bekliyor, gel artık\n\nGel artık"
+    },
+    {
+      "id": "dertlirap-013",
+      "title": "Mahalle Kahvesinde",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 193.5,
+      "sizeBytes": 4682604,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-013.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-013.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Mahalle kahvesinde aynı masa, aynı çay\nTavla şakırtısı, televizyonda maç\nHerkes bir şey anlatır, ben susarım\nÇünkü derdimi anlatacak kimsem yok\nBabam burada otururdu eskiden\nŞimdi sandalyesi boş, kimse oturmaz\nÇaycı \"Baban gibi içiyorsun\" der\nŞekersiz, demli, bir de sigara\n\nMahalle kahvesinde dertler demlenir\nHer masada bir hikâye, her yüzde bir keder\nMahalle kahvesinde zaman durur\nGidenler geri gelmez, kalanlar susar\n\nİş yok, para yok, evde bekleyen yok\nYaşım otuz, hâlâ bir yol bulamadım\nArkadaşlar evlendi, çoluk çocuğa karıştı\nBen hâlâ aynı yerde, aynı hayalde\nYine de umut var, biliyorum\nBir gün bu masadan kalkıp gideceğim\nKendi hayatımı kuracağım\nAma bugün değil, bugün bir çay daha\n\nMahalle kahvesinde dertler demlenir\nHer masada bir hikâye, her yüzde bir keder\nMahalle kahvesinde zaman durur\nGidenler geri gelmez, kalanlar susar\n\nKalanlar susar"
+    },
+    {
+      "id": "dertlirap-014",
+      "title": "Kırık Plak Gibi",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 192.8,
+      "sizeBytes": 4667302,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-014.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-014.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dedemden kalma pikap, köşede durur\nÜstünde eski bir plak, çizik içinde\nİğne takılır hep aynı yerde\n\"Seni seviyorum\" der, döner başa\nBizim hikâye de öyle, kırık plak gibi\nAynı kavgalar, aynı barışmalar\nAynı sözler, aynı gözyaşları\nSonunda yine aynı yerde takılırız\n\nKırık plak gibi döner durur\nBu sevda hep aynı yerde vurur\nKırık plak gibi, aynı nakarat\nNe biter ne başlar, yorar bu hayat\n\nKaç kez \"Son\" dedik, kaç kez döndük\nHer seferinde biraz daha kırıldık\nSen değişmedin, ben de değişmedim\nSadece yorulduk, sadece eskidi\nŞimdi plak durdu, iğne kalktı\nOda sessiz, ilk kez bu kadar sessiz\nBelki de böylesi iyi, bilmiyorum\nAma o nakarat hâlâ kulağımda\n\nKırık plak gibi döner durur\nBu sevda hep aynı yerde vurur\nKırık plak gibi, aynı nakarat\nNe biter ne başlar, yorar bu hayat\n\nAynı nakarat"
     },
     {
       "id": "halay-001",
