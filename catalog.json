@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:42:32+03:00",
+  "updated": "2026-12-30T16:44:37+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -785,6 +785,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Sahneye çıkarım, mikrofon elimde\nRitim başlar, sözlerim hazır dilimde\nMahalleden geldim, hayalim büyük\nÇalıştım yıllarca, şimdi sıra bende\n\nBen de buradayım, sesim güçlü benim\nYazdığım her söz kalbimden gelir\nBirlikte söyleyince daha güzel olur\nİki ses, bir ritim, sahne bizim olur\n\nİki mikrofon, bir sahne, bir hayal\nBirlikte söyleyince aşılır her engel\nİki mikrofon, bir sahne, dinle bizi\nMüziğimiz birleştirir hepimizi\n\nDostlukla başladık, dostlukla sürer\nRekabet değil, dayanışma bizi büyütür\nO yazar nakaratı, ben yazarım kıtayı\n\nAlkışlar yükselir, biz eğiliriz saygıyla\nBu sahne hepimizin, paylaşırız gururla\nYarın yeni bir şarkı, yeni bir hikâye\n\nİki mikrofon, bir sahne, bir hayal\nBirlikte söyleyince aşılır her engel\nİki mikrofon, bir sahne, dinle bizi\nMüziğimiz birleştirir hepimizi"
+    },
+    {
+      "id": "rap-008",
+      "title": "Kitapçıdaki Çocuk",
+      "genre": "Rap",
+      "mood": "nostaljik, meraklı",
+      "bpm": 88,
+      "durationSec": 193.8,
+      "sizeBytes": 4676459,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Köşedeki kitapçı, vitrini tozlu biraz\nİçeri girince başka bir dünya başlar\nRaflar dolu hikâyeyle, kokusu eski kâğıt\nÇocukken orada geçirirdim bütün bir yaz\nHarçlığım yetmezdi, okurdum ayakta\nKitapçı amca kızmazdı, gülerdi bana\n\nKitapçıdaki çocuk bendim bir zamanlar\nSayfalar arasında gezerdi hayaller\nKitapçıdaki çocuk büyüdü ama unutmadı\nOkuduğu her kitap ona bir yol açtı\n\nDenizleri gördüm, dağları aştım kitaplarda\nUzak şehirleri gezdim oturduğum yerde\nŞimdi kendi kitaplığım var, rafları dolu\nAma o köşedeki kitapçı hâlâ aklımda\nBir gün gittim yine, kapısı kapalıydı\nAma içimde hâlâ o çocuğun merakı\n\nKitapçıdaki çocuk bendim bir zamanlar\nSayfalar arasında gezerdi hayaller\nKitapçıdaki çocuk büyüdü ama unutmadı\nOkuduğu her kitap ona bir yol açtı\n\nSayfalar arasında, hayaller"
+    },
+    {
+      "id": "rap-009",
+      "title": "Yıldızları Sayarken",
+      "genre": "Rap",
+      "mood": "huzurlu, hayalperest",
+      "bpm": 82,
+      "durationSec": 192.2,
+      "sizeBytes": 4638010,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Çatıya çıkarım gece, uzanırım sırtüstü\nŞehrin ışıkları uzakta, gökyüzü üstümde\nYıldızları sayarım, bir, iki, üç, derken\nDilek tutarım içimden, kimse duymadan\nKüçükken de yapardım bunu babaannemle\nO anlatırdı bana gökteki hikâyeleri\n\nYıldızları sayarken kurarım hayallerimi\nHer biri bir umut, her biri bir dilek gibi\nYıldızları sayarken unuturum telaşı\nGece sakin, kalbim rahat, gökyüzü geniş\n\nBir yıldız kayar, gözlerim takip eder\nBelki bir yerde biri de bana bakıyor der\nBüyük şehirde gökyüzü bazen görünmez\nAma bilirim yıldızlar hep orada, hep bizimle\nSabah olunca inerim çatıdan aşağı\nİçimde bir huzur, başlarım yeni bir güne\n\nYıldızları sayarken kurarım hayallerimi\nHer biri bir umut, her biri bir dilek gibi\nYıldızları sayarken unuturum telaşı\nGece sakin, kalbim rahat, gökyüzü geniş\n\nGökyüzü geniş, kalbim rahat"
+    },
+    {
+      "id": "rap-010",
+      "title": "Ekmek Kavgası Değil Ekmek Payı",
+      "genre": "Rap",
+      "mood": "çalışkan, umutlu",
+      "bpm": 90,
+      "durationSec": 186.4,
+      "sizeBytes": 4500823,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabah beşte kalkar fırıncı, yakar ateşi\nElleri hamurda, yüzünde alın teri\nSıcak ekmek kokusu yayılır sokağa\nEmeğin kokusu bu, bilir herkes mahallede\nBen de çalışırım, alın terimle kazanırım\nKimsenin hakkına göz dikmem, paylaşırım\n\nEkmek kavgası değil, ekmek payı bu\nBirlikte çalışınca bereketli olur sofra\nEkmek kavgası değil, ekmek payı bu\nEmek veren herkes hak eder mutluluğu\n\nPazarda manav, tezgahta taze domates\nBalıkçı sabah döner denizden, teknesi dolu\nTerzi diker sabırla, öğretmen anlatır\nHerkes bir iş yapar, herkes değer katar\nBen de katarım payımı, küçük olsa bile\nBirlikte olunca büyür her emek\n\nEkmek kavgası değil, ekmek payı bu\nBirlikte çalışınca bereketli olur sofra\nEkmek kavgası değil, ekmek payı bu\nEmek veren herkes hak eder mutluluğu\n\nAlın teriyle kazanılır, emek değerlidir\nPaylaşınca çoğalır, biliriz bunu\n\nEmek veren hak eder"
     }
   ]
 }
