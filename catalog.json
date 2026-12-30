@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:26:00+03:00",
+  "updated": "2026-12-30T19:33:18+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -995,6 +995,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Köşedeki kafede aynı masa\nGarson bilir artık, sormadan getirir\nCam kenarında senin yerin boş\nBen yine de iki kişilik otururum\n\nSaatler geçer, kapı her açıldığında\nBaşımı kaldırırım, sen misin diye\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nDışarıda insanlar koşuşturur\nHerkes bir yere yetişir, ben kalırım\nKitabım açık, ama okuyamam\nHer satırda senin adını ararım\n\nSaatler geçer, kapı her açıldığında\nBaşımı kaldırırım, sen misin diye\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nHesabı öderim, kalkarım yavaşça\nYarın yine gelirim, aynı saatte\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nBir kahve daha"
+    },
+    {
+      "id": "duygusalpop-005",
+      "title": "Unutmaya Çalışırken",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 76,
+      "durationSec": 193.5,
+      "sizeBytes": 4682565,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yeni bir şehre taşındım, yeni bir ev\nYeni sokaklar, yeni yüzler, yeni bir hayat\nAma her köşe başında sen çıkıyorsun\nUnutmaya çalışırken daha çok hatırlıyorum\n\nNe yapsam olmuyor\nHer şey seni gösteriyor\n\nUnutmaya çalışırken seni\nHer gün biraz daha bağlanıyorum\nUnutmaya çalışırken seni\nKalbim inat ediyor, bırakmıyor\n\nArkadaşlar tanıştırdı biriyle\nGüzel biri, iyi biri, ama sen değil\nGülümsedim, konuştum, ama içimden\nSenin gülüşün geçti, yine sen\n\nNe yapsam olmuyor\nHer şey seni gösteriyor\n\nUnutmaya çalışırken seni\nHer gün biraz daha bağlanıyorum\nUnutmaya çalışırken seni\nKalbim inat ediyor, bırakmıyor\n\nBelki zamanla, belki bir gün\nAma bugün değil, bugün hâlâ sen\n\nUnutmaya çalışırken seni\nHer gün biraz daha bağlanıyorum\nUnutmaya çalışırken seni\nKalbim inat ediyor, bırakmıyor\n\nBugün hâlâ sen"
+    },
+    {
+      "id": "duygusalpop-006",
+      "title": "Aynı Gökyüzü Altında",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.9,
+      "sizeBytes": 4688805,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sen başka bir şehirde, ben başka\nAramızda yüzlerce kilometre\nAma geceleri aynı gökyüzüne bakarız\nAynı yıldızları sayarız belki\n\nUzaklık sadece bir sayı\nKalbimiz aynı yerde\n\nAynı gökyüzü altında\nSen orada, ben burada\nAma kalbim seninle\nMesafe ayıramaz bizi\n\nTelefonda sesin gelir, yorgun\n\"Özledim\" dersin, ben de derim\nEkranda yüzün, dokunamam\nAma gözlerin yeter bana\n\nUzaklık sadece bir sayı\nKalbimiz aynı yerde\n\nAynı gökyüzü altında\nSen orada, ben burada\nAma kalbim seninle\nMesafe ayıramaz bizi\n\nBir gün bitecek bu uzaklık\nO gün sarılacağım sana sımsıkı\n\nAynı gökyüzü altında\nSen orada, ben burada\nAma kalbim seninle\nMesafe ayıramaz bizi\n\nMesafe ayıramaz bizi"
+    },
+    {
+      "id": "duygusalpop-007",
+      "title": "Kapıyı Yavaşça Kapattın",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 193.5,
+      "sizeBytes": 4683802,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Hiç bağırmadın, hiç kırmadın\nSadece bavulunu topladın sessizce\nBen mutfakta çay koyuyordum\nSen kapıyı yavaşça kapattın\n\nO ses hâlâ kulağımda\nYavaş, ama çok ağır\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nÇay demlendi, iki bardak koydum\nSonra fark ettim, sen yoksun\nSalonda ayakkabıların yok\nAskıda montun yok, sen yoksun\n\nO ses hâlâ kulağımda\nYavaş, ama çok ağır\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nBir not bile bırakmadın\nBelki de her şey belliydi\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nYavaşça kapattın"
     },
     {
       "id": "halay-001",
