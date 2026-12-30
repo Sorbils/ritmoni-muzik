@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:29:10+03:00",
+  "updated": "2026-12-30T17:31:45+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -603,6 +603,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Moda'da bir bank, rüzgâr savurur yaprakları\nVapur düdüğü uzaktan, martılar telaşlı\nElimde bir kitap, aklımda sen\nSayfaları çevirdim, okuyamadım hiçbir şey\n\nBu şehir ne çok şey biliyor bizden\nHer sokağında bir sırrımız var\n\nİstanbul'da bir sonbahar, yine sensiz\nBoğaz'dan esen rüzgâr kadar kederli\nİstanbul'da bir sonbahar, hatırla beni\nBir simit, bir çay, bir de o eski sevgi\n\nGalata'dan baktım, şehir altın sarısı\nBir yanım gülüyor, bir yanım yaralı\nBelki sen de şimdi bir yerde düşünürsün\nAynı gökyüzüne bakar, aynı şarkıyı söylersin\n\nİstanbul'da bir sonbahar, yine sensiz\nBoğaz'dan esen rüzgâr kadar kederli\nİstanbul'da bir sonbahar, hatırla beni\nBir simit, bir çay, bir de o eski sevgi\n\nBir de o eski sevgi"
+    },
+    {
+      "id": "klasikpop-004",
+      "title": "Bir Ömür Yetmez",
+      "genre": "Klasik Pop",
+      "mood": "tender hopeful",
+      "bpm": 78,
+      "durationSec": 193.5,
+      "sizeBytes": 4669970,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabah uyandım, yanımda nefesin\nPerdeden süzülen ışık saçlarında\nKaç yıl geçti, saymadım hiç\nHer gün ilk gün gibi bakıyorum sana\n\nEllerin hâlâ aynı sıcaklıkta\nGülüşün hâlâ aynı yerde\n\nBir ömür yetmez seni sevmeye\nBir ömür daha versinler bana\nBir ömür yetmez sana doymaya\nHer şarkım seninle, her duam sana\n\nZor günler gördük, sırt sırta verdik\nYağmurda yürüdük, kışı beraber geçtik\nSaçlarımıza aklar düştü belki\nAma kalbimiz hâlâ yirmi yaşında\n\nBir ömür yetmez seni sevmeye\nBir ömür daha versinler bana\nBir ömür yetmez sana doymaya\nHer şarkım seninle, her duam sana\n\nHer duam sana"
     },
     {
       "id": "lofi-001",
@@ -1373,6 +1387,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Kimseye diyemem içimdeki yarayı\nKara toprak bilir, bir de ben bilirim\nGündüz gülerim de el âlem görsün\nGece olunca yanar, inlerim\n\nKara toprak bilir derdimi\nKimseler anlamaz hâlimi\nBir ömür taşıdım bu yükü\nKara toprak alsın gamımı\n\nAnam der ki \"Oğul, neden solgunsun?\"\nDiyemem ki ana, yüreğim yanık\nBabamın türküsü dilimde kaldı\nBen de onun gibi oldum yaralı\n\nKara toprak bilir derdimi\nKimseler anlamaz hâlimi\nBir ömür taşıdım bu yükü\nKara toprak alsın gamımı\n\nKara toprak alsın gamımı"
+    },
+    {
+      "id": "turku-013",
+      "title": "Gurbet Elde Bir Garibim",
+      "genre": "Türkü",
+      "mood": "homesick grieving",
+      "bpm": 76,
+      "durationSec": 193.9,
+      "sizeBytes": 4680584,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-013.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-013.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gurbet elde bir garibim, kimsem yok\nSabah olur, akşam olur, derdim çok\nMektup yazdım sılaya, cevap gelmedi\nBu gurbetin acısını kimse bilmedi\n\nOf of gurbet, of of yaban\nYandım ateşine, kalmadı derman\nOf of gurbet, of of sıla\nNe zaman kavuşurum, söyle bana\n\nAnamın sesi gelir rüyalarıma\nBabamın eli düşer omzuma\nUyanırım, karşımda soğuk duvar\nGözümden yaşlar düşer yastığıma\n\nOf of gurbet, of of yaban\nYandım ateşine, kalmadı derman\nOf of gurbet, of of sıla\nNe zaman kavuşurum, söyle bana\n\nNe zaman kavuşurum"
+    },
+    {
+      "id": "turku-014",
+      "title": "Ölüm Bile Ayıramaz",
+      "genre": "Türkü",
+      "mood": "tragic love",
+      "bpm": 74,
+      "durationSec": 193.8,
+      "sizeBytes": 4678183,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-014.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-014.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Seni bana vermediler, ağladım\nKara bağlar bağladım, yüreğime\nKöyün yolları uzun, dağları sarp\nKavuşamadık, kaldık hasretine\n\nÖlüm bile ayıramaz bizi\nToprak olsam yine ararım izini\nBu dünyada olmadı, öbüründe\nBekle beni, unutma sözünü\n\nBir mendil verdin, sakladım koynumda\nKokun hâlâ siner gecelerime\nYıllar geçse de değişmez bu sevda\nAdın yazılı kaldı kalbimin içine\n\nÖlüm bile ayıramaz bizi\nToprak olsam yine ararım izini\nBu dünyada olmadı, öbüründe\nBekle beni, unutma sözünü\n\nUnutma sözünü"
     }
   ]
 }
