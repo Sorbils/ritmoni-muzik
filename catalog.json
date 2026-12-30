@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updated": "2026-12-30T16:09:32+03:00",
+  "songs": [
+    {
+      "id": "akustik-002",
+      "title": "Gitarla Gelen Akşam",
+      "genre": "Akustik",
+      "mood": "huzurlu, dostça",
+      "bpm": 92,
+      "durationSec": 190.5,
+      "sizeBytes": 4596977,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Güneş battı, gökyüzü turuncu\nArkadaşım geldi, gitarı elinde\nOturduk bahçede, çimenlere\nO çaldı, ben dinledim önce\n\nGitarla gelen akşam ne güzel\nTellerin sesi sarar bahçeyi\nGitarla gelen akşam ne güzel\nSonra ben de katılırım şarkıya\n\nBirlikte söyledik eski şarkıları\nSonra kendi yazdıklarımızı\nYıldızlar çıktı birer birer\nBiz çalmaya devam ettik\n\nGitarla gelen akşam ne güzel\nTellerin sesi sarar bahçeyi\nGitarla gelen akşam ne güzel\nSonra ben de katılırım şarkıya\n\nTellerin sesi sarar bahçeyi"
+    },
+    {
+      "id": "akustik-003",
+      "title": "Balkonda Küçük Bir Şarkı",
+      "genre": "Akustik",
+      "mood": "tatlı, sade",
+      "bpm": 84,
+      "durationSec": 192.5,
+      "sizeBytes": 4648021,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabah balkona çıktım, çiçekleri suladım\nSardunyalar açmış, kırmızı kırmızı\nBir kuş kondu korkuluğa, baktı bana\nSonra başladı ötmeye, ben de mırıldandım\n\nBalkonda küçük bir şarkı söyledim\nKimse duymadı, ama olsun\nBalkonda küçük bir şarkı söyledim\nİçimdeki neşe dışarı taştı\n\nAşağıda sokak uyanıyordu yavaşça\nFırıncı kepenk açtı, simitçi geçti\nBen şarkıma devam ettim usulca\nSabahın güzelliğine eşlik ettim\n\nBalkonda küçük bir şarkı söyledim\nKimse duymadı, ama olsun\nBalkonda küçük bir şarkı söyledim\nİçimdeki neşe dışarı taştı\n\nKüçük bir şarkı, büyük bir neşe"
+    },
+    {
+      "id": "pop-000",
+      "title": "Her Anın Ritmi",
+      "genre": "Pop",
+      "mood": null,
+      "bpm": null,
+      "durationSec": 138.0,
+      "sizeBytes": 3335600,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-000.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-000.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": null
+    }
+  ]
+}

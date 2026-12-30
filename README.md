@@ -1,2 +1,32 @@
-# ritmoni-muzik
-Ritmoni Müzik: Ritmoni uygulaması için yapay zeka ile üretilmiş özgün Türkçe şarkılar (Google Flow Music). Ücretsiz, kâr amacı gütmez.
+# Ritmoni Müzik
+
+Ritmoni Müzik, **Ritmoni** uygulamasının ücretsiz müzik bölümüdür. Buradaki şarkıların tamamı **yapay zeka ile üretilmiştir** (Google Flow Music). Sözler Ritmoni için özgün olarak yazılmıştır. Şarkıların içinde Google'ın görünmez SynthID işareti bulunur; dosya etiketlerinde de "Yapay zeka ile üretildi" yazar.
+
+Bu müzikler **ücretsizdir** ve **ticari olmayan** kullanım içindir. Ritmoni kazanç amacı gütmez.
+
+## Nasıl kullanılır?
+
+- Şarkı listesi: [`catalog.json`](catalog.json). Ritmoni uygulaması bu dosyayı okur.
+- Ses dosyaları ve kapaklar: [songs-v1 sürümü](https://github.com/Sorbils/ritmoni-muzik/releases/tag/songs-v1) içinde `<id>.mp3` ve `<id>.jpg` adıyla durur.
+- Her şarkı yayına girmeden önce otomatik kontrolden geçer: süre, uzun sessizlik, ses seviyesi (-14 LUFS), kırpılma ve sözlerin doğru söylenip söylenmediği (konuşma tanıma ile).
+
+## Türler ve şarkı sayısı
+
+Toplam **3** onaylı şarkı.
+
+| Tür | Şarkı |
+|---|---|
+| Pop | 1 |
+| Rap | 0 |
+| Türkü | 0 |
+| Arabesk | 0 |
+| Slow | 0 |
+| Halay | 0 |
+| Lo-fi | 0 |
+| Akustik | 2 |
+| Hip-hop | 0 |
+| Arabesk Rap | 0 |
+| Klasik Pop | 0 |
+| Dertli Rap | 0 |
+
+_Son güncelleme: 2026-12-30T16:09:32+03:00_
