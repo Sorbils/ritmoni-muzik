@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:56:50+03:00",
+  "updated": "2026-12-30T19:02:59+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -883,6 +883,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Sabahın köründe fırının önünde sıra\nElimde bozuk para, annemin verdiği\nSıcak ekmeğin kokusu sarar sokağı\nEve koşarım, kardeşim kapıda bekler\nKahvaltıda çay, peynir, zeytin az\nAma paylaşınca yeter hepimize\nBabam iş arar her gün, bulamaz\nYine de \"Düzelecek\" der, gülümser\n\nBir ekmek bir umut, yeter bize\nSofrada sevgi varsa, doyarız\nBir ekmek bir umut, bırakmayız\nBir gün bizim de yüzümüz güler\n\nOkuldan sonra pazarda çalışırım\nAkşam kasaları taşırım, yorulurum\nAma eve biraz para götürürüm\nAnnemin gözlerindeki gurur yeter\nZor günler geçecek, biliyorum\nBu mahalle, bu insanlar, bu aile\nBirbirimize tutunarak ayaktayız\nBir ekmek bir umut, vazgeçmeyiz\n\nBir ekmek bir umut, yeter bize\nSofrada sevgi varsa, doyarız\nBir ekmek bir umut, bırakmayız\nBir gün bizim de yüzümüz güler\n\nBir gün bizim de yüzümüz güler"
+    },
+    {
+      "id": "dertlirap-035",
+      "title": "Sensiz Sabahlar Ağır",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.7,
+      "sizeBytes": 4684613,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-035.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-035.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabah alarm çalar, gözlerimi açarım\nİlk düşündüğüm yine sensin\nEskiden sen uyandırırdın beni\n\"Günaydın\" derdin, saçımı karıştırırdın\nŞimdi sessiz bir ev, soğuk bir mutfak\nKahvaltı yapmıyorum artık\nİşe gidiyorum, gün geçiyor\nAma sabahlar hep ağır geliyor\n\nSensiz sabahlar ağır\nGüneş doğar ama içim karanlık\nSensiz sabahlar ağır\nHer gün yeniden başlar bu yalnızlık\n\nAkşamlar da zor ama alıştım\nGece olunca yorulur, uyurum\nAma sabah, o ilk an\nHer şey yeniden başlıyor\nBelki bir gün alışırım buna da\nBelki bir sabah seni düşünmeden uyanırım\nAma bugün değil, bugün yine\nSensiz bir sabaha açtım gözlerimi\n\nSensiz sabahlar ağır\nGüneş doğar ama içim karanlık\nSensiz sabahlar ağır\nHer gün yeniden başlar bu yalnızlık\n\nSensiz sabahlar ağır"
+    },
+    {
+      "id": "dertlirap-036",
+      "title": "Kırık Ekranda Fotoğrafın",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 194.3,
+      "sizeBytes": 4699224,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-036.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-036.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Telefonum düştü, ekranı çatladı\nTam senin yüzünün üstünden geçiyor çatlak\nDeğiştirmedim, öyle kullanıyorum\nÇünkü o fotoğraf senin son fotoğrafın\nParmağım her kaydırmada takılır\nCam kesiği gibi, ama acıtmaz\nAsıl acıtan o gülüşün\nÇatlağın ardından bana bakması\n\nKırık ekranda fotoğrafın\nTıpkı kırık kalbim gibi\nKırık ekranda fotoğrafın\nNe tamir olur ne silinir\n\nTamirci \"Değiştirelim\" dedi\n\"Yok\" dedim, \"Böyle kalsın\"\nAnlamadı, tuhaf baktı\nNasıl anlatsam, anlamaz ki\nBazı kırıklar hatıradır\nBazı yaralar saklanır\nBu ekran gibi, bu kalp gibi\nİkisi de senin yüzünden kırık\n\nKırık ekranda fotoğrafın\nTıpkı kırık kalbim gibi\nKırık ekranda fotoğrafın\nNe tamir olur ne silinir\n\nNe tamir olur ne silinir"
     },
     {
       "id": "halay-001",
