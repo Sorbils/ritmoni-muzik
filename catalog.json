@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:28:20+03:00",
+  "updated": "2026-12-30T16:30:11+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -435,6 +435,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Yağmur başladı öğleden sonra\nDamlalar camda yarışır aşağı doğru\nBen koltukta oturur, izlerim onları\nElimde bir kitap, yanımda battaniye\n\nCamda yağmur damlası, usul usul iner\nİçimde bir huzur, dışarıda yağmur sesi\nCamda yağmur damlası, zaman yavaşlar\nBöyle günlerde dinlenmek güzel\n\nBir damla durur, sonra diğerine karışır\nBirlikte daha hızlı inerler aşağı\nBen de düşünürüm, birlikte olmak güzel\nYağmur bile öğretir bunu bana\n\nCamda yağmur damlası, usul usul iner\nİçimde bir huzur, dışarıda yağmur sesi\nCamda yağmur damlası, zaman yavaşlar\nBöyle günlerde dinlenmek güzel\n\nYağmur sesi, huzur"
+    },
+    {
+      "id": "lofi-003",
+      "title": "Kitap Arasında Bir Çay",
+      "genre": "Lo-fi",
+      "mood": "sakin, keyifli",
+      "bpm": 78,
+      "durationSec": 192.7,
+      "sizeBytes": 4653200,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Pazar öğleden sonra, ev sessiz\nBir kitap açtım, sayfalar arasında kayboldum\nMutfaktan çayın kokusu gelir\nKalkıp bir bardak doldururum kendime\n\nKitap arasında bir çay molası\nBir yudum, bir sayfa, bir huzur\nKitap arasında bir çay molası\nDünyanın telaşı kapının dışında kalır\n\nKahraman yolculuğa çıkar, ben de onunla\nUzak diyarlara giderim oturduğum yerden\nÇay soğur biraz, fark etmem bile\nHikâye beni içine çeker\n\nKitap arasında bir çay molası\nBir yudum, bir sayfa, bir huzur\nKitap arasında bir çay molası\nDünyanın telaşı kapının dışında kalır\n\nBir yudum, bir sayfa"
+    },
+    {
+      "id": "lofi-004",
+      "title": "Otobüs Camından Şehir",
+      "genre": "Lo-fi",
+      "mood": "düşünceli, sakin",
+      "bpm": 80,
+      "durationSec": 194.7,
+      "sizeBytes": 4700951,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Otobüs camından izlerim şehri\nBinalar geçer, ağaçlar geçer, insanlar geçer\nKulaklıkta sakin bir ritim\nDüşüncelerim de yol gibi akar\n\nOtobüs camından şehir başka görünür\nHer şey biraz yavaş, biraz uzak\nOtobüs camından şehir, ben ve düşüncelerim\nYol boyunca kendimle konuşurum\n\nBir durakta yaşlı bir teyze biner\nGenç biri kalkar, yer verir ona\nTeyze gülümser, teşekkür eder\nKüçük bir iyilik günü güzelleştirir\n\nOtobüs camından şehir başka görünür\nHer şey biraz yavaş, biraz uzak\nOtobüs camından şehir, ben ve düşüncelerim\nYol boyunca kendimle konuşurum\n\nYol boyunca, sakin sakin"
+    },
+    {
+      "id": "lofi-005",
+      "title": "Loş Bir Lamba Altında",
+      "genre": "Lo-fi",
+      "mood": "dingin, akşam",
+      "bpm": 70,
+      "durationSec": 192.5,
+      "sizeBytes": 4645445,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Akşam oldu, loş bir lamba yaktım\nOda yumuşak bir ışıkla doldu\nGünün yorgunluğu yavaşça geçti\nKoltuğa uzandım, gözlerimi dinlendirdim\n\nLoş bir lamba altında dinlenirim\nGünün telaşı uzakta kalır\nLoş bir lamba altında düşünürüm\nSessizlik bana iyi gelir\n\nDışarıdan hafif sesler gelir\nBir araba geçer, sonra yine sessizlik\nBen bugünü düşünürüm, güzel anları\nKüçük mutlulukları biriktiririm içimde\n\nLoş bir lamba altında dinlenirim\nGünün telaşı uzakta kalır\nLoş bir lamba altında düşünürüm\nSessizlik bana iyi gelir\n\nSessizlik bana iyi gelir"
     },
     {
       "id": "pop-000",
