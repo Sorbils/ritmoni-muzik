@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:40:11+03:00",
+  "updated": "2026-12-30T17:42:50+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -331,12 +331,54 @@
       "mood": null,
       "bpm": 80,
       "durationSec": 193.5,
-      "sizeBytes": 4670211,
+      "sizeBytes": 4698349,
       "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-020.mp3",
       "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-020.jpg",
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Çok bekledim kapımda, gelmedin\nÇok ağladım ardından, görmedin\nŞimdi geldin, pişman olmuşsun\nAma geç kaldın, çok geç kaldın\n\nGönül kapım kapandı sana\nBir daha açılmayacak, inan\nYalvarsan da, ağlasan da\nO kapının anahtarı artık bende\n\nSenin için neler yaptım, bilmezsin\nKendimden geçtim, seni yaşadım\nŞimdi anladım kıymetimi\nKendimi sevmeyi öğrendim sayende\n\nGönül kapım kapandı sana\nBir daha açılmayacak, inan\nYalvarsan da, ağlasan da\nO kapının anahtarı artık bende\n\nGit, yolun açık olsun\nBen kendi yoluma bakıyorum\n\nGönül kapım kapandı sana\nBir daha açılmayacak, inan\nYalvarsan da, ağlasan da\nO kapının anahtarı artık bende\n\nAnahtarı artık bende"
+    },
+    {
+      "id": "arabesk-021",
+      "title": "İçimde Bir Sızı Var",
+      "genre": "Arabesk",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 194.0,
+      "sizeBytes": 4704768,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-021.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-021.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Doktorlar baktı, bir şey bulamadı\n\"Sağlıklısın\" dediler, gönderdiler\nAma bilmezler, benim derdim başka\nİçimde bir sızı var, geçmiyor\n\nİçimde bir sızı var\nAdı sen, adı ayrılık\nNe ilaç kâr eder ne zaman\nBu sızı benimle kalacak\n\nGülerim, konuşurum, çalışırım\nKimse anlamaz içimdeki yangını\nAma gece olunca yalnız kalınca\nO sızı büyür, sarar her yanımı\n\nİçimde bir sızı var\nAdı sen, adı ayrılık\nNe ilaç kâr eder ne zaman\nBu sızı benimle kalacak\n\nSen dönsen geçer mi bilmem\nAma sen dönmezsin, biliyorum\n\nİçimde bir sızı var\nAdı sen, adı ayrılık\nNe ilaç kâr eder ne zaman\nBu sızı benimle kalacak\n\nBu sızı benimle kalacak"
+    },
+    {
+      "id": "arabesk-022",
+      "title": "Dert Ortağım Gece",
+      "genre": "Arabesk",
+      "mood": null,
+      "bpm": 76,
+      "durationSec": 193.5,
+      "sizeBytes": 4670736,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-022.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-022.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Herkes uyur, şehir susar\nBen uyanığım, pencere önünde\nBir tek gece anlar beni\nBir tek o dinler derdimi\n\nDert ortağım gece\nSırdaşım, arkadaşım\nGündüz kimseye diyemem\nGeceye anlatırım her şeyi\n\nYıldızlara bakarım, sorarım\nNeden böyle yalnızım, neden\nOnlar susar, ay susar\nSadece gece sarar beni\n\nDert ortağım gece\nSırdaşım, arkadaşım\nGündüz kimseye diyemem\nGeceye anlatırım her şeyi\n\nSabah olur, gece gider\nBen yine yalnız kalırım\n\nDert ortağım gece\nSırdaşım, arkadaşım\nGündüz kimseye diyemem\nGeceye anlatırım her şeyi\n\nDert ortağım gece"
+    },
+    {
+      "id": "arabesk-023",
+      "title": "Kaderime Boyun Eğdim",
+      "genre": "Arabesk",
+      "mood": null,
+      "bpm": 74,
+      "durationSec": 194.6,
+      "sizeBytes": 4700041,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-023.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-023.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Çok savaştım, çok direndim\nAma kader benden güçlü çıktı\nSevdiğime kavuşamadım\nSonunda kaderime boyun eğdim\n\nKaderime boyun eğdim\nNe gelir elimden, ne yapayım\nYazılmış bu yazı alnıma\nSilinmez, değişmez, bilirim\n\nGençliğim geçti beklemekle\nUmutlarım bir bir söndü\nŞimdi sessiz bir köşede\nGeçmişe bakar, iç çekerim\n\nKaderime boyun eğdim\nNe gelir elimden, ne yapayım\nYazılmış bu yazı alnıma\nSilinmez, değişmez, bilirim\n\nBelki öbür dünyada\nGüler yüzüm, kim bilir\n\nKaderime boyun eğdim\nNe gelir elimden, ne yapayım\nYazılmış bu yazı alnıma\nSilinmez, değişmez, bilirim\n\nBoyun eğdim kadere"
     },
     {
       "id": "arabeskrap-001",
