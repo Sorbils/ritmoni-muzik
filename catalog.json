@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:22:39+03:00",
+  "updated": "2026-12-30T16:24:13+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -323,6 +323,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Harman bitti, buğday ambara girdi\nKöylü yorgun ama yüzü gülüyor\nAkşam olunca meydanda toplandık\nEmeğin sonunda oyun başladı\n\nHarman sonu oyun havası çalsın\nDavul vursun, zurna coşsun\nHarman sonu oyun havası çalsın\nBütün köy halaya dursun\n\nÇocuklar koşar harman yerinde\nGençler oynar, yaşlılar el çırpar\nBir yılın emeği bereketle bitti\nŞimdi gülmenin, oynamanın vakti\n\nHarman sonu oyun havası çalsın\nDavul vursun, zurna coşsun\nHarman sonu oyun havası çalsın\nBütün köy halaya dursun\n\nBütün köy halaya dursun!"
+    },
+    {
+      "id": "halay-007",
+      "title": "Gelin Alayı Geliyor",
+      "genre": "Halay",
+      "mood": "düğün, mutluluk",
+      "bpm": 126,
+      "durationSec": 194.5,
+      "sizeBytes": 4691955,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yolun başında göründü kalabalık\nDavul zurna önde, gelin alayı geliyor\nGelin süslü arabada, yüzünde bir mutluluk\nHerkes yol kenarında, alkışlıyor\n\nGelin alayı geliyor, açın yolu\nDavul çalsın, zurna söylesin\nGelin alayı geliyor, mutluluk dolu\nBütün köy bu düğünde oynasın\n\nDamat karşıladı gelini kapıda\nİkisi de güldü, gözleri parladı\nSonra başladılar halaya birlikte\nDavetliler katıldı, halka büyüdü\n\nGelin alayı geliyor, açın yolu\nDavul çalsın, zurna söylesin\nGelin alayı geliyor, mutluluk dolu\nBütün köy bu düğünde oynasın\n\nMutluluklar dileriz yeni çifte\nÖmür boyu el ele yürüsünler\n\nMutluluk dolu!"
+    },
+    {
+      "id": "halay-008",
+      "title": "Yayla Şenliğinde Halay",
+      "genre": "Halay",
+      "mood": "şenlik, doğa",
+      "bpm": 120,
+      "durationSec": 191.1,
+      "sizeBytes": 4613732,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yaylada şenlik var, obalar toplandı\nÇadırlar kuruldu, kazanlar kaynadı\nÖğleden sonra başladı oyunlar\nDavul zurna sesi dağlarda yankılandı\n\nYayla şenliğinde halay çekilir\nSerin rüzgârda mendiller sallanır\nYayla şenliğinde halay çekilir\nDağlar bile bu neşeye katılır\n\nGençler yarışır, yaşlılar sohbet eder\nÇocuklar ayran içer, koşar çimenlerde\nAkşam ateş yakılır, halay yine başlar\nYıldızların altında sürer eğlence\n\nYayla şenliğinde halay çekilir\nSerin rüzgârda mendiller sallanır\nYayla şenliğinde halay çekilir\nDağlar bile bu neşeye katılır\n\nDağlar bile katılır"
+    },
+    {
+      "id": "halay-009",
+      "title": "Halayın Sonu Yok",
+      "genre": "Halay",
+      "mood": "coşkulu, bitmeyen neşe",
+      "bpm": 132,
+      "durationSec": 193.4,
+      "sizeBytes": 4665903,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Akşam başladı halay, gece oldu\nKimse bırakmak istemiyor oyunu\nDavulcu yoruldu ama bırakmadı\nZurnacı üfledi, herkes coştu\n\nHalayın sonu yok, devam edin\nSabaha kadar oynayalım, gülümseyin\nHalayın sonu yok, durmayın hiç\nDavul vurdukça ayaklar yerinde durmaz\n\nBir halka bitti, yenisi başladı\nYorulan dinlendi, sonra yine katıldı\nBu oyun böyle, bitmez kolay kolay\nHalayın sonu yok, neşesi sonsuz\n\nHalayın sonu yok, devam edin\nSabaha kadar oynayalım, gülümseyin\nHalayın sonu yok, durmayın hiç\nDavul vurdukça ayaklar yerinde durmaz\n\nHalayın sonu yok!"
     },
     {
       "id": "pop-000",
