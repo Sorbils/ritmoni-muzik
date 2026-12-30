@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:46:20+03:00",
+  "updated": "2026-12-30T16:48:06+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -869,6 +869,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Kış günü dışarıda kar yağıyordu\nSen ellerimi tuttun, ısıttın\nO an anladım, üşümek ne demek bilmem\nSen yanımda olduğun sürece\n\nSen de benim ellerimi tutardın\nSoğuk günlerde cebine koyardın\nBirlikte yürürdük kar altında\nAyak izlerimiz yan yana kalırdı\n\nEllerin sıcacık, kalbim sıcacık\nSeninle kış bile bahar gibi\nEllerin sıcacık, bırakma hiç\nBu sıcaklık ömrümce sürsün\n\nKar yağar, yıllar geçer\nAma ellerimiz hiç ayrılmaz\n\nEllerin sıcacık, kalbim sıcacık\nSeninle kış bile bahar gibi\nEllerin sıcacık, bırakma hiç\nBu sıcaklık ömrümce sürsün\n\nBırakma hiç"
+    },
+    {
+      "id": "slow-004",
+      "title": "Yavaşça Sev Beni",
+      "genre": "Slow",
+      "mood": "sakin, romantik",
+      "bpm": 62,
+      "durationSec": 191.2,
+      "sizeBytes": 4613829,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Acele etme, zamanımız var\nOtur yanıma, anlat bana gününü\nDışarıda hayat hızlı akıyor\nAma burada, seninle, her şey yavaş\n\nSevgi aceleye gelmez\nSabırla büyür, güzelleşir\n\nYavaşça sev beni, usul usul\nHer anın tadını çıkaralım birlikte\nYavaşça sev beni, acele etmeden\nKalbim seni beklemeyi bilir\n\nBir çay demleyelim, karşılıklı içelim\nPencereden yağmuru izleyelim\nKonuşmasak da olur, susmak da güzel\nYeter ki yanımda ol sen\n\nYavaşça sev beni, usul usul\nHer anın tadını çıkaralım birlikte\nYavaşça sev beni, acele etmeden\nKalbim seni beklemeyi bilir\n\nYavaşça, usul usul"
+    },
+    {
+      "id": "slow-006",
+      "title": "Sana Sakladığım Şarkı",
+      "genre": "Slow",
+      "mood": "içten, duygusal",
+      "bpm": 74,
+      "durationSec": 194.6,
+      "sizeBytes": 4696446,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/slow-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir şarkı yazdım senin için\nKimseye dinletmedim yıllarca\nİçinde senin gülüşün, senin sesin\nİçinde sana söyleyemediklerim\n\nBugün cesaretimi topladım\nBu şarkıyı sana söyleyeceğim\n\nSana sakladığım şarkı bu\nHer notasında sen varsın\nSana sakladığım şarkı bu\nDinle, kalbim senin için çalıyor\n\nBelki sesim titrer söylerken\nBelki kelimeler karışır birbirine\nAma bil ki her kelime gerçek\nHer nota kalbimden geliyor\n\nSana sakladığım şarkı bu\nHer notasında sen varsın\nSana sakladığım şarkı bu\nDinle, kalbim senin için çalıyor\n\nKalbim senin için çalıyor"
     }
   ]
 }
