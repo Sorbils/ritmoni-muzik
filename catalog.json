@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:36:10+03:00",
+  "updated": "2026-12-30T16:37:42+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -645,6 +645,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Müzik başlayınca yerimde duramam\nAyaklarım kendi kendine tempo tutar\nArkadaşlarım çağırır, hadi gel ortaya\nBu gece dertleri bıraktık kapıda\n\nEller yukarı, ışıklar dönüyor\nHerkes aynı ritimde gülüyor\n\nDans pistinin ortasında buluşalım\nSabaha kadar hiç durmadan oynayalım\nDans pistinin ortasında unutalım her şeyi\nMüzik çalsın, kalbimiz atsın birlikte\n\nBir sağa, bir sola, dönelim etrafımızda\nKimse bakmıyor nasıl dans ettiğimize\nÖnemli olan eğlenmek, birlikte olmak\nBu gece bizim, bırak aksın zaman\n\nDans pistinin ortasında buluşalım\nSabaha kadar hiç durmadan oynayalım\nDans pistinin ortasında unutalım her şeyi\nMüzik çalsın, kalbimiz atsın birlikte\n\nDans et, dans et, durma hiç"
+    },
+    {
+      "id": "pop-008",
+      "title": "Eski Mahalle Arkadaşlarım",
+      "genre": "Pop",
+      "mood": "nostaljik, sıcak",
+      "bpm": 110,
+      "durationSec": 201.7,
+      "sizeBytes": 4867430,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Top oynardık akşama kadar sokakta\nAnnelerimiz seslenirdi pencereden bize\nBir ekmeği bölüşürdük beş kişi\nO günlerin tadı hâlâ damağımda\n\nYıllar geçti, büyüdük, dağıldık\nAma o dostluk hiç eskimedi\n\nEski mahalle arkadaşlarım, neredesiniz\nBir gün yine o sokakta buluşalım\nEski mahalle arkadaşlarım, hatırlayın\nÇocukluğumuz orada, hep bizimle\n\nŞimdi herkes bir şehirde, bir işte\nAma bir mesaj yeter, döneriz o günlere\nGülüşlerimiz aynı, şakalarımız aynı\nMesafe uzak olsa da kalpler yakın\n\nEski mahalle arkadaşlarım, neredesiniz\nBir gün yine o sokakta buluşalım\nEski mahalle arkadaşlarım, hatırlayın\nÇocukluğumuz orada, hep bizimle\n\nBir top, bir sokak, bir yaz akşamı\nEn güzel anılarımız orada kaldı\n\nBuluşalım yine o sokakta"
+    },
+    {
+      "id": "pop-009",
+      "title": "Sonbahar Rüzgârı",
+      "genre": "Pop",
+      "mood": "hüzünlü ama umutlu",
+      "bpm": 100,
+      "durationSec": 193.4,
+      "sizeBytes": 4668618,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yapraklar sarardı, düştü kaldırıma\nRüzgâr savurdu onları bir o yana bir bu yana\nMontumu giydim, çıktım park yoluna\nSonbahar gelmiş, haber vermeden bana\n\nHer mevsimin kendine göre güzelliği var\nDeğişmek de hayatın bir parçası\n\nSonbahar rüzgârı, savur beni de\nEski dertleri götür uzaklara\nSonbahar rüzgârı, fısılda bana\nHer bitiş yeni bir başlangıçtır aslında\n\nKestaneci köşede yaktı ateşini\nSıcak kestane kokusu sardı caddeyi\nBir bardak çay aldım, oturdum banka\nİzledim yaprakların dansını havada\n\nSonbahar rüzgârı, savur beni de\nEski dertleri götür uzaklara\nSonbahar rüzgârı, fısılda bana\nHer bitiş yeni bir başlangıçtır aslında\n\nSonbahar rüzgârı, fısılda bana"
+    },
+    {
+      "id": "pop-010",
+      "title": "Hayaller Bavulda",
+      "genre": "Pop",
+      "mood": "hayalperest, kararlı",
+      "bpm": 114,
+      "durationSec": 194.1,
+      "sizeBytes": 4683731,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir bavul hazırladım, içine koydum hayallerimi\nBir de cesaret, bir de biraz sabır ekledim\nKapıyı açtım, dışarıda koca bir dünya\nBilmediğim yollar beni bekliyor uzakta\n\nKorksam da yürürüm, durmam hiç\nHayallerin peşinden gitmek gerek\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nTren kalktı, camdan el salladım şehre\nYeni insanlar, yeni yerler, yeni hikâyeler\nYorulursam dinlenirim bir gölgede\nSonra yine devam ederim yoluma\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nBir gün dönüp bakacağım geriye\nİyi ki yürümüşüm diyeceğim\n\nYol açık önümde"
     }
   ]
 }
