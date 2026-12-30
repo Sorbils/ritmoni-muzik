@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:31:45+03:00",
+  "updated": "2026-12-30T17:35:16+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -281,6 +281,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Aynı şehirdeyiz ama çok uzağız\nSen öbür uçta, ben bu uçta yaşarım\nAynı gökyüzüne bakarız belki geceleri\nAma yollarımız hiç kesişmez artık\n\nŞehrin öbür ucunda bir yerde sen varsın\nBen burada seni düşünür, seni anarım\nŞehrin öbür ucunda, bir vapur, bir otobüs\nAma aramızdaki mesafe yollardan uzun\n\nBazen kalabalığın içinde seni görür gibi olurum\nKoşarım ardından, döner bakarım, başkasıdır\nSonra gülerim kendi hâlime, biraz da hüzünle\nİnsan sevdiğini her yerde arar işte\n\nŞehrin öbür ucunda bir yerde sen varsın\nBen burada seni düşünür, seni anarım\nŞehrin öbür ucunda, bir vapur, bir otobüs\nAma aramızdaki mesafe yollardan uzun\n\nBelki bir gün karşılaşırız bir durakta\nBelki o gün yeniden başlar her şey\n\nŞehrin öbür ucunda"
+    },
+    {
+      "id": "arabesk-016",
+      "title": "Kadehimde Adın Yazılı",
+      "genre": "Arabesk",
+      "mood": null,
+      "bpm": 76,
+      "durationSec": 193.4,
+      "sizeBytes": 4669138,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-016.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-016.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Meyhanenin köşesinde yine yalnızım\nKadehimde adın yazılı, silemiyorum\nGarson sorar \"Abi, bir dert mi var?\"\nGülerim, \"Yok\" derim, içim kanıyor\n\nKadehimde adın yazılı\nHer yudumda sen varsın, ah\nUnutmak için içiyorum\nAma her yudum seni hatırlatıyor\n\nŞarkılar çalar, hepsi senden bahseder\nKemancı gelir, tam yarama dokunur\n\"Çalma\" derim, \"çalma bu gece\"\nAma o çalar, ben ağlarım içimden\n\nKadehimde adın yazılı\nHer yudumda sen varsın, ah\nUnutmak için içiyorum\nAma her yudum seni hatırlatıyor\n\nBu gece de sabah olmayacak\nSensiz hiçbir gece bitmeyecek\n\nKadehimde adın yazılı\nHer yudumda sen varsın, ah\nUnutmak için içiyorum\nAma her yudum seni hatırlatıyor\n\nHer yudumda sen varsın"
     },
     {
       "id": "arabeskrap-001",
@@ -1415,6 +1429,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Seni bana vermediler, ağladım\nKara bağlar bağladım, yüreğime\nKöyün yolları uzun, dağları sarp\nKavuşamadık, kaldık hasretine\n\nÖlüm bile ayıramaz bizi\nToprak olsam yine ararım izini\nBu dünyada olmadı, öbüründe\nBekle beni, unutma sözünü\n\nBir mendil verdin, sakladım koynumda\nKokun hâlâ siner gecelerime\nYıllar geçse de değişmez bu sevda\nAdın yazılı kaldı kalbimin içine\n\nÖlüm bile ayıramaz bizi\nToprak olsam yine ararım izini\nBu dünyada olmadı, öbüründe\nBekle beni, unutma sözünü\n\nUnutma sözünü"
+    },
+    {
+      "id": "turku-015",
+      "title": "Ağla Sazım",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 192.0,
+      "sizeBytes": 4635200,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-015.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-015.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Ağla sazım, benim yerime ağla\nDilim lal oldu, söyleyemem\nTeline düşsün gözümün yaşı\nBu derdi kimselere diyemem\n\nAğla sazım, ağla\nYar gitti, yollar dağla\nAğla sazım, inle\nDerdimi bir sen dinle\n\nGece yarısı aldım seni koynuma\nBir türkü çaldım, yar duysun diye\nRüzgâr götürsün sesini uzağa\nBelki bir gün döner bu köye\n\nAğla sazım, ağla\nYar gitti, yollar dağla\nAğla sazım, inle\nDerdimi bir sen dinle\n\nDerdimi bir sen dinle"
     }
   ]
 }
