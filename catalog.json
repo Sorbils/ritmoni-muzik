@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:44:43+03:00",
+  "updated": "2026-12-30T18:56:50+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -799,6 +799,90 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Herkesin derdini dinlerim ben\nArkadaşlar gelir, anlatır, ağlar\n\"Sen güçlüsün\" derler, \"Sen bilirsin\"\nBen de dinlerim, öğüt veririm\nAma kimse sormaz bana\n\"Sen nasılsın?\" diye, bir kez olsun\nBen de sormam zaten, alıştım\nKırık kalp tamircisiyim, kendi kalbim kırık\n\nKırık kalp tamircisi\nHerkesi onarır, kendini bırakır\nKırık kalp tamircisi\nKim tamir edecek beni, söyle\n\nGeçen gece biri aradı, ağlıyordu\nSaat dörttü, açtım, dinledim\nSabaha kadar konuştuk, rahatladı\nSonra kapattı, \"Sağ ol\" dedi\nBen uyuyamadım, düşündüm\nBenim derdimi kim dinleyecek\nBelki bu şarkı, belki bu ritim\nBelki bir gün biri sorar bana da\n\nKırık kalp tamircisi\nHerkesi onarır, kendini bırakır\nKırık kalp tamircisi\nKim tamir edecek beni, söyle\n\nKim tamir edecek beni"
+    },
+    {
+      "id": "dertlirap-029",
+      "title": "Eski Mahalle Yeni Ben",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.9,
+      "sizeBytes": 4692784,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-029.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-029.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Eski mahalleye döndüm yıllar sonra\nSokaklar daralmış, evler küçülmüş\nÇocukken dev gibi gelen duvarlar\nŞimdi belime geliyor, şaşırdım\nBakkal amca yok artık, dükkân kapalı\nTop oynadığımız arsa bina olmuş\nArkadaşlar dağılmış, herkes bir yerde\nSadece anılar kalmış bu sokakta\n\nEski mahalle, yeni ben\nDeğişmiş her şey, değişmişim ben\nEski mahalle, yeni ben\nAma içimdeki çocuk hâlâ burada\n\nBizim evin önünde durdum biraz\nPencerede başka bir aile\nAnnem perdeyi açardı eskiden\n\"Oğlum, geç oldu\" diye seslenirdi\nŞimdi kimse seslenmiyor\nAnnem de yok, babam da yok\nYürüdüm, uzaklaştım yavaşça\nArkamda kaldı çocukluğum\n\nEski mahalle, yeni ben\nDeğişmiş her şey, değişmişim ben\nEski mahalle, yeni ben\nAma içimdeki çocuk hâlâ burada\n\nİçimdeki çocuk hâlâ burada"
+    },
+    {
+      "id": "dertlirap-030",
+      "title": "Yastığım Islak",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 187.9,
+      "sizeBytes": 4546872,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-030.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-030.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabah uyandım, yastığım ıslak\nRüyamda yine sen vardın, gülüyordun\nUyanınca gerçek yüzüme çarptı\nSen yoksun, gideli aylar oldu\nGündüz idare ediyorum, çalışıyorum\nAma gece rüyalar bana ihanet ediyor\nHer gece seni getiriyor karşıma\nHer sabah yeniden kaybediyorum\n\nYastığım ıslak, rüyamda sen\nUyanınca yine yalnızım ben\nYastığım ıslak, her sabah aynı\nRüyalar bile acıtıyor beni\n\nUyku ilacı aldım, fayda etmedi\nGeç saatlere kadar oturdum, yoruldum\nAma gözlerimi kapattığım an\nYine sen, yine o gülüşün\nBelki bir gün rüyalar da unutur\nBelki bir gün kuru kalır yastığım\nO güne kadar dayanırım\nAma her sabah biraz daha zor\n\nYastığım ıslak, rüyamda sen\nUyanınca yine yalnızım ben\nYastığım ıslak, her sabah aynı\nRüyalar bile acıtıyor beni\n\nRüyalar bile acıtıyor"
+    },
+    {
+      "id": "dertlirap-031",
+      "title": "Babamın Sessiz Vedası",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 76,
+      "durationSec": 193.3,
+      "sizeBytes": 4678836,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-031.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-031.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Babam hastaydı, bilmiyorduk\nKimseye söylememiş, saklamış\n\"İyiyim\" dermiş doktordan çıkınca\nAnneme bile anlatmamış\nSon günlerinde çağırdı beni\nYanına oturdum, elini tuttum\n\"Oğlum, güçlü ol\" dedi sadece\nBaşka bir şey demedi, gülümsedi\n\nBabamın sessiz vedası\nBir söz, bir gülüş, bir bakış\nBabamın sessiz vedası\nİçimde hep yaşayacak\n\nGittikten sonra odasını topladım\nÇekmecede bir defter buldum\nİçinde bize yazılmış mektuplar\nHer birimize ayrı ayrı\nBana yazdığında \"Gurur duyuyorum\" demiş\nOkudum, ağladım saatlerce\nHayattayken söyleyemediği her şeyi\nYazmış babam, sessizce\n\nBabamın sessiz vedası\nBir söz, bir gülüş, bir bakış\nBabamın sessiz vedası\nİçimde hep yaşayacak\n\nSessizce veda ettin, baba"
+    },
+    {
+      "id": "dertlirap-032",
+      "title": "Kimse Duymasın Sesimi",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 194.3,
+      "sizeBytes": 4702057,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-032.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-032.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Odamın kapısını kilitledim\nKulaklığı taktım, sesi açtım\nKendi sesimi duymak istemiyorum\nKendi düşüncelerimden kaçıyorum\nDışarıda hayat devam ediyor\nİnsanlar gülüyor, konuşuyor\nBen burada karanlıkta\nKendimle kavga ediyorum\n\nKimse duymasın sesimi\nKimse görmesin hâlimi\nKimse duymasın sesimi\nBu gece yalnız kalmak istiyorum\n\nAnnem kapıyı çaldı, \"Yemek hazır\"\n\"Geliyorum\" dedim, ama gitmedim\nSofrada yerim boş kaldı yine\nBiliyorum, annem üzülür\nAma çıkamam bu odadan şimdi\nYüzümü toparlayamam\nBiraz daha kalayım burada\nSonra çıkarım, gülümserim\n\nKimse duymasın sesimi\nKimse görmesin hâlimi\nKimse duymasın sesimi\nBu gece yalnız kalmak istiyorum\n\nBu gece yalnız kalmak istiyorum"
+    },
+    {
+      "id": "dertlirap-033",
+      "title": "Gözlerim Yolda Kaldı",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 189.8,
+      "sizeBytes": 4595030,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-033.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-033.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "\"Bir hafta sonra dönerim\" dedin\nBir hafta oldu bir ay, bir ay bir yıl\nHer gün pencereye bakıyorum\nHer araba sesinde koşuyorum kapıya\nKomşular acıyarak bakıyor bana\n\"Unut artık\" diyorlar, \"Gelmez o\"\nAma ben biliyorum, söz verdin\nSen sözünden dönmezsin, değil mi\n\nGözlerim yolda kaldı\nBeklemekten yoruldum\nGözlerim yolda kaldı\nSen gelmedin, ben yaşlandım\n\nMektupların kesildi bir zaman sonra\nTelefonun hiç açılmadı\nBaşka bir şehirde, başka bir hayat\nBelki de başka biri var yanında\nYine de her akşam bakıyorum yola\nAlışkanlık mı, umut mu, bilmem\nBelki bir gün gelirsin gerçekten\nO gün ne derim sana, onu da bilmem\n\nGözlerim yolda kaldı\nBeklemekten yoruldum\nGözlerim yolda kaldı\nSen gelmedin, ben yaşlandım\n\nSen gelmedin"
+    },
+    {
+      "id": "dertlirap-034",
+      "title": "Bir Ekmek Bir Umut",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 189.1,
+      "sizeBytes": 4580375,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-034.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-034.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabahın köründe fırının önünde sıra\nElimde bozuk para, annemin verdiği\nSıcak ekmeğin kokusu sarar sokağı\nEve koşarım, kardeşim kapıda bekler\nKahvaltıda çay, peynir, zeytin az\nAma paylaşınca yeter hepimize\nBabam iş arar her gün, bulamaz\nYine de \"Düzelecek\" der, gülümser\n\nBir ekmek bir umut, yeter bize\nSofrada sevgi varsa, doyarız\nBir ekmek bir umut, bırakmayız\nBir gün bizim de yüzümüz güler\n\nOkuldan sonra pazarda çalışırım\nAkşam kasaları taşırım, yorulurum\nAma eve biraz para götürürüm\nAnnemin gözlerindeki gurur yeter\nZor günler geçecek, biliyorum\nBu mahalle, bu insanlar, bu aile\nBirbirimize tutunarak ayaktayız\nBir ekmek bir umut, vazgeçmeyiz\n\nBir ekmek bir umut, yeter bize\nSofrada sevgi varsa, doyarız\nBir ekmek bir umut, bırakmayız\nBir gün bizim de yüzümüz güler\n\nBir gün bizim de yüzümüz güler"
     },
     {
       "id": "halay-001",
