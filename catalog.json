@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:18:56+03:00",
+  "updated": "2026-12-30T19:26:00+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -967,6 +967,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Masada iki fincan, biri soğumuş\nSöyleyeceklerim dilimde donmuş\nGözlerin kapıya bakıyordu\nBen susuyordum, sen anlıyordun\n\nKeşke o an konuşsaydım\nBir kelimeyle tutsaydım\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nTelefonumda adın hâlâ duruyor\nParmağım üstünde, cesaret bulamıyor\nBelki sen de aynı yerde bekliyorsun\nBelki çoktan unuttun, bilmiyorum\n\nKeşke o an konuşsaydım\nBir kelimeyle tutsaydım\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nBir gün karşılaşırsak\nSöylerim hepsini, bu kez susmam\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nBu kez susmam"
+    },
+    {
+      "id": "duygusalpop-002",
+      "title": "Son Vapur Kalktı",
+      "genre": "Duygusal Pop",
+      "mood": "bittersweet farewell",
+      "bpm": 88,
+      "durationSec": 192.4,
+      "sizeBytes": 4655325,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "İskelede bekledim, gelmedin\nMartılar bağırdı, sen duymadın\nSaat altıyı geçti, hava karardı\nSon vapur kalktı, sen yine yoktun\n\nBelki bir bahanen vardı\nBelki de hiç gelmeyecektin\n\nSon vapur kalktı, ben kaldım\nElimde iki bilet, ıslandım\nSon vapur kalktı, gitti umut\nSen gelmedin, ben yine bekledim\n\nTelefonun kapalı, mesajım gitti\nYağmur başladı, montum ıslandı\nEve dönerken düşündüm hep\nNerede yanlış yaptım, neyi kaçırdım\n\nBelki bir bahanen vardı\nBelki de hiç gelmeyecektin\n\nSon vapur kalktı, ben kaldım\nElimde iki bilet, ıslandım\nSon vapur kalktı, gitti umut\nSen gelmedin, ben yine bekledim\n\nYarın yine gelirim buraya\nBelki bu kez gelirsin, kim bilir\n\nSon vapur kalktı, ben kaldım\nElimde iki bilet, ıslandım\nSon vapur kalktı, gitti umut\nSen gelmedin, ben yine bekledim\n\nSen gelmedin"
+    },
+    {
+      "id": "duygusalpop-003",
+      "title": "Bir Kahve Daha",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 192.8,
+      "sizeBytes": 4667768,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Köşedeki kafede aynı masa\nGarson bilir artık, sormadan getirir\nCam kenarında senin yerin boş\nBen yine de iki kişilik otururum\n\nSaatler geçer, kapı her açıldığında\nBaşımı kaldırırım, sen misin diye\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nDışarıda insanlar koşuşturur\nHerkes bir yere yetişir, ben kalırım\nKitabım açık, ama okuyamam\nHer satırda senin adını ararım\n\nSaatler geçer, kapı her açıldığında\nBaşımı kaldırırım, sen misin diye\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nHesabı öderim, kalkarım yavaşça\nYarın yine gelirim, aynı saatte\n\nBir kahve daha, belki gelirsin\nBir saat daha, belki dönersin\nSoğuyan fincanlar gibi umudum\nAma yine de beklerim, bir kahve daha\n\nBir kahve daha"
     },
     {
       "id": "halay-001",
