@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:34:03+03:00",
+  "updated": "2026-12-30T16:35:08+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -575,6 +575,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Perdeyi araladım, içeri doldu ışık\nMasada yarım kalmış bir fincan, bir de kaşık\nDışarıda kuşlar erkenden başlamış güne\nBen de bugün yeniden başlıyorum kendime\n\nDün ne olduysa kalsın geride\nYeni bir sayfa açtım defterimde\n\nPenceremdeki güneş, hoş geldin bana\nİçimdeki neşe taşsın sokağa\nBir adım, bir gülüş, bir şarkı daha\nBugün güzel şeyler olacak galiba\n\nAyakkabılarımı giydim, çıktım yokuşa\nFırından taze ekmek kokusu yayıldı havaya\nSelam verdim komşuma, o da güldü bana\nKüçük şeyler yetiyor mutlu olmaya\n\nPenceremdeki güneş, hoş geldin bana\nİçimdeki neşe taşsın sokağa\nBir adım, bir gülüş, bir şarkı daha\nBugün güzel şeyler olacak galiba\n\nHoş geldin güneş, hoş geldin bana"
+    },
+    {
+      "id": "pop-002",
+      "title": "Şehrin Işıkları Yanınca",
+      "genre": "Pop",
+      "mood": "enerjik, şehirli",
+      "bpm": 122,
+      "durationSec": 193.4,
+      "sizeBytes": 4669614,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Akşam olunca değişir bu şehrin yüzü\nVitrinler parlar, caddeler giyer ışığı\nKöprüden geçerim, altımda akar sular\nKalbimde bir heyecan, cebimde planlar\n\nKalabalık içinde bir ritim duyarım\nAdımlarımı ona göre ayarlarım\n\nŞehrin ışıkları yanınca başlar gece\nHer köşede bir hikâye, her yüzde bir heves\nŞehrin ışıkları yanınca dans eder sokak\nGel benimle, bu gece bizim olacak\n\nMeydanda müzisyenler çalar eski bir ezgi\nÇocuklar koşar, simitçi bağırır keyifle\nYorgunluk kalır geride, iş biter, gün döner\nBu şehir geceleri yeniden doğar\n\nŞehrin ışıkları yanınca başlar gece\nHer köşede bir hikâye, her yüzde bir heves\nŞehrin ışıkları yanınca dans eder sokak\nGel benimle, bu gece bizim olacak\n\nIşıklar sönse de içimde kalır\nBu şehrin ritmi hiç susmaz\n\nYanar ışıklar, başlar gece"
+    },
+    {
+      "id": "pop-004",
+      "title": "İki Kişilik Yolculuk",
+      "genre": "Pop",
+      "mood": "romantik, umutlu",
+      "bpm": 104,
+      "durationSec": 206.2,
+      "sizeBytes": 4973586,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir bilet aldım, yönü belli değil\nYanımda sen olunca yol kısa gelir\nCamdan dışarı akar tarlalar, dağlar\nSen gülünce içimde bahar başlar\n\nBir çanta hazırladım, içi hayallerle dolu\nNereye gidersek gidelim, seninle güzel her yolu\nRadyoda çalan şarkıya eşlik ederiz\nHer durakta yeni bir anı biriktiririz\n\nİki kişilik bir yolculuk bu\nHaritasız ama yönümüz doğru\nYol uzun olsa da korkmam hiç\nSen yanımdayken her yer ev gibi\n\nGece iner, yıldızlar yol gösterir\nBiz yine de birlikte ilerleriz\n\nİki kişilik bir yolculuk bu\nHaritasız ama yönümüz doğru\nYol uzun olsa da korkmam hiç\nSen yanımdayken her yer ev gibi\n\nSeninle her yer ev gibi"
     }
   ]
 }
