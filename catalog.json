@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:42:50+03:00",
+  "updated": "2026-12-30T17:47:59+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -359,7 +359,7 @@
       "mood": null,
       "bpm": 76,
       "durationSec": 193.5,
-      "sizeBytes": 4670736,
+      "sizeBytes": 4698081,
       "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-022.mp3",
       "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-022.jpg",
       "aiGenerated": true,
@@ -373,7 +373,7 @@
       "mood": null,
       "bpm": 74,
       "durationSec": 194.6,
-      "sizeBytes": 4700041,
+      "sizeBytes": 4729177,
       "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-023.mp3",
       "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-023.jpg",
       "aiGenerated": true,
@@ -491,6 +491,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Küçük yaşta öğrendim hayatın sertini\nBabam erken gitti, annem taşıdı derdimi\nOkul çantamda kitap yerine sorumluluk\nArkadaşlar oynarken ben çalıştım, sustum\nBüyüdüm sonra, aşk geldi kapıma\nSandım ki bu sefer kader güler bana\nAma o da gitti, bıraktı yarı yolda\nDertlerim benimle, hep aynı sokakta\n\nDertlerim benimle, gölgem gibi\nNereye gitsem peşimde, bırakmaz beni\nDertlerim benimle, alıştım artık\nGülsem de ağlasam da kalbim yanık\n\nKimseye anlatmam, yük olmasın\nHerkesin kendi yarası var, bilirim\nKalemim tek dostum, defterim sırdaşım\nYazdıkça hafifler bu dağ gibi taş\nBir gün güneş doğar belki bize de\nAnnemin yüzü güler, bu ev şenlenir\nO güne kadar dişimi sıkarım\nDertlerim benimle ama umudum da yanımda\n\nDertlerim benimle, gölgem gibi\nNereye gitsem peşimde, bırakmaz beni\nDertlerim benimle, alıştım artık\nGülsem de ağlasam da kalbim yanık\n\nKalbim yanık"
+    },
+    {
+      "id": "dertlirap-006",
+      "title": "Kül Tablası Doldu",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 192.1,
+      "sizeBytes": 4636270,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kül tablası doldu, saat yine üç\nSokak ıssız, içimde koca bir hiç\nSenin bıraktığın kazak hâlâ askıda\nKokusu gitmiş ama yeri duruyor kapıda\nKimseye kızmıyorum, kendime bile\nSadece yoruldum bu bitmeyen çile\nArkadaşlar arar, açmam telefonu\nSesim titrerse anlarlar, istemem soru\n\nKül tablası doldu, gece bitmedi\nSen gideli içimde yangın dinmedi\nBir nefes daha, bir anı daha\nSensiz bu oda bana dar geliyor, ah\n\nMasanın üstünde yarım kalmış defter\nİçinde senin adın, her sayfada bir yer\nSilmek istedim, elim varmadı\nKalem kırıldı, mürekkep akmadı\nSabah olacak, biliyorum, yine aynı\nAynada solgun bir yüz, gözler kanlı\nYine de kalkarım, işe giderim\nİçimdeki bu şarkıyı kimseye vermem\n\nKül tablası doldu, gece bitmedi\nSen gideli içimde yangın dinmedi\nBir nefes daha, bir anı daha\nSensiz bu oda bana dar geliyor, ah\n\nSensiz bu oda dar geliyor"
     },
     {
       "id": "halay-001",
