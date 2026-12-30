@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:30:11+03:00",
+  "updated": "2026-12-30T16:32:42+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -477,6 +477,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Akşam oldu, loş bir lamba yaktım\nOda yumuşak bir ışıkla doldu\nGünün yorgunluğu yavaşça geçti\nKoltuğa uzandım, gözlerimi dinlendirdim\n\nLoş bir lamba altında dinlenirim\nGünün telaşı uzakta kalır\nLoş bir lamba altında düşünürüm\nSessizlik bana iyi gelir\n\nDışarıdan hafif sesler gelir\nBir araba geçer, sonra yine sessizlik\nBen bugünü düşünürüm, güzel anları\nKüçük mutlulukları biriktiririm içimde\n\nLoş bir lamba altında dinlenirim\nGünün telaşı uzakta kalır\nLoş bir lamba altında düşünürüm\nSessizlik bana iyi gelir\n\nSessizlik bana iyi gelir"
+    },
+    {
+      "id": "lofi-006",
+      "title": "Defterin Kenarına",
+      "genre": "Lo-fi",
+      "mood": "nostaljik, sakin",
+      "bpm": 74,
+      "durationSec": 192.1,
+      "sizeBytes": 4633872,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Ders dinlerken sıkılırdım bazen\nDefterin kenarına resimler çizerdim\nKüçük evler, ağaçlar, bir de güneş\nHayallerim o kenarlarda büyüdü\n\nDefterin kenarına çizdim hayallerimi\nKüçük çizgiler, büyük umutlar\nDefterin kenarına yazdım içimden geçenleri\nO defter hâlâ durur bir yerde\n\nŞimdi o defteri buldum bir kutuda\nSayfaları sararmış, çizimler hâlâ orada\nGülümsedim, o çocuğu hatırladım\nHayallerinin peşinden giden çocuğu\n\nDefterin kenarına çizdim hayallerimi\nKüçük çizgiler, büyük umutlar\nDefterin kenarına yazdım içimden geçenleri\nO defter hâlâ durur bir yerde\n\nKüçük çizgiler, büyük umutlar"
+    },
+    {
+      "id": "lofi-007",
+      "title": "Sakin Bir Pazar Sabahı",
+      "genre": "Lo-fi",
+      "mood": "huzurlu, tembel",
+      "bpm": 76,
+      "durationSec": 192.5,
+      "sizeBytes": 4647770,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Pazar sabahı, alarm yok bugün\nGüneş perdenin arasından süzülür\nYatakta biraz daha kalırım\nDışarıda kuşlar şarkı söyler\n\nSakin bir pazar sabahı\nAcele yok, telaş yok\nSakin bir pazar sabahı\nKendime ayırdığım bir gün\n\nKalkarım, kahvaltı hazırlarım\nZeytin, peynir, domates, taze ekmek\nBalkona çıkarım, çayımı içerim\nMahalle yavaş yavaş uyanır\n\nSakin bir pazar sabahı\nAcele yok, telaş yok\nSakin bir pazar sabahı\nKendime ayırdığım bir gün\n\nBazen hiçbir şey yapmamak\nEn güzel şeydir\n\nSakin bir pazar sabahı"
+    },
+    {
+      "id": "lofi-008",
+      "title": "Kulaklıkta Uzak Bir Şehir",
+      "genre": "Lo-fi",
+      "mood": "hayalperest, sakin",
+      "bpm": 82,
+      "durationSec": 194.1,
+      "sizeBytes": 4686840,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kulaklığımı takarım, müzik başlar\nBir anda başka bir yerde bulurum kendimi\nUzak bir şehir, hiç görmediğim sokaklar\nMüziğin içinde gezinirim oralarda\n\nKulaklıkta uzak bir şehir\nBeni alır götürür hayallere\nKulaklıkta uzak bir şehir\nMüzik en güzel yolculuktur\n\nYürürüm caddede, ama duymam gürültüyü\nKendi ritmimde ilerlerim kalabalıkta\nBir şarkı biter, yenisi başlar\nYolculuk devam eder içimde\n\nKulaklıkta uzak bir şehir\nBeni alır götürür hayallere\nKulaklıkta uzak bir şehir\nMüzik en güzel yolculuktur\n\nMüzik en güzel yolculuktur"
     },
     {
       "id": "pop-000",
