@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:37:42+03:00",
+  "updated": "2026-12-30T16:39:26+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -687,6 +687,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Bir bavul hazırladım, içine koydum hayallerimi\nBir de cesaret, bir de biraz sabır ekledim\nKapıyı açtım, dışarıda koca bir dünya\nBilmediğim yollar beni bekliyor uzakta\n\nKorksam da yürürüm, durmam hiç\nHayallerin peşinden gitmek gerek\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nTren kalktı, camdan el salladım şehre\nYeni insanlar, yeni yerler, yeni hikâyeler\nYorulursam dinlenirim bir gölgede\nSonra yine devam ederim yoluma\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nBir gün dönüp bakacağım geriye\nİyi ki yürümüşüm diyeceğim\n\nYol açık önümde"
+    },
+    {
+      "id": "rap-001",
+      "title": "Erken Kalkan Kazanır",
+      "genre": "Rap",
+      "mood": "kararlı, motive edici",
+      "bpm": 90,
+      "durationSec": 193.8,
+      "sizeBytes": 4678432,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sabahın körü, alarm çalar, ben çoktan ayaktayım\n\nGözlerimi açarım, şehir daha uykuda\nAyakkabımı bağlarım, hedefim hep aklımda\nKimse görmez gece yaptığım çalışmayı\nHerkes görür sonunda ortaya çıkan başarıyı\nDüştüm mü kalkarım, bu işin kuralı bu\nVazgeçmek yok bende, yol uzun olsa da\n\nErken kalkan kazanır, ben erken kalktım\nHayallerim için her gün yeniden başladım\nErken kalkan kazanır, durmak yok bana\nEmek veren sonunda ulaşır muradına\n\nDefterimde planlar, duvarda bir takvim\nHer geçen gün biraz daha yaklaşır hedefim\nAnnem der ki oğlum, acele etme ama bırakma\nBen de dinlerim onu, devam ederim yola\nMahallede herkes bilir, ben sözümün eriyim\nBugün attığım adım, yarının temelidir\n\nErken kalkan kazanır, ben erken kalktım\nHayallerim için her gün yeniden başladım\nErken kalkan kazanır, durmak yok bana\nEmek veren sonunda ulaşır muradına\n\nSabahın körü, ben yine ayaktayım"
+    },
+    {
+      "id": "rap-002",
+      "title": "Otobüsün Arka Koltuğu",
+      "genre": "Rap",
+      "mood": "düşünceli, sakin",
+      "bpm": 86,
+      "durationSec": 189.9,
+      "sizeBytes": 4585616,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Otobüsün arka koltuğunda cam kenarı benim\nKulaklıkta ritim, dışarıda akıp giden şehir\nBir öğrenci kitap okur, bir dede gazete\nHerkesin yüzünde başka bir hikâye\nDuraklar geçer, insanlar iner, yenileri biner\nBen düşünürüm, bugün neler değişir\n\nOtobüsün arka koltuğu, benim küçük dünyam\nCamdan izlerim hayatı, yazarım aklıma\nOtobüsün arka koltuğu, yol uzun olsa da\nHer durak yeni bir başlangıç bana\n\nYağmur başlar, camda damlalar yarışır\nBir çocuk babasının elini sıkıca tutar\nŞoför sabırla bekler, kapılar açılır kapanır\nBu şehir her gün yeniden kurulur\nBen de kendi yolumu çizerim içimden\nVaracağım yer belli, umudum hep cebimde\n\nOtobüsün arka koltuğu, benim küçük dünyam\nCamdan izlerim hayatı, yazarım aklıma\nOtobüsün arka koltuğu, yol uzun olsa da\nHer durak yeni bir başlangıç bana\n\nSon durak, inerim, devam ederim"
+    },
+    {
+      "id": "rap-003",
+      "title": "Kalemimle Konuşurum",
+      "genre": "Rap",
+      "mood": "içten, güçlendirici",
+      "bpm": 92,
+      "durationSec": 189.9,
+      "sizeBytes": 4584015,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Söyleyemediklerimi yazarım bir deftere\nKalemim konuşur benim yerime geceleri\nKelimeler dizilir, olur bir melodi\nİçimdeki ses sonunda bulur kendini\nKimse bilmez kaç sayfa doldurdum\nAma her satırda biraz daha büyüdüm\n\nKalemimle konuşurum, o anlar beni\nKâğıda dökerim içimdeki her şeyi\nKalemimle konuşurum, susmam artık\nSözlerim benim, sesim artık açık\n\nBir zamanlar çekinirdim söz almaktan\nŞimdi sahnede söylerim yazdıklarımı rahatça\nKız kardeşim dinler, gözleri parlar\nDer ki abla, sen de yazabilirsin yarınlara\nBen de yazarım, hem kendim hem onun için\nHayaller kâğıtta başlar, sonra gerçek olur\n\nKalemimle konuşurum, o anlar beni\nKâğıda dökerim içimdeki her şeyi\nKalemimle konuşurum, susmam artık\nSözlerim benim, sesim artık açık\n\nBir kalem, bir defter, bir de cesaret\nGerisi gelir, yeter ki inan\n\nKalemim konuşur, ben dinlerim"
     }
   ]
 }
