@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:02:59+03:00",
+  "updated": "2026-12-30T19:10:57+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -911,6 +911,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Telefonum düştü, ekranı çatladı\nTam senin yüzünün üstünden geçiyor çatlak\nDeğiştirmedim, öyle kullanıyorum\nÇünkü o fotoğraf senin son fotoğrafın\nParmağım her kaydırmada takılır\nCam kesiği gibi, ama acıtmaz\nAsıl acıtan o gülüşün\nÇatlağın ardından bana bakması\n\nKırık ekranda fotoğrafın\nTıpkı kırık kalbim gibi\nKırık ekranda fotoğrafın\nNe tamir olur ne silinir\n\nTamirci \"Değiştirelim\" dedi\n\"Yok\" dedim, \"Böyle kalsın\"\nAnlamadı, tuhaf baktı\nNasıl anlatsam, anlamaz ki\nBazı kırıklar hatıradır\nBazı yaralar saklanır\nBu ekran gibi, bu kalp gibi\nİkisi de senin yüzünden kırık\n\nKırık ekranda fotoğrafın\nTıpkı kırık kalbim gibi\nKırık ekranda fotoğrafın\nNe tamir olur ne silinir\n\nNe tamir olur ne silinir"
+    },
+    {
+      "id": "dertlirap-037",
+      "title": "Gece Yarısı Hesabı",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 190.6,
+      "sizeBytes": 4615232,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-037.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-037.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gece yarısı masada faturalar\nElektrik, su, kira, okul taksidi\nHesap makinesi elimde, topluyorum\nTopladıkça yüzüm asılıyor\nMaaş belli, gider belli değil\nHer ay bir şey çıkar, bir şey artar\nAnnem \"İdare ederiz\" der\nBen bilirim, idare etmek ne demek\n\nGece yarısı hesabı\nRakamlar uyutmaz beni\nGece yarısı hesabı\nNasıl yeter, nasıl biter bu ay\n\nArkadaşlar tatile gitti yazın\nBen izin almadım, ek iş yaptım\nKıskanmam, ama bazen düşünürüm\nBizim de hakkımız değil mi biraz\nYine de şükrederim, sağlığımız var\nAilem yanımda, soframızda ekmek\nBir gün rahatlarız, inanıyorum\nO güne kadar hesap yaparım her akşam\n\nGece yarısı hesabı\nRakamlar uyutmaz beni\nGece yarısı hesabı\nNasıl yeter, nasıl biter bu ay\n\nBir gün rahatlarız"
+    },
+    {
+      "id": "dertlirap-038",
+      "title": "Yalnızlığın Adresi",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 195.0,
+      "sizeBytes": 4715067,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-038.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-038.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Benim adresim belli, herkes bilir\nAma yalnızlığın adresi benim evim\nKapıyı çalan olmaz, zil çalmaz\nPostacı bile uğramaz artık\nAkşamları ışığı yakmam bazen\nKaranlıkta oturmak daha kolay\nÇünkü ışıkta görüyorum boşluğu\nBoş sandalyeleri, boş duvarları\n\nYalnızlığın adresi burası\nGelmek isteyen olursa kapı açık\nYalnızlığın adresi burası\nAma kimse gelmez, kimse sormaz\n\nEskiden bu ev kalabalıktı\nAnnem, babam, kardeşlerim\nBayramlarda dolardı salon\nŞimdi sadece ben ve sessizlik\nBazen kendi kendime konuşurum\nSesimi duymak için belki\nSonra gülerim, acı bir gülüş\nYalnızlığın adresi, benim evim\n\nYalnızlığın adresi burası\nGelmek isteyen olursa kapı açık\nYalnızlığın adresi burası\nAma kimse gelmez, kimse sormaz\n\nKimse gelmez"
+    },
+    {
+      "id": "dertlirap-039",
+      "title": "Dönmeyeceğini Biliyorum",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 194.1,
+      "sizeBytes": 4693804,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-039.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-039.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dönmeyeceğini biliyorum\nAklım söylüyor, kalbim dinlemiyor\nEşyalarını topladın, gittin\nAnahtarını bıraktın masaya\nO anahtarı hâlâ saklıyorum\nBelki bir gün lazım olur diye\nAma biliyorum, o kapı\nBir daha senin için açılmayacak\n\nDönmeyeceğini biliyorum\nYine de bekliyorum her gece\nDönmeyeceğini biliyorum\nAma umut, inatçı bir şey\n\nArkadaşların söyledi, evlenmişsin\nMutluymuşsun, yüzün gülüyormuş\nSevindim senin için, gerçekten\nAma içimde bir şey koptu o an\nArtık beklemenin anlamı yok\nBiliyorum, kabul ediyorum\nAma o anahtarı yine de\nÇekmeceden çıkarıp atamıyorum\n\nDönmeyeceğini biliyorum\nYine de bekliyorum her gece\nDönmeyeceğini biliyorum\nAma umut, inatçı bir şey\n\nUmut, inatçı bir şey"
     },
     {
       "id": "halay-001",
