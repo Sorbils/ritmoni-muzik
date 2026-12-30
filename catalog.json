@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:51:24+03:00",
+  "updated": "2026-12-30T16:53:14+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -967,6 +967,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Sıladan bir mektup geldi, açtım ellerim titredi\nAnam yazmış oğlum diye, gözlerim yaşla doldu\nKöyün hâli, bağın hâli, hepsi satır satır\nOkudukça burnumda tüter o toprak kokusu\n\nSılam uzak, yolum uzun, gönlüm orada kaldı\nGurbet elde geçen günler saçlarıma ak saldı\nSıladan bir mektup geldi, içim ısındı yine\nBir gün dönerim köyüme, kavuşurum sevdiklerime\n\nBabamın selamı var, kardeşimin düğünü yakın\nHarman kalkmış, bağ bozulmuş, komşular iyi demiş\nMektubu katladım, koydum göğsümün üstüne\nHer gece açar okurum, sanki köydeymişim gibi\n\nSılam uzak, yolum uzun, gönlüm orada kaldı\nGurbet elde geçen günler saçlarıma ak saldı\nSıladan bir mektup geldi, içim ısındı yine\nBir gün dönerim köyüme, kavuşurum sevdiklerime\n\nBir gün dönerim köyüme"
+    },
+    {
+      "id": "turku-003",
+      "title": "Yaylaya Göç Vakti",
+      "genre": "Türkü",
+      "mood": "neşeli, pastoral",
+      "bpm": 110,
+      "durationSec": 194.6,
+      "sizeBytes": 4695940,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bahar geldi, karlar eridi, yayla yolu açıldı\nKoyunlar meledi, kuzular koştu, göç hazırlığı başladı\nKilimler sarıldı, çuvallar yüklendi katıra\nYaylaya çıkma vakti geldi, düştük dağ yoluna\n\nYayla yolu uzun olur, döne döne çıkılır\nSerin sular, yeşil çimen, yaylada can bulur\nYayla yolu uzun olur, türkülerle yürünür\nGöç vakti geldiğinde gönüller bir olur\n\nAkşam oldu, çadır kuruldu, ateş yakıldı ortaya\nSüt sağılır, yoğurt çalınır, sofra kurulur ortaya\nYıldızlar yakın görünür, hava temiz, gök berrak\nYaylanın gecesi başka, insan burada rahatlar\n\nYayla yolu uzun olur, döne döne çıkılır\nSerin sular, yeşil çimen, yaylada can bulur\nYayla yolu uzun olur, türkülerle yürünür\nGöç vakti geldiğinde gönüller bir olur\n\nKaval çalar çoban, sürüler döner ağıla\nDağların sesi karışır türkünün sesine\n\nYaylada can bulur"
+    },
+    {
+      "id": "turku-004",
+      "title": "Harman Yeri Şen Olsun",
+      "genre": "Türkü",
+      "mood": "şenlikli, çalışkan",
+      "bpm": 116,
+      "durationSec": 193.2,
+      "sizeBytes": 4663349,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Ekinler sarardı, başaklar eğildi yere\nOraklar bilendi, köylü çıktı tarlaya erkenden\nDeste deste toplandı, harman yerine serildi\nDüven döndü, rüzgâr esti, buğday samandan ayrıldı\n\nHarman yeri şen olsun, bereketli olsun yılımız\nAlın teriyle kazandık, dolsun ambarımız\nHarman yeri şen olsun, türküler söylensin\nEmeğin karşılığı sofralara gelsin\n\nÖğle oldu, gölgeye oturduk, azığımızı açtık\nAyran içtik, ekmek yedik, biraz dinlendik\nSonra yine işe koyulduk, güneş batana kadar\nAkşam olunca yorgun ama mutlu döndük eve\n\nHarman yeri şen olsun, bereketli olsun yılımız\nAlın teriyle kazandık, dolsun ambarımız\nHarman yeri şen olsun, türküler söylensin\nEmeğin karşılığı sofralara gelsin\n\nBereketli olsun yılımız"
+    },
+    {
+      "id": "turku-005",
+      "title": "Çeşmenin Taşı Soğuk",
+      "genre": "Türkü",
+      "mood": "özlemli, zarif",
+      "bpm": 76,
+      "durationSec": 192.3,
+      "sizeBytes": 4643173,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Çeşmenin taşı soğuk, suyu berrak akar\nKöyün kızları gelir, sıra sıra dizilir\nBen de gelirim her sabah, bakracım elimde\nGözüm yolda kalır, beklerim bir haber\n\nÇeşmenin taşı soğuk, yüreğim sıcak yanar\nGiden yârim dönmedi, yollar onu saklar\nÇeşmenin taşı soğuk, su içtim serinledim\nAma içimdeki özlem hiç dinmedi\n\nAkşam olur, çeşme başı yine dolar\nKomşu kızlar konuşur, güler, su doldurur\nBen susarım, dinlerim suyun sesini\nBelki bir gün getirir rüzgâr onun sesini\n\nÇeşmenin taşı soğuk, yüreğim sıcak yanar\nGiden yârim dönmedi, yollar onu saklar\nÇeşmenin taşı soğuk, su içtim serinledim\nAma içimdeki özlem hiç dinmedi\n\nSu akar taş üstünden, yıllar geçer ömürden\nBeklemek de bir umut, vazgeçmem gönülden\n\nBeklemek de bir umut"
     }
   ]
 }
