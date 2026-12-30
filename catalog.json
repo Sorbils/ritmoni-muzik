@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:53:14+03:00",
+  "updated": "2026-12-30T16:55:31+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -1009,6 +1009,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Çeşmenin taşı soğuk, suyu berrak akar\nKöyün kızları gelir, sıra sıra dizilir\nBen de gelirim her sabah, bakracım elimde\nGözüm yolda kalır, beklerim bir haber\n\nÇeşmenin taşı soğuk, yüreğim sıcak yanar\nGiden yârim dönmedi, yollar onu saklar\nÇeşmenin taşı soğuk, su içtim serinledim\nAma içimdeki özlem hiç dinmedi\n\nAkşam olur, çeşme başı yine dolar\nKomşu kızlar konuşur, güler, su doldurur\nBen susarım, dinlerim suyun sesini\nBelki bir gün getirir rüzgâr onun sesini\n\nÇeşmenin taşı soğuk, yüreğim sıcak yanar\nGiden yârim dönmedi, yollar onu saklar\nÇeşmenin taşı soğuk, su içtim serinledim\nAma içimdeki özlem hiç dinmedi\n\nSu akar taş üstünden, yıllar geçer ömürden\nBeklemek de bir umut, vazgeçmem gönülden\n\nBeklemek de bir umut"
+    },
+    {
+      "id": "turku-006",
+      "title": "Dağların Ardında Köyüm",
+      "genre": "Türkü",
+      "mood": "özlemli, gururlu",
+      "bpm": 88,
+      "durationSec": 193.3,
+      "sizeBytes": 4667650,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dağların ardında bir köy var, benim köyüm\nEvleri taştan, damları düz, bacası tüter\nSabah horoz sesiyle uyanır, akşam sessizleşir\nOrada doğdum, orada büyüdüm, orası benim yerim\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nDedem anlatırdı eski günleri, ocağın başında\nKış geceleri uzun olurdu, masallar bitmezdi\nNinem sacda gözleme yapardı, kokusu yayılırdı\nO günleri düşündükçe içim bir hoş olur\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nOrası benim yerim"
     }
   ]
 }
