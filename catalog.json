@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:32:42+03:00",
+  "updated": "2026-12-30T16:34:03+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -521,6 +521,34 @@
       "lyrics": "Kulaklığımı takarım, müzik başlar\nBir anda başka bir yerde bulurum kendimi\nUzak bir şehir, hiç görmediğim sokaklar\nMüziğin içinde gezinirim oralarda\n\nKulaklıkta uzak bir şehir\nBeni alır götürür hayallere\nKulaklıkta uzak bir şehir\nMüzik en güzel yolculuktur\n\nYürürüm caddede, ama duymam gürültüyü\nKendi ritmimde ilerlerim kalabalıkta\nBir şarkı biter, yenisi başlar\nYolculuk devam eder içimde\n\nKulaklıkta uzak bir şehir\nBeni alır götürür hayallere\nKulaklıkta uzak bir şehir\nMüzik en güzel yolculuktur\n\nMüzik en güzel yolculuktur"
     },
     {
+      "id": "lofi-009",
+      "title": "Mürekkep Kururken",
+      "genre": "Lo-fi",
+      "mood": "içten, sakin",
+      "bpm": 72,
+      "durationSec": 192.3,
+      "sizeBytes": 4640874,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bir mektup yazdım eski bir dosta\nDolma kalemle, mavi mürekkeple\nYazdıkça hatırladım eski günleri\nGülümsedim kendi kendime\n\nMürekkep kururken beklerim biraz\nKelimeler kâğıtta yerini bulur\nMürekkep kururken düşünürüm\nDostluk ne güzel bir şey\n\nMektubu katlarım, zarfa koyarım\nÜstüne adresini yazarım özenle\nYarın postaya veririm\nO da okur, belki gülümser\n\nMürekkep kururken beklerim biraz\nKelimeler kâğıtta yerini bulur\nMürekkep kururken düşünürüm\nDostluk ne güzel bir şey\n\nDostluk ne güzel bir şey"
+    },
+    {
+      "id": "lofi-010",
+      "title": "Uykudan Hemen Önce",
+      "genre": "Lo-fi",
+      "mood": "uykulu, huzurlu",
+      "bpm": 66,
+      "durationSec": 193.4,
+      "sizeBytes": 4668650,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gün bitti, ışıkları kapattım\nYatağıma uzandım, yorganı çektim\nBugün neler yaptım, düşünürüm biraz\nSonra bırakırım hepsini\n\nUykudan hemen önce\nİçimden güzel şeyler geçiririm\nUykudan hemen önce\nYarına umutla bakarım\n\nPencereden ay görünür biraz\nYıldızlar usulca parlar\nGözlerim ağırlaşır yavaşça\nUykuya dalarım huzurla\n\nUykudan hemen önce\nİçimden güzel şeyler geçiririm\nUykudan hemen önce\nYarına umutla bakarım\n\nİyi geceler, yarın görüşürüz"
+    },
+    {
       "id": "pop-000",
       "title": "Her Anın Ritmi",
       "genre": "Pop",
@@ -533,6 +561,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": null
+    },
+    {
+      "id": "pop-001",
+      "title": "Penceremdeki Güneş",
+      "genre": "Pop",
+      "mood": "neşeli, umutlu",
+      "bpm": 116,
+      "durationSec": 225.4,
+      "sizeBytes": 5436090,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Perdeyi araladım, içeri doldu ışık\nMasada yarım kalmış bir fincan, bir de kaşık\nDışarıda kuşlar erkenden başlamış güne\nBen de bugün yeniden başlıyorum kendime\n\nDün ne olduysa kalsın geride\nYeni bir sayfa açtım defterimde\n\nPenceremdeki güneş, hoş geldin bana\nİçimdeki neşe taşsın sokağa\nBir adım, bir gülüş, bir şarkı daha\nBugün güzel şeyler olacak galiba\n\nAyakkabılarımı giydim, çıktım yokuşa\nFırından taze ekmek kokusu yayıldı havaya\nSelam verdim komşuma, o da güldü bana\nKüçük şeyler yetiyor mutlu olmaya\n\nPenceremdeki güneş, hoş geldin bana\nİçimdeki neşe taşsın sokağa\nBir adım, bir gülüş, bir şarkı daha\nBugün güzel şeyler olacak galiba\n\nHoş geldin güneş, hoş geldin bana"
     }
   ]
 }
