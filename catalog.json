@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:55:31+03:00",
+  "updated": "2026-12-30T16:57:40+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -1023,6 +1023,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Dağların ardında bir köy var, benim köyüm\nEvleri taştan, damları düz, bacası tüter\nSabah horoz sesiyle uyanır, akşam sessizleşir\nOrada doğdum, orada büyüdüm, orası benim yerim\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nDedem anlatırdı eski günleri, ocağın başında\nKış geceleri uzun olurdu, masallar bitmezdi\nNinem sacda gözleme yapardı, kokusu yayılırdı\nO günleri düşündükçe içim bir hoş olur\n\nDağların ardında köyüm, yolların sonunda\nGönlüm hep orada kalır, nereye gitsem de\nDağların ardında köyüm, çiçekleri başka kokar\nBir gün dönerim elbet, kapısı bana açık kalır\n\nOrası benim yerim"
+    },
+    {
+      "id": "turku-009",
+      "title": "Anamın Ocağı",
+      "genre": "Türkü",
+      "mood": "sevgi dolu, duygusal",
+      "bpm": 72,
+      "durationSec": 192.1,
+      "sizeBytes": 4634890,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Anamın ocağı tüter her sabah erkenden\nSacın üstünde gözleme, çaydanlıkta dem\nKapıdan girince sarılır, öper yanaklarımdan\nYorgunluğum geçer, içim ısınır birden\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nGeceleri masal anlatırdı, saçımı okşardı\nHasta olsam başımda beklerdi sabaha kadar\nŞimdi ben büyüdüm, o biraz yaşlandı\nAma ocağı hâlâ aynı sıcaklıkta yanar\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nSıcak yuvam benim"
     }
   ]
 }
