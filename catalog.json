@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:10:57+03:00",
+  "updated": "2026-12-30T19:18:56+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -953,6 +953,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Dönmeyeceğini biliyorum\nAklım söylüyor, kalbim dinlemiyor\nEşyalarını topladın, gittin\nAnahtarını bıraktın masaya\nO anahtarı hâlâ saklıyorum\nBelki bir gün lazım olur diye\nAma biliyorum, o kapı\nBir daha senin için açılmayacak\n\nDönmeyeceğini biliyorum\nYine de bekliyorum her gece\nDönmeyeceğini biliyorum\nAma umut, inatçı bir şey\n\nArkadaşların söyledi, evlenmişsin\nMutluymuşsun, yüzün gülüyormuş\nSevindim senin için, gerçekten\nAma içimde bir şey koptu o an\nArtık beklemenin anlamı yok\nBiliyorum, kabul ediyorum\nAma o anahtarı yine de\nÇekmeceden çıkarıp atamıyorum\n\nDönmeyeceğini biliyorum\nYine de bekliyorum her gece\nDönmeyeceğini biliyorum\nAma umut, inatçı bir şey\n\nUmut, inatçı bir şey"
+    },
+    {
+      "id": "duygusalpop-001",
+      "title": "Yarım Kalan Cümleler",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 74,
+      "durationSec": 193.9,
+      "sizeBytes": 4692295,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Masada iki fincan, biri soğumuş\nSöyleyeceklerim dilimde donmuş\nGözlerin kapıya bakıyordu\nBen susuyordum, sen anlıyordun\n\nKeşke o an konuşsaydım\nBir kelimeyle tutsaydım\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nTelefonumda adın hâlâ duruyor\nParmağım üstünde, cesaret bulamıyor\nBelki sen de aynı yerde bekliyorsun\nBelki çoktan unuttun, bilmiyorum\n\nKeşke o an konuşsaydım\nBir kelimeyle tutsaydım\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nBir gün karşılaşırsak\nSöylerim hepsini, bu kez susmam\n\nYarım kalan cümleler içimde\nHer gece yeniden başlar dilimde\n\"Gitme\" diyemedim, \"kal\" diyemedim\nŞimdi sessizliğinle konuşurum\n\nBu kez susmam"
     },
     {
       "id": "halay-001",
