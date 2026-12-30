@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:55:55+03:00",
+  "updated": "2026-12-30T18:01:12+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -533,6 +533,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Soğuk kaldırımda oturdum yine\nMontum ince, rüzgâr kesiyor teni\nCebimde son param, eve dönüş yok\nBu şehir bana yabancı, ben ona dargın gibi\nBabam \"Adam ol\" derdi, oldum mu bilmem\nKarnım aç ama kimseye eğilmem\nGündüz inşaatta, gece bu sokakta\nHayallerim üşüyor, sarılırım onlara\n\nSoğuk kaldırım, ıslak ayakkabı\nKimse görmez bu gecenin hesabını\nSoğuk kaldırım, başım dizlerimde\nBir gün ısınır mı bu kalp, söyle bana\n\nKarşı apartmanda ışıklar yanar\nBir aile sofrada, çocuklar güler\nBen bakarım uzaktan, kıskanmam ama\nİçimde bir yer sızlar, adı yuva\nSabah olur, kalkarım, silkelenirim\nYüzümü yıkarım çeşmede, yürürüm\nKimse bilmez nerede uyuduğumu\nAma bir gün herkes duyacak adımı\n\nSoğuk kaldırım, ıslak ayakkabı\nKimse görmez bu gecenin hesabını\nSoğuk kaldırım, başım dizlerimde\nBir gün ısınır mı bu kalp, söyle bana\n\nBir gün ısınır mı bu kalp"
+    },
+    {
+      "id": "dertlirap-009",
+      "title": "Okunmamış Mesajlar",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 193.1,
+      "sizeBytes": 4676697,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Telefonumda yüz tane mesaj\nHiçbirini açmadım, korkuyorum\nBelki \"özledim\" yazmışsındır\nBelki de \"bitti\" demişsindir, bilmiyorum\nEkran yanar söner, gece boyunca\nParmağım gider gelir, dokunamam\nSenin adını görünce kalbim hızlanır\nSonra durur, sanki nefes alamaz\n\nOkunmamış mesajlar, cevapsız sorular\nİçinde ne var, söyle bana rüyalar\nOkunmamış mesajlar, bekler durur\nAçsam da açmasam da canım yanar\n\nArkadaşım dedi \"Aç bak, ne olacak\"\nDedim \"Umut varsa, kalsın orada\"\nGerçeği öğrenmekten korkuyorum\nHayal kurmak daha kolay bu arada\nBir gün cesaret ederim belki\nAçarım hepsini, okurum tek tek\nYa sevinirim ya da yıkılırım\nAma bu bekleyiş beni bitirecek\n\nOkunmamış mesajlar, cevapsız sorular\nİçinde ne var, söyle bana rüyalar\nOkunmamış mesajlar, bekler durur\nAçsam da açmasam da canım yanar\n\nCanım yanar"
+    },
+    {
+      "id": "dertlirap-010",
+      "title": "Babamın Eski Ceketi",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.7,
+      "sizeBytes": 4688581,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dolabın dibinde babamın eski ceketi\nOmuzları geniş, kolları uzun\nÇocukken içine girerdim, kaybolurdum\nŞimdi tam geliyor üstüme, içimde hüzün\nCebinde bir fotoğraf, sararmış\nAnnemle gençlikleri, ikisi gülüyor\nBabam gittiğinde on yaşındaydım\nO gün bugündür içimde bir yer üşüyor\n\nBabamın eski ceketi, kokusu hâlâ\nSanki sarılıyor bana, her akşam\nBabamın eski ceketi, mirasım bu\nOnun gibi güçlü olmaya çalışıyorum\n\nİlk maaşımı aldığım gün giydim onu\nAynada baktım, babamı gördüm\nAnnem kapıda durdu, gözleri doldu\n\"Tıpkı o\" dedi, sonra sustu, döndü\nHayat zor, biliyorum, o da bilirdi\nAma hiç şikâyet etmezdi, çalışırdı\nŞimdi ben de öyleyim, susuyorum\nBabamın ceketi sırtımda, yürüyorum\n\nBabamın eski ceketi, kokusu hâlâ\nSanki sarılıyor bana, her akşam\nBabamın eski ceketi, mirasım bu\nOnun gibi güçlü olmaya çalışıyorum\n\nOnun gibi güçlü olmaya çalışıyorum"
+    },
+    {
+      "id": "dertlirap-011",
+      "title": "Kimse Bilmez Geceleri",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.8,
+      "sizeBytes": 4692047,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-011.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-011.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gündüz gülerim, herkes mutlu sanır\nŞakalar yaparım, ortamı ısıtırım\nAma kapı kapanınca değişir her şey\nKaranlıkta kendi kendimle konuşurum\nKimse bilmez geceleri ne çektiğimi\nYastığa anlattıklarımı, iç çekişlerimi\nGüçlü görünmek zorunda kaldım hep\nÇünkü kimse zayıf birini sevmedi\n\nKimse bilmez geceleri\nNasıl ağladığımı, nasıl sustuğumu\nKimse bilmez geceleri\nGündüz taktığım maskenin ardını\n\nAnnem bile sormaz artık, alıştı\n\"İyiyim\" derim, o da inanır gibi yapar\nBelki o da bilir, ama sormaz\nÇünkü cevabı duymaktan korkar\nBir gün birine anlatacağım hepsini\nBelki bu şarkıyla, belki bir dosta\nO güne kadar taşırım bu yükü\nGeceler benim, sırlarım da benimle\n\nKimse bilmez geceleri\nNasıl ağladığımı, nasıl sustuğumu\nKimse bilmez geceleri\nGündüz taktığım maskenin ardını\n\nMaskenin ardını kimse bilmez"
     },
     {
       "id": "halay-001",
