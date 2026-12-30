@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:22:18+03:00",
+  "updated": "2026-12-30T17:24:51+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -367,6 +367,34 @@
       "lyrics": "Balkonda tek başıma, şehir ışıkları\nDumanla beraber uçar hatıraları\nBir zamanlar burada sen de vardın\nBaşını omzuma koyar, gülerdin\nŞimdi sandalyen boş, çayın soğuk\nKalbimde bir sızı, adı yokluk\nHerkes uyurken ben uyanığım\nSanki sen gelecekmişsin gibi bakıyorum yola\n\nSigara dumanı gibi geçtin hayatımdan\nKokun kaldı sadece, bir de yaran\nSigara dumanı, savrulur rüzgâra\nSen de öyle gittin, döner misin bir daha\n\nAnnem sorar \"Oğlum neyin var?\"\nDiyemem ki anne, içim kan ağlar\nBabam bilir aslında, susar\nBir bakışıyla anlar, omzuma vurur\nYıllar geçecek, biliyorum\nUnutacağım belki, belki unutamayacağım\nAma bu gece değil, bu gece senin\nSon bir kez daha seni anıyorum\n\nSigara dumanı gibi geçtin hayatımdan\nKokun kaldı sadece, bir de yaran\nSigara dumanı, savrulur rüzgâra\nSen de öyle gittin, döner misin bir daha\n\nDöner misin bir daha"
     },
     {
+      "id": "dertlirap-004",
+      "title": "Bir Yalan Söyle",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 194.6,
+      "sizeBytes": 4695434,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Biliyorum artık sevmiyorsun\nGözlerin başka yere bakıyor konuşurken\nEllerin soğumuş, sesin uzak\nBen yine de tutunuyorum son bir umuda\nBir yalan söyle, inanırım\n\"Seviyorum\" de, bir gün daha yaşarım\nGerçekleri biliyorum zaten\nAma bu gece duymak istemiyorum\n\nBir yalan söyle, gitme bu gece\nKal biraz daha, bitmesin hikâye\nBir yalan söyle, inanırım yine\nSensiz sabah olmasın bu şehre\n\nFotoğraflar duvarda gülümsüyor\nO günler nereye kayboldu, söyle\nSen değiştin mi, ben mi bilmem\nBildiğim tek şey, kalbim hâlâ seninle\nKapıya doğru yürürken durdun\nBir an döndün, baktın, sustun\nO bakışta her şey vardı\nHem veda, hem özür, hem de bir dua\n\nBir yalan söyle, gitme bu gece\nKal biraz daha, bitmesin hikâye\nBir yalan söyle, inanırım yine\nSensiz sabah olmasın bu şehre\n\nSensiz sabah olmasın"
+    },
+    {
+      "id": "dertlirap-005",
+      "title": "Dertlerim Benimle",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 193.1,
+      "sizeBytes": 4658877,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Küçük yaşta öğrendim hayatın sertini\nBabam erken gitti, annem taşıdı derdimi\nOkul çantamda kitap yerine sorumluluk\nArkadaşlar oynarken ben çalıştım, sustum\nBüyüdüm sonra, aşk geldi kapıma\nSandım ki bu sefer kader güler bana\nAma o da gitti, bıraktı yarı yolda\nDertlerim benimle, hep aynı sokakta\n\nDertlerim benimle, gölgem gibi\nNereye gitsem peşimde, bırakmaz beni\nDertlerim benimle, alıştım artık\nGülsem de ağlasam da kalbim yanık\n\nKimseye anlatmam, yük olmasın\nHerkesin kendi yarası var, bilirim\nKalemim tek dostum, defterim sırdaşım\nYazdıkça hafifler bu dağ gibi taş\nBir gün güneş doğar belki bize de\nAnnemin yüzü güler, bu ev şenlenir\nO güne kadar dişimi sıkarım\nDertlerim benimle ama umudum da yanımda\n\nDertlerim benimle, gölgem gibi\nNereye gitsem peşimde, bırakmaz beni\nDertlerim benimle, alıştım artık\nGülsem de ağlasam da kalbim yanık\n\nKalbim yanık"
+    },
+    {
       "id": "halay-001",
       "title": "Düğün Avlusu Şen Olsun",
       "genre": "Halay",
@@ -533,6 +561,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Saat gece ikiyi geçti, şehir uyur derin\nBen fabrikadayım, makineler bitmez derdin\nKulaklıkta beat, kafamda yeni satır\nBir gün bu sesler sahneye taşınır, sabır\nOtobüs son durak, sabah ezanı uzaktan\nEve dönerken yorgun ama kalbim hafif\nKimseye borcum yok, alnımın teri temiz\nBu hikâye benim, kısa değil uzun bir iz\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nArkadaşlar sorar, \"Ne zaman uyursun?\"\nDiyorum ki uyku sonra, önce hayal kurulsun\nAnnemin duası, sırtımda bir kalkan\nDüştüğüm her yerden kaldırır beni yavaştan\nMola verdim, çay bardağı elimde sıcak\nDefterime yazdım: \"Bu yol bir gün açılacak\"\nKim ne derse desin, inancım sağlam\nBen gecenin içinden çıkan bir sabahım\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nBenim de evime"
+    },
+    {
+      "id": "hiphop-003",
+      "title": "Ritmi Hisset",
+      "genre": "Hip-hop",
+      "mood": null,
+      "bpm": 96,
+      "durationSec": 189.9,
+      "sizeBytes": 4580914,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Hoparlörler hazır, sesi biraz aç\nBugün dertler yasak, kaldır elleri, kaç\nMikrofon bende, sahne sizin\nBu gece her adım bir ritim, bilin\nKafalar sallanır, omuzlar oynar\nBas düştüğü an tüm salon coşar\nBir sağa bir sola, ayak tempoda\nHerkes aynı dalgada, aynı havada\n\nRitmi hisset, kalbinde dursun\nBu gece bizim, kimse susmasın\nRitmi hisset, eller havaya\nHep beraber, bir, iki, haydi\n\nNe zengin ne fakir, burada hepimiz biriz\nAynı şarkıyı söyler, aynı yere gideriz\nGülüşler büyük, enerji tavanda\nHiç bitmesin isteriz bu an aslında\nDJ geri sar, bir daha baştan\nBu nakarat çıkmaz artık kafamdan\nYarın yorgunuz belki ama değer\nBu gece hatırlanır, bu gece efsane\n\nRitmi hisset, kalbinde dursun\nBu gece bizim, kimse susmasın\nRitmi hisset, eller havaya\nHep beraber, bir, iki, haydi\n\nHep beraber, haydi"
     },
     {
       "id": "lofi-001",
