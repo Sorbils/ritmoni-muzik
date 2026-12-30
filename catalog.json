@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:06:31+03:00",
+  "updated": "2026-12-30T18:12:18+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -617,6 +617,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Dedemden kalma pikap, köşede durur\nÜstünde eski bir plak, çizik içinde\nİğne takılır hep aynı yerde\n\"Seni seviyorum\" der, döner başa\nBizim hikâye de öyle, kırık plak gibi\nAynı kavgalar, aynı barışmalar\nAynı sözler, aynı gözyaşları\nSonunda yine aynı yerde takılırız\n\nKırık plak gibi döner durur\nBu sevda hep aynı yerde vurur\nKırık plak gibi, aynı nakarat\nNe biter ne başlar, yorar bu hayat\n\nKaç kez \"Son\" dedik, kaç kez döndük\nHer seferinde biraz daha kırıldık\nSen değişmedin, ben de değişmedim\nSadece yorulduk, sadece eskidi\nŞimdi plak durdu, iğne kalktı\nOda sessiz, ilk kez bu kadar sessiz\nBelki de böylesi iyi, bilmiyorum\nAma o nakarat hâlâ kulağımda\n\nKırık plak gibi döner durur\nBu sevda hep aynı yerde vurur\nKırık plak gibi, aynı nakarat\nNe biter ne başlar, yorar bu hayat\n\nAynı nakarat"
+    },
+    {
+      "id": "dertlirap-015",
+      "title": "Gece Yarısı Aramaları",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.8,
+      "sizeBytes": 4689490,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-015.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-015.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gece yarısı telefon çalar\nEkranda senin adın, açarım hemen\n\"Uyuyor muydun?\" dersin, sesin yorgun\n\"Hayır\" derim, zaten uyuyamıyordum\nKonuşuruz saatlerce, havadan sudan\nAma ikimiz de biliriz asıl konuyu\nAyrıldık ama kopamadık\nGece yarısı aramaları bunun kanıtı\n\nGece yarısı aramaları\nNe sevda ne veda, arada kaldık\nGece yarısı aramaları\nSabah olunca yine yabancıyız\n\nGündüz görsem selam vermezsin\nYanında başkası var, bakmazsın bile\nAma gece olunca yalnız kalınca\nYine beni ararsın, yine ben açarım\nBiliyorum, bu bana zarar\nArkadaşlar \"Açma\" der, haklılar\nAma sesini duymak için\nHer gece beklerim o aramayı\n\nGece yarısı aramaları\nNe sevda ne veda, arada kaldık\nGece yarısı aramaları\nSabah olunca yine yabancıyız\n\nSabah olunca yine yabancıyız"
+    },
+    {
+      "id": "dertlirap-016",
+      "title": "Yoksulluk Sofrası",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.3,
+      "sizeBytes": 4678116,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-016.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-016.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sofrada üç tabak, birinde ekmek\nKardeşim küçük, anlamaz neden az\nAnnem kendi payını böler bize\n\"Ben tokum\" der, biz inanırız\nAy sonu gelmeden biter para\nElektrik kesilir, mum yakarız\nKardeşim sevinir, oyun sanır\nBen bilirim, utanırım, susarım\n\nYoksulluk sofrası, az ama sıcak\nSevgi varsa doyar insan, derler\nAma kardeşim aç uyumasın\nBunun için çalışırım her gün\n\nOkulda arkadaşlar yeni ayakkabı\nBenimki yamalı, saklarım sıranın altında\nKimseye söylemem, gurur meselesi\nAma içimde büyür bir şey, adı umut\nBir gün değişecek her şey\nAnnem rahat edecek, kardeşim gülecek\nSoframız dolacak, ışıklar yanacak\nO gün için yaşıyorum, pes etmem\n\nYoksulluk sofrası, az ama sıcak\nSevgi varsa doyar insan, derler\nAma kardeşim aç uyumasın\nBunun için çalışırım her gün\n\nPes etmem"
+    },
+    {
+      "id": "dertlirap-017",
+      "title": "Aynadaki Yabancı",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 192.2,
+      "sizeBytes": 4650314,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-017.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-017.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Banyoda aynaya baktım bu sabah\nKarşımda biri var, tanımıyorum\nGözleri çökmüş, sakalı uzamış\nBu ben miyim, yoksa başka biri mi\nSeninle gülen çocuk nerede\nHayalleri olan, umutla bakan\nŞimdi sadece yorgun bir adam\nAynadaki yabancı, bana bakıyor\n\nAynadaki yabancı, kimsin sen\nNereye gitti o eski ben\nAynadaki yabancı, konuş benimle\nKaybettim kendimi, bulamıyorum\n\nArkadaşlar değiştiğimi söyler\n\"Eskiden böyle değildin\" derler\nHaklılar, biliyorum, ama nasıl\nAnlatayım onlara ne olduğunu\nSen gittin, ben de gittim kendimden\nGeriye kalan bu yorgun yüz\nBelki bir gün bulurum kendimi\nAma şimdilik aynadan kaçıyorum\n\nAynadaki yabancı, kimsin sen\nNereye gitti o eski ben\nAynadaki yabancı, konuş benimle\nKaybettim kendimi, bulamıyorum\n\nKaybettim kendimi"
     },
     {
       "id": "halay-001",
