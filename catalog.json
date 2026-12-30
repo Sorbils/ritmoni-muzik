@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:24:13+03:00",
+  "updated": "2026-12-30T16:26:12+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -365,6 +365,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Akşam başladı halay, gece oldu\nKimse bırakmak istemiyor oyunu\nDavulcu yoruldu ama bırakmadı\nZurnacı üfledi, herkes coştu\n\nHalayın sonu yok, devam edin\nSabaha kadar oynayalım, gülümseyin\nHalayın sonu yok, durmayın hiç\nDavul vurdukça ayaklar yerinde durmaz\n\nBir halka bitti, yenisi başladı\nYorulan dinlendi, sonra yine katıldı\nBu oyun böyle, bitmez kolay kolay\nHalayın sonu yok, neşesi sonsuz\n\nHalayın sonu yok, devam edin\nSabaha kadar oynayalım, gülümseyin\nHalayın sonu yok, durmayın hiç\nDavul vurdukça ayaklar yerinde durmaz\n\nHalayın sonu yok!"
+    },
+    {
+      "id": "halay-010",
+      "title": "Davulun Sesi Uzaktan",
+      "genre": "Halay",
+      "mood": "nostaljik, neşeli",
+      "bpm": 116,
+      "durationSec": 193.6,
+      "sizeBytes": 4673601,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Davulun sesi uzaktan gelir\nKöyde düğün var, belli ki şenlik\nÇocukken koşardık o sesi duyunca\nMeydana varır, izlerdik halayı\n\nDavulun sesi uzaktan geliyor\nİçimde bir oyun havası başlıyor\nDavulun sesi uzaktan geliyor\nAyaklarım kendi kendine oynuyor\n\nŞimdi büyüdüm, şehirde yaşarım\nAma o sesi duyunca köyüme dönerim\nBir düğünde yine halaya dururum\nÇocukluğumdaki gibi sevinirim\n\nDavulun sesi uzaktan geliyor\nİçimde bir oyun havası başlıyor\nDavulun sesi uzaktan geliyor\nAyaklarım kendi kendine oynuyor\n\nVur davulcu, duyulsun sesin\nBütün köy toplansın meydana\n\nDavulun sesi uzaktan geliyor"
+    },
+    {
+      "id": "hiphop-001",
+      "title": "Beton Çiçekleri",
+      "genre": "Hip-hop",
+      "mood": null,
+      "bpm": 90,
+      "durationSec": 195.0,
+      "sizeBytes": 4704320,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Mahallede büyüdük, top sahası toprak\nAnnem kapı önünde, babam işte yorgun\nHayallerim büyüktü, cebimde iki lira\nAma defterim doluydu, kalemim hep yanımda\nBeton arasında bir çiçek açar inadına\nBen de öyle büyüdüm, sorma nasıl diye bana\nOkul, iş, gece yazdığım satırlar\nHer biri bir basamak, çıktım merdivenlerden\n\nBeton çiçekleri, biz açarız zorla\nGüneş görmesek de büyürüz yolda\nBeton çiçekleri, köklerimiz sağlam\nDüşsek de kalkarız, bu bizim sokağımız\n\nKimse vermedi bize hazır bir yol haritası\nKendi pusulamızı çizdik, kalbimiz rotası\nKardeşlerim yanımda, sırt sırta verdik\nKıskançlığa değil, emeğe güvendik\nŞimdi küçükler bakıyor, örnek oluyoruz\nKavga değil kitap, umut taşıyoruz\nBu şarkı onlara, gecede çalışana\nPes etmeyen herkese, bu sokağın çocuklarına\n\nBeton çiçekleri, biz açarız zorla\nGüneş görmesek de büyürüz yolda\nBeton çiçekleri, köklerimiz sağlam\nDüşsek de kalkarız, bu bizim sokağımız\n\nBu bizim sokağımız"
+    },
+    {
+      "id": "hiphop-002",
+      "title": "Gece Vardiyası",
+      "genre": "Hip-hop",
+      "mood": null,
+      "bpm": 88,
+      "durationSec": 194.3,
+      "sizeBytes": 4688275,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/hiphop-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Saat gece ikiyi geçti, şehir uyur derin\nBen fabrikadayım, makineler bitmez derdin\nKulaklıkta beat, kafamda yeni satır\nBir gün bu sesler sahneye taşınır, sabır\nOtobüs son durak, sabah ezanı uzaktan\nEve dönerken yorgun ama kalbim hafif\nKimseye borcum yok, alnımın teri temiz\nBu hikâye benim, kısa değil uzun bir iz\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nArkadaşlar sorar, \"Ne zaman uyursun?\"\nDiyorum ki uyku sonra, önce hayal kurulsun\nAnnemin duası, sırtımda bir kalkan\nDüştüğüm her yerden kaldırır beni yavaştan\nMola verdim, çay bardağı elimde sıcak\nDefterime yazdım: \"Bu yol bir gün açılacak\"\nKim ne derse desin, inancım sağlam\nBen gecenin içinden çıkan bir sabahım\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nBenim de evime"
     },
     {
       "id": "pop-000",
