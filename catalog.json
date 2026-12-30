@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T17:24:51+03:00",
+  "updated": "2026-12-30T17:29:10+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -575,6 +575,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Hoparlörler hazır, sesi biraz aç\nBugün dertler yasak, kaldır elleri, kaç\nMikrofon bende, sahne sizin\nBu gece her adım bir ritim, bilin\nKafalar sallanır, omuzlar oynar\nBas düştüğü an tüm salon coşar\nBir sağa bir sola, ayak tempoda\nHerkes aynı dalgada, aynı havada\n\nRitmi hisset, kalbinde dursun\nBu gece bizim, kimse susmasın\nRitmi hisset, eller havaya\nHep beraber, bir, iki, haydi\n\nNe zengin ne fakir, burada hepimiz biriz\nAynı şarkıyı söyler, aynı yere gideriz\nGülüşler büyük, enerji tavanda\nHiç bitmesin isteriz bu an aslında\nDJ geri sar, bir daha baştan\nBu nakarat çıkmaz artık kafamdan\nYarın yorgunuz belki ama değer\nBu gece hatırlanır, bu gece efsane\n\nRitmi hisset, kalbinde dursun\nBu gece bizim, kimse susmasın\nRitmi hisset, eller havaya\nHep beraber, bir, iki, haydi\n\nHep beraber, haydi"
+    },
+    {
+      "id": "klasikpop-001",
+      "title": "Gitme Desem",
+      "genre": "Klasik Pop",
+      "mood": "poetic melancholic",
+      "bpm": 72,
+      "durationSec": 191.9,
+      "sizeBytes": 4630914,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bavulunu toplarken sustum yalnızca\nKelimeler boğazımda düğüm düğüm\nPenceredeki saksıya su verdin son kez\nSanki her şey olağan, sanki bir pazar günü\n\nBir çay daha demlesem, otursan biraz\nBelki unutursun gitmeyi, belki kalırsın\n\nGitme desem, durur musun kapıda\nBir ömür sığar mı bu son bakışa\nGitme desem, ağlasam utanmadan\nSen yine de gidersin, biliyorum, ah\n\nDuvarda resmimiz, yamuk asılı hâlâ\nDüzeltmeye kıyamadım, öyle kalsın\nBu evin her köşesi seni anlatacak\nBen de alışırım belki, zaman ilaçtır\n\nGitme desem, durur musun kapıda\nBir ömür sığar mı bu son bakışa\nGitme desem, ağlasam utanmadan\nSen yine de gidersin, biliyorum, ah\n\nSen yine de gidersin"
+    },
+    {
+      "id": "klasikpop-002",
+      "title": "İstanbul'da Bir Sonbahar",
+      "genre": "Klasik Pop",
+      "mood": "nostalgic bittersweet",
+      "bpm": 96,
+      "durationSec": 193.7,
+      "sizeBytes": 4674814,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/klasikpop-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Moda'da bir bank, rüzgâr savurur yaprakları\nVapur düdüğü uzaktan, martılar telaşlı\nElimde bir kitap, aklımda sen\nSayfaları çevirdim, okuyamadım hiçbir şey\n\nBu şehir ne çok şey biliyor bizden\nHer sokağında bir sırrımız var\n\nİstanbul'da bir sonbahar, yine sensiz\nBoğaz'dan esen rüzgâr kadar kederli\nİstanbul'da bir sonbahar, hatırla beni\nBir simit, bir çay, bir de o eski sevgi\n\nGalata'dan baktım, şehir altın sarısı\nBir yanım gülüyor, bir yanım yaralı\nBelki sen de şimdi bir yerde düşünürsün\nAynı gökyüzüne bakar, aynı şarkıyı söylersin\n\nİstanbul'da bir sonbahar, yine sensiz\nBoğaz'dan esen rüzgâr kadar kederli\nİstanbul'da bir sonbahar, hatırla beni\nBir simit, bir çay, bir de o eski sevgi\n\nBir de o eski sevgi"
     },
     {
       "id": "lofi-001",
