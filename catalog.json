@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:35:08+03:00",
+  "updated": "2026-12-30T16:36:10+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -603,6 +603,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Bir bilet aldım, yönü belli değil\nYanımda sen olunca yol kısa gelir\nCamdan dışarı akar tarlalar, dağlar\nSen gülünce içimde bahar başlar\n\nBir çanta hazırladım, içi hayallerle dolu\nNereye gidersek gidelim, seninle güzel her yolu\nRadyoda çalan şarkıya eşlik ederiz\nHer durakta yeni bir anı biriktiririz\n\nİki kişilik bir yolculuk bu\nHaritasız ama yönümüz doğru\nYol uzun olsa da korkmam hiç\nSen yanımdayken her yer ev gibi\n\nGece iner, yıldızlar yol gösterir\nBiz yine de birlikte ilerleriz\n\nİki kişilik bir yolculuk bu\nHaritasız ama yönümüz doğru\nYol uzun olsa da korkmam hiç\nSen yanımdayken her yer ev gibi\n\nSeninle her yer ev gibi"
+    },
+    {
+      "id": "pop-005",
+      "title": "Renkli Balonlar",
+      "genre": "Pop",
+      "mood": "oyuncu, neşeli",
+      "bpm": 120,
+      "durationSec": 129.2,
+      "sizeBytes": 3124573,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Meydanda bir satıcı, elinde yüz balon\nKırmızı, sarı, mavi, hepsi göğe doğru\nBir çocuk uzandı, tuttu ipin ucundan\nBalon havalandı, çocuk güldü ardından\n\nBırak yükselsin, bırak uçsun\nSevinç dediğin paylaşınca çoğalır\n\nRenkli balonlar gibi yükselsin neşemiz\nGökyüzü kadar geniş olsun hayallerimiz\nRenkli balonlar gibi hafif olsun günler\nGülmek bulaşıcıdır, hadi sen de gül\n\nRüzgâr esti, balonlar dans etti havada\nHerkes başını kaldırdı, baktı yukarıya\nBir anlığına herkes çocuk oldu yeniden\nMeydan doldu kahkahayla, renklerle\n\nRenkli balonlar gibi yükselsin neşemiz\nGökyüzü kadar geniş olsun hayallerimiz\nRenkli balonlar gibi hafif olsun günler\nGülmek bulaşıcıdır, hadi sen de gül\n\nHadi sen de gül, hadi sen de gül"
+    },
+    {
+      "id": "pop-006",
+      "title": "Yağmurdan Sonra Gökkuşağı",
+      "genre": "Pop",
+      "mood": "umutlu, iç açıcı",
+      "bpm": 108,
+      "durationSec": 177.0,
+      "sizeBytes": 4273915,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bütün gün yağmur yağdı, sokaklar ıslandı\nŞemsiyem ters döndü, ayakkabım su aldı\nAma bilirim her yağmurun bir sonu var\nBulutların ardında bekleyen bir güneş var\n\nSabret biraz, geçecek bu hava\nGökyüzü yeniden açılacak sana\n\nYağmurdan sonra gökkuşağı çıkar\nYedi renk birden göğe yayılır\nZor günler de geçer, inan buna\nYağmurdan sonra gökkuşağı çıkar\n\nBir çocuk koştu su birikintisine\nBastı, sıçrattı, güldü kendi kendine\nBen de öğrendim ondan yeniden\nKüçük sevinçleri fark etmeyi\n\nYağmurdan sonra gökkuşağı çıkar\nYedi renk birden göğe yayılır\nZor günler de geçer, inan buna\nYağmurdan sonra gökkuşağı çıkar\n\nIslak yollar parlar güneşte\nHer şey yeniden başlar işte\n\nGökkuşağı çıkar, inan buna"
+    },
+    {
+      "id": "pop-007",
+      "title": "Dans Pistinin Ortasında",
+      "genre": "Pop",
+      "mood": "eğlenceli, hareketli",
+      "bpm": 126,
+      "durationSec": 178.6,
+      "sizeBytes": 4313222,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Müzik başlayınca yerimde duramam\nAyaklarım kendi kendine tempo tutar\nArkadaşlarım çağırır, hadi gel ortaya\nBu gece dertleri bıraktık kapıda\n\nEller yukarı, ışıklar dönüyor\nHerkes aynı ritimde gülüyor\n\nDans pistinin ortasında buluşalım\nSabaha kadar hiç durmadan oynayalım\nDans pistinin ortasında unutalım her şeyi\nMüzik çalsın, kalbimiz atsın birlikte\n\nBir sağa, bir sola, dönelim etrafımızda\nKimse bakmıyor nasıl dans ettiğimize\nÖnemli olan eğlenmek, birlikte olmak\nBu gece bizim, bırak aksın zaman\n\nDans pistinin ortasında buluşalım\nSabaha kadar hiç durmadan oynayalım\nDans pistinin ortasında unutalım her şeyi\nMüzik çalsın, kalbimiz atsın birlikte\n\nDans et, dans et, durma hiç"
     }
   ]
 }
