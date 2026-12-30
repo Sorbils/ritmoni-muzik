@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T19:33:18+03:00",
+  "updated": "2026-12-30T19:39:27+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -1037,6 +1037,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Hiç bağırmadın, hiç kırmadın\nSadece bavulunu topladın sessizce\nBen mutfakta çay koyuyordum\nSen kapıyı yavaşça kapattın\n\nO ses hâlâ kulağımda\nYavaş, ama çok ağır\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nÇay demlendi, iki bardak koydum\nSonra fark ettim, sen yoksun\nSalonda ayakkabıların yok\nAskıda montun yok, sen yoksun\n\nO ses hâlâ kulağımda\nYavaş, ama çok ağır\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nBir not bile bırakmadın\nBelki de her şey belliydi\n\nKapıyı yavaşça kapattın\nAma içimde bir şey kırıldı\nGürültüyle gitseydin belki\nBu kadar acıtmazdı\n\nYavaşça kapattın"
+    },
+    {
+      "id": "duygusalpop-008",
+      "title": "Sonbahar Gibi Gittin",
+      "genre": "Duygusal Pop",
+      "mood": "melancholic autumn",
+      "bpm": 86,
+      "durationSec": 194.7,
+      "sizeBytes": 4710372,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yapraklar dökülüyor caddede\nSen de öyle gittin, usulca\nYazın sıcaklığı hâlâ içimde\nAma sen sonbaharı getirdin\n\nRüzgâr eser, savrulur yapraklar\nBen de savrulurum sensiz\n\nSonbahar gibi gittin\nArdında sararmış anılar bıraktın\nSonbahar gibi gittin\nİçimde bir mevsim bitti\n\nParkta oturduğumuz bank boş\nÜstünde sarı yapraklar\nSenin atkını unutmuşsun gibi\nAma biliyorum, geri gelmeyeceksin\n\nRüzgâr eser, savrulur yapraklar\nBen de savrulurum sensiz\n\nSonbahar gibi gittin\nArdında sararmış anılar bıraktın\nSonbahar gibi gittin\nİçimde bir mevsim bitti\n\nKış gelecek, kar yağacak\nBelki o zaman unuturum\n\nSonbahar gibi gittin\nArdında sararmış anılar bıraktın\nSonbahar gibi gittin\nİçimde bir mevsim bitti\n\nBir mevsim bitti"
+    },
+    {
+      "id": "duygusalpop-009",
+      "title": "Bir Şarkıda Kaldın",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 194.1,
+      "sizeBytes": 4695433,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Radyoda çaldı o şarkı yine\nArabada yalnızdım, kenara çektim\nBizim şarkımızdı, hatırladın mı\nİlk dansımızda çalmıştı\n\nHer notasında sen varsın\nHer sözünde biz varız\n\nBir şarkıda kaldın\nNe zaman çalsa gelirsin aklıma\nBir şarkıda kaldın\nVe ben o şarkıyı kapatamıyorum\n\nKanalı değiştirmek istedim\nAma elim gitmedi, dinledim\nGözlerim doldu, güldüm sonra\nNe güzel sevmiştik birbirimizi\n\nHer notasında sen varsın\nHer sözünde biz varız\n\nBir şarkıda kaldın\nNe zaman çalsa gelirsin aklıma\nBir şarkıda kaldın\nVe ben o şarkıyı kapatamıyorum\n\nŞarkı bitti, sessizlik oldu\nAma sen hâlâ içimde çalıyorsun\n\nBir şarkıda kaldın\nNe zaman çalsa gelirsin aklıma\nBir şarkıda kaldın\nVe ben o şarkıyı kapatamıyorum\n\nKapatamıyorum"
+    },
+    {
+      "id": "duygusalpop-010",
+      "title": "Geri Dön Desem",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 82,
+      "durationSec": 193.4,
+      "sizeBytes": 4682088,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-010.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-010.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Biliyorum, gurur yapmamalıyım\nAma sensiz olmuyor, ne yapayım\nTelefon elimde, adın ekranda\nArasam mı, aramasam mı\n\nBir kelime yeter belki\nBir \"gel\" desem, gelir misin\n\nGeri dön desem, döner misin\nKaldığımız yerden başlar mıyız\nGeri dön desem, duyar mısın\nYoksa çok mu geç artık\n\nHatalar yaptım, biliyorum\nSeni kırdım, fark etmedim\nŞimdi anlıyorum değerini\nAma sen yoksun, çok geç belki\n\nBir kelime yeter belki\nBir \"gel\" desem, gelir misin\n\nGeri dön desem, döner misin\nKaldığımız yerden başlar mıyız\nGeri dön desem, duyar mısın\nYoksa çok mu geç artık\n\nCesaretimi topladım, aradım\nTelefon çaldı, açmadın\n\nGeri dön desem, döner misin\nKaldığımız yerden başlar mıyız\nGeri dön desem, duyar mısın\nYoksa çok mu geç artık\n\nÇok mu geç artık"
     },
     {
       "id": "halay-001",
