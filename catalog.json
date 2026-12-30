@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:40:58+03:00",
+  "updated": "2026-12-30T16:42:32+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -757,6 +757,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Herkes uyurken ben hâlâ masadayım\nEkranın ışığı, bir bardak çay yanımda\nGece mesaisi, sessiz ama yorucu\nYarın için bugünden hazırlanıyorum\nPencereden bakarım, sokak lambası yanar\nŞehir susar, benim içimde bir ses var\n\nGece mesaisi, kimse görmez ama bilirim\nEmek verdiğim her saat yarını getirir\nGece mesaisi, yorulsam da bırakmam\nSabah olduğunda güneş benimle doğar\n\nBabam da böyle çalışırdı gençliğinde\nElleri yorulurdu ama yüzü gülerdi yine\nOndan öğrendim işini severek yapmayı\nAzimle yürümeyi, pes etmemeyi\nSaat üç, gözlerim ağırlaşır biraz\nBir yudum çay, sonra devam, biraz daha\n\nGece mesaisi, kimse görmez ama bilirim\nEmek verdiğim her saat yarını getirir\nGece mesaisi, yorulsam da bırakmam\nSabah olduğunda güneş benimle doğar\n\nSabah olur, güneş doğar"
+    },
+    {
+      "id": "rap-006",
+      "title": "Rüzgâr Gibi",
+      "genre": "Rap",
+      "mood": "özgür, enerjik",
+      "bpm": 100,
+      "durationSec": 190.0,
+      "sizeBytes": 4584035,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Koşarım sahil boyunca, rüzgâr saçlarımda\nKulaklıkta ritim, ayaklarım hızlanır havada\nDünkü yorgunluk kalır arkamda bir yerde\nHer nefeste biraz daha güçlenirim ben de\nHedefim uzakta değil, her adımda yakın\nKendimle yarışırım, başkasıyla değil asla\n\nRüzgâr gibi geçerim, durduramaz kimse\nİçimdeki güç büyür her geçen günle\nRüzgâr gibi özgürüm, yolum açık önümde\nKoşarım, koşarım, hayallerime doğru\n\nYokuş çıkar karşıma, yavaşlamam yine\nNefesim kesilse de devam ederim ileriye\nTepeden bakarım şehre, gülümserim kendi kendime\nBaşardım derim, sonra inerim yeniden sahile\nSpor bana öğretti sabrı ve dengeyi\nHer gün biraz daha iyi olmak gerek\n\nRüzgâr gibi geçerim, durduramaz kimse\nİçimdeki güç büyür her geçen günle\nRüzgâr gibi özgürüm, yolum açık önümde\nKoşarım, koşarım, hayallerime doğru\n\nRüzgâr gibi, özgürüm"
+    },
+    {
+      "id": "rap-007",
+      "title": "İki Mikrofon Bir Sahne",
+      "genre": "Rap",
+      "mood": "özgüvenli, dostça",
+      "bpm": 94,
+      "durationSec": 193.3,
+      "sizeBytes": 4666274,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sahneye çıkarım, mikrofon elimde\nRitim başlar, sözlerim hazır dilimde\nMahalleden geldim, hayalim büyük\nÇalıştım yıllarca, şimdi sıra bende\n\nBen de buradayım, sesim güçlü benim\nYazdığım her söz kalbimden gelir\nBirlikte söyleyince daha güzel olur\nİki ses, bir ritim, sahne bizim olur\n\nİki mikrofon, bir sahne, bir hayal\nBirlikte söyleyince aşılır her engel\nİki mikrofon, bir sahne, dinle bizi\nMüziğimiz birleştirir hepimizi\n\nDostlukla başladık, dostlukla sürer\nRekabet değil, dayanışma bizi büyütür\nO yazar nakaratı, ben yazarım kıtayı\n\nAlkışlar yükselir, biz eğiliriz saygıyla\nBu sahne hepimizin, paylaşırız gururla\nYarın yeni bir şarkı, yeni bir hikâye\n\nİki mikrofon, bir sahne, bir hayal\nBirlikte söyleyince aşılır her engel\nİki mikrofon, bir sahne, dinle bizi\nMüziğimiz birleştirir hepimizi"
     }
   ]
 }
