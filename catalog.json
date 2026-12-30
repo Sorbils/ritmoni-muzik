@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:57:40+03:00",
+  "updated": "2026-12-30T16:59:31+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -554,8 +554,8 @@
       "genre": "Pop",
       "mood": null,
       "bpm": null,
-      "durationSec": 138.0,
-      "sizeBytes": 3335600,
+      "durationSec": 206.5,
+      "sizeBytes": 4978807,
       "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-000.mp3",
       "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/pop-000.jpg",
       "aiGenerated": true,
@@ -1037,6 +1037,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Anamın ocağı tüter her sabah erkenden\nSacın üstünde gözleme, çaydanlıkta dem\nKapıdan girince sarılır, öper yanaklarımdan\nYorgunluğum geçer, içim ısınır birden\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nGeceleri masal anlatırdı, saçımı okşardı\nHasta olsam başımda beklerdi sabaha kadar\nŞimdi ben büyüdüm, o biraz yaşlandı\nAma ocağı hâlâ aynı sıcaklıkta yanar\n\nAnamın ocağı, sıcak yuvam benim\nDünyayı gezsem de özlerim seni\nAnamın ocağı, elleri şefkatli\nSenin sevgin gibi güzel bir şey yok\n\nSıcak yuvam benim"
+    },
+    {
+      "id": "turku-011",
+      "title": "Yar Gitti Ben Kaldım",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 192.6,
+      "sizeBytes": 4647238,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-011.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-011.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Aman aman, yar gitti ben kaldım\n\nYar gitti ben kaldım bu viran evde\nOcağım söndü, kalmadı bir kor\nDağlara sordum, dağlar da sustu\nGönlümün yarası her gün daha zor\n\nAğlama gözlerim, ağlama yeter\nGidenin ardından ağlamak neye yarar\nYar gitti ben kaldım, kaldım bir başıma\nBu dert beni bir gün mezara koyar\n\nÇeşme başında bekledim seni\nTestimi doldurdum, döndüm boş elle\nHerkes yarini almış götürür\nBenim yarim kaldı gurbet ellerde\n\nAğlama gözlerim, ağlama yeter\nGidenin ardından ağlamak neye yarar\nYar gitti ben kaldım, kaldım bir başıma\nBu dert beni bir gün mezara koyar\n\nAman yar, aman"
     }
   ]
 }
