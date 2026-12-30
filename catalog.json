@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T18:35:40+03:00",
+  "updated": "2026-12-30T18:44:43+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -757,6 +757,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Hastanedeyim, koridorda bekliyorum\nDoktor içeride, kapı kapalı\nKardeşim aradı, \"Nasıl?\" dedi\n\"İyi\" dedim, \"Anneme söylemeyin\"\nKalbim sıkışıyor, nefesim dar\nAma annem duymasın, üzülmesin\nO zaten çok çekti bu hayatta\nBir de benim derdimi taşımasın\n\nAnneme söylemeyin\nBen iyiyim, merak etmesin\nAnneme söylemeyin\nAğlamasın yine benim için\n\nÇocukken düşsem saklardım yaramı\n\"Bir şey yok\" derdim, gülümserdim\nŞimdi de öyle, değişmedi\nAnnemin gözyaşına dayanamam\nDoktor çıktı, yüzü ciddi\n\"Biraz zaman\" dedi, \"Sabır\"\nTamam, sabrederim, alışkınım\nYeter ki annem bilmesin\n\nAnneme söylemeyin\nBen iyiyim, merak etmesin\nAnneme söylemeyin\nAğlamasın yine benim için\n\nAnnem bilmesin"
+    },
+    {
+      "id": "dertlirap-026",
+      "title": "Telefon Rehberinde Adın",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 194.6,
+      "sizeBytes": 4706721,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-026.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-026.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Telefon rehberinde adın hâlâ duruyor\nSilmek için açıyorum, kapatıyorum\nNumaranı ezbere bilirim hâlâ\nAma arayamam, cesaretim yok\nYeni numaram var, sen bilmezsin\nBelki sen de değiştirdin, bilmem\nBazen tanımadığım numara arar\nKalbim hızlanır, belki sensindir\n\nTelefon rehberinde adın\nBir dokunuş kadar yakın, bir ömür uzak\nTelefon rehberinde adın\nSilemiyorum, silemiyorum\n\nArkadaşım \"Sil gitsin\" dedi\n\"Geçmiş geçmişte kaldı\" dedi\nHaklı belki, ama nasıl sileyim\nO isim benim bir parçam oldu\nBir gün silerim belki, kim bilir\nAma bugün değil, bugün bakıyorum\nAdının yanında küçük bir kalp\nOnu da sen koymuştun, hatırlıyor musun\n\nTelefon rehberinde adın\nBir dokunuş kadar yakın, bir ömür uzak\nTelefon rehberinde adın\nSilemiyorum, silemiyorum\n\nSilemiyorum"
+    },
+    {
+      "id": "dertlirap-027",
+      "title": "Son Otobüste Yalnız",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 78,
+      "durationSec": 190.6,
+      "sizeBytes": 4613012,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-027.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-027.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Son otobüste yalnızım, arka koltuk\nCamda şehrin ışıkları akıyor\nŞoför radyoyu açmış, eski bir şarkı\nYolcular inmiş bir bir, ben kalmışım\nEve gitmek istemiyorum aslında\nEvde kimse beklemiyor beni\nBuzdolabı boş, televizyon sessiz\nBurada en azından bir yol var\n\nSon otobüste yalnız\nŞehir uyur, ben uyanık\nSon otobüste yalnız\nNereye gittiğimi bilmiyorum\n\nBir durakta genç bir çift bindi\nGülüşüyorlar, el ele tutuşmuş\nBen camdan dışarı baktım\nGörmemek için, hatırlamamak için\nSon durak geldi, şoför seslendi\n\"Geldik abi\" dedi, indim\nSoğuk hava yüzüme çarptı\nYürüdüm eve, yine yalnız\n\nSon otobüste yalnız\nŞehir uyur, ben uyanık\nSon otobüste yalnız\nNereye gittiğimi bilmiyorum\n\nNereye gittiğimi bilmiyorum"
+    },
+    {
+      "id": "dertlirap-028",
+      "title": "Kırık Kalp Tamircisi",
+      "genre": "Dertli Rap",
+      "mood": null,
+      "bpm": 88,
+      "durationSec": 188.5,
+      "sizeBytes": 4564473,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-028.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/dertlirap-028.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Herkesin derdini dinlerim ben\nArkadaşlar gelir, anlatır, ağlar\n\"Sen güçlüsün\" derler, \"Sen bilirsin\"\nBen de dinlerim, öğüt veririm\nAma kimse sormaz bana\n\"Sen nasılsın?\" diye, bir kez olsun\nBen de sormam zaten, alıştım\nKırık kalp tamircisiyim, kendi kalbim kırık\n\nKırık kalp tamircisi\nHerkesi onarır, kendini bırakır\nKırık kalp tamircisi\nKim tamir edecek beni, söyle\n\nGeçen gece biri aradı, ağlıyordu\nSaat dörttü, açtım, dinledim\nSabaha kadar konuştuk, rahatladı\nSonra kapattı, \"Sağ ol\" dedi\nBen uyuyamadım, düşündüm\nBenim derdimi kim dinleyecek\nBelki bu şarkı, belki bu ritim\nBelki bir gün biri sorar bana da\n\nKırık kalp tamircisi\nHerkesi onarır, kendini bırakır\nKırık kalp tamircisi\nKim tamir edecek beni, söyle\n\nKim tamir edecek beni"
     },
     {
       "id": "halay-001",
