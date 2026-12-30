@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:26:12+03:00",
+  "updated": "2026-12-30T16:28:20+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -407,6 +407,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Saat gece ikiyi geçti, şehir uyur derin\nBen fabrikadayım, makineler bitmez derdin\nKulaklıkta beat, kafamda yeni satır\nBir gün bu sesler sahneye taşınır, sabır\nOtobüs son durak, sabah ezanı uzaktan\nEve dönerken yorgun ama kalbim hafif\nKimseye borcum yok, alnımın teri temiz\nBu hikâye benim, kısa değil uzun bir iz\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nArkadaşlar sorar, \"Ne zaman uyursun?\"\nDiyorum ki uyku sonra, önce hayal kurulsun\nAnnemin duası, sırtımda bir kalkan\nDüştüğüm her yerden kaldırır beni yavaştan\nMola verdim, çay bardağı elimde sıcak\nDefterime yazdım: \"Bu yol bir gün açılacak\"\nKim ne derse desin, inancım sağlam\nBen gecenin içinden çıkan bir sabahım\n\nGece vardiyası, yıldızlar şahidim\nUykusuz gözlerimde büyür hayalim\nGece vardiyası, sessiz bir yemin\nBir gün güneş doğacak benim de evime\n\nBenim de evime"
+    },
+    {
+      "id": "lofi-001",
+      "title": "Gece Çalışma Masası",
+      "genre": "Lo-fi",
+      "mood": "sakin, odaklanmış",
+      "bpm": 76,
+      "durationSec": 192.7,
+      "sizeBytes": 4650815,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-001.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-001.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Masa lambası yanar, defter açık önümde\nDışarıda şehir yavaş yavaş uykuya dalar\nBir fincan çay, biraz müzik, biraz sessizlik\nGece çalışma masası benim küçük dünyam\n\nGece çalışma masası, sakin ve sıcak\nDüşünceler yavaşlar, fikirler akmaya başlar\nGece çalışma masası, kimse bölmez beni\nBu sessizlikte kendimi daha iyi duyarım\n\nKalem kâğıtta gezinir, satırlar dizilir\nSaat ilerler, ama acelem yok bu gece\nPencereden bakarım, bir kedi geçer sokaktan\nSonra yine dönerim defterime\n\nGece çalışma masası, sakin ve sıcak\nDüşünceler yavaşlar, fikirler akmaya başlar\nGece çalışma masası, kimse bölmez beni\nBu sessizlikte kendimi daha iyi duyarım\n\nSakin ve sıcak, gece"
+    },
+    {
+      "id": "lofi-002",
+      "title": "Camda Yağmur Damlası",
+      "genre": "Lo-fi",
+      "mood": "huzurlu, yağmurlu",
+      "bpm": 72,
+      "durationSec": 191.2,
+      "sizeBytes": 4615758,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-002.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/lofi-002.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yağmur başladı öğleden sonra\nDamlalar camda yarışır aşağı doğru\nBen koltukta oturur, izlerim onları\nElimde bir kitap, yanımda battaniye\n\nCamda yağmur damlası, usul usul iner\nİçimde bir huzur, dışarıda yağmur sesi\nCamda yağmur damlası, zaman yavaşlar\nBöyle günlerde dinlenmek güzel\n\nBir damla durur, sonra diğerine karışır\nBirlikte daha hızlı inerler aşağı\nBen de düşünürüm, birlikte olmak güzel\nYağmur bile öğretir bunu bana\n\nCamda yağmur damlası, usul usul iner\nİçimde bir huzur, dışarıda yağmur sesi\nCamda yağmur damlası, zaman yavaşlar\nBöyle günlerde dinlenmek güzel\n\nYağmur sesi, huzur"
     },
     {
       "id": "pop-000",
