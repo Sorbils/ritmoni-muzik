@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:14:42+03:00",
+  "updated": "2026-12-30T16:16:05+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -155,6 +155,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Bir vapur kalkar akşamüstü iskeleden\nDumanı savrulur, martılar peşinden gider\nBen kıyıda kalırım, elimde bir mendil\nUzaklaşan vapurun ardından bakarım\n\nBir vapur kalkar akşamüstü, alır götürür seni\nBen kalırım bu şehirde, yalnızlığın içinde\nBir vapur kalkar akşamüstü, düdüğü içimi yakar\nGiden bilir mi geride kalan nasıl ağlar\n\nDeniz dalgalı biraz, gökyüzü kızıl\nGüneş batar usulca, içime çöker hüzün\nBelki bir gün dönersin aynı iskeleye\nBen yine beklerim, gözlerim denizde\n\nBir vapur kalkar akşamüstü, alır götürür seni\nBen kalırım bu şehirde, yalnızlığın içinde\nBir vapur kalkar akşamüstü, düdüğü içimi yakar\nGiden bilir mi geride kalan nasıl ağlar\n\nGözlerim denizde, beklerim"
+    },
+    {
+      "id": "arabesk-003",
+      "title": "Mektubunu Sakladım",
+      "genre": "Arabesk",
+      "mood": "özlem, hüzün",
+      "bpm": 70,
+      "durationSec": 194.3,
+      "sizeBytes": 4690118,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-003.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-003.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Mektubunu sakladım, çekmecenin en dibinde\nSararmış kâğıdı, mürekkebi solmuş biraz\nAma yazdıkların hâlâ aynı sıcaklıkta\nHer okuduğumda o günlere dönerim yine\n\nMektubunu sakladım, atamadım yıllarca\nHer satırında sen varsın, her kelimede hatıra\nMektubunu sakladım, belki bir gün gelirsin\nO zaman veririm sana, okursun birlikte\n\nSon satırda hoşça kal yazmışsın\nO kelime hâlâ içimde bir düğüm\nZaman geçti, şehir değişti, ben değiştim\nAma o mektup hep aynı yerde durdu\n\nMektubunu sakladım, atamadım yıllarca\nHer satırında sen varsın, her kelimede hatıra\nMektubunu sakladım, belki bir gün gelirsin\nO zaman veririm sana, okursun birlikte\n\nBelki de saklamak bir umuttur\nGeçmişi sevgiyle anmak bir teselli\n\nMektubunu sakladım"
+    },
+    {
+      "id": "arabesk-004",
+      "title": "Yağmur Yağar Camlara",
+      "genre": "Arabesk",
+      "mood": "yalnız, hüzünlü",
+      "bpm": 76,
+      "durationSec": 193.3,
+      "sizeBytes": 4667818,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yağmur yağar camlara, damlalar süzülür\nBen içeride oturur, dışarıyı izlerim\nSokak lambası titrer, ıslak yolda parlar\nİçimde bir hüzün, sessizce büyür\n\nYağmur yağar camlara, ben seni düşünürüm\nHer damla bir hatıra, her ses bir özlem\nYağmur yağar camlara, gece bitmek bilmez\nSensiz geçen günler içimde bir yara\n\nBir şemsiye açılır, biri geçer koşarak\nBen beklerim, belki sensin diye bakarım\nAma değilsin, gölgen bile yok artık\nYağmur diner belki, özlem dinmez\n\nYağmur yağar camlara, ben seni düşünürüm\nHer damla bir hatıra, her ses bir özlem\nYağmur yağar camlara, gece bitmek bilmez\nSensiz geçen günler içimde bir yara\n\nYağmur diner belki, özlem dinmez"
+    },
+    {
+      "id": "arabesk-005",
+      "title": "Eski Fotoğraflar Albümde",
+      "genre": "Arabesk",
+      "mood": "nostaljik, buruk",
+      "bpm": 74,
+      "durationSec": 194.4,
+      "sizeBytes": 4694725,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/arabesk-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Eski fotoğraflar albümde, köşeleri kıvrılmış\nBirinde annem genç, birinde babam güler\nBirinde ben çocuğum, dizlerim yara içinde\nBakarken gülümserim, gözlerim dolar yine\n\nEski fotoğraflar albümde, zamanı saklamış\nGeçmiş günlerin sıcaklığı orada kalmış\nEski fotoğraflar albümde, açarım ara sıra\nHatıralar canlanır, içim ısınır biraz\n\nBir fotoğrafta düğün var, davullar çalar gibi\nBirinde deniz kenarı, hepimiz yan yana\nŞimdi kimi uzaklarda, kimi yok artık\nAma albümde hepsi hâlâ birlikte\n\nEski fotoğraflar albümde, zamanı saklamış\nGeçmiş günlerin sıcaklığı orada kalmış\nEski fotoğraflar albümde, açarım ara sıra\nHatıralar canlanır, içim ısınır biraz\n\nGeçmiş geçmiştir ama unutulmaz\nSevdiklerimiz kalbimizde yaşar\n\nHatıralar canlanır"
     },
     {
       "id": "pop-000",
