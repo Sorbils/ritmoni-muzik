@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:09:32+03:00",
+  "updated": "2026-12-30T16:11:41+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -29,6 +29,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Sabah balkona çıktım, çiçekleri suladım\nSardunyalar açmış, kırmızı kırmızı\nBir kuş kondu korkuluğa, baktı bana\nSonra başladı ötmeye, ben de mırıldandım\n\nBalkonda küçük bir şarkı söyledim\nKimse duymadı, ama olsun\nBalkonda küçük bir şarkı söyledim\nİçimdeki neşe dışarı taştı\n\nAşağıda sokak uyanıyordu yavaşça\nFırıncı kepenk açtı, simitçi geçti\nBen şarkıma devam ettim usulca\nSabahın güzelliğine eşlik ettim\n\nBalkonda küçük bir şarkı söyledim\nKimse duymadı, ama olsun\nBalkonda küçük bir şarkı söyledim\nİçimdeki neşe dışarı taştı\n\nKüçük bir şarkı, büyük bir neşe"
+    },
+    {
+      "id": "akustik-004",
+      "title": "Yol Kenarında Bir Ateş",
+      "genre": "Akustik",
+      "mood": "dostluk, sıcak",
+      "bpm": 96,
+      "durationSec": 192.1,
+      "sizeBytes": 4638210,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-004.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-004.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Uzun bir yol yürüdük arkadaşlarla\nAkşam olunca durduk yol kenarında\nOdun topladık, bir ateş yaktık\nEtrafına oturduk, ısındık\n\nYol kenarında bir ateş yaktık\nAlevler dans etti, yüzlerimiz aydınlandı\nYol kenarında bir ateş yaktık\nŞarkılar söyledik, hikâyeler anlattık\n\nBiri gitar çaldı, biri mızıka\nDiğerleri eşlik etti alkışla\nYıldızlar üstümüzde parladı\nDostluk ateş gibi ısıttı bizi\n\nYol kenarında bir ateş yaktık\nAlevler dans etti, yüzlerimiz aydınlandı\nYol kenarında bir ateş yaktık\nŞarkılar söyledik, hikâyeler anlattık\n\nAteş söndü sabaha karşı\nAma dostluğumuz hiç sönmedi\n\nDostluğumuz hiç sönmedi"
+    },
+    {
+      "id": "akustik-005",
+      "title": "Eski Gitarın Sesi",
+      "genre": "Akustik",
+      "mood": "nostaljik, aile",
+      "bpm": 80,
+      "durationSec": 194.2,
+      "sizeBytes": 4686771,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Babamın eski gitarı dolapta durur\nArada çıkarır, tellerine dokunurum\nO çalardı gençliğinde, anneme şarkılar\nŞimdi ben çalıyorum, onu hatırlayarak\n\nEski gitarın sesi başka güzel\nİçinde yılların hatırası var\nEski gitarın sesi başka güzel\nHer notada bir anı saklı\n\nBir akşam babam duydu çaldığımı\nGeldi yanıma, oturdu, dinledi\nSonra aldı gitarı, çaldı bir şarkı\nGözleri doldu, gülümsedi bana\n\nEski gitarın sesi başka güzel\nİçinde yılların hatırası var\nEski gitarın sesi başka güzel\nHer notada bir anı saklı\n\nHer notada bir anı"
+    },
+    {
+      "id": "akustik-006",
+      "title": "Kamp Ateşi Dostları",
+      "genre": "Akustik",
+      "mood": "neşeli, dostluk",
+      "bpm": 100,
+      "durationSec": 193.1,
+      "sizeBytes": 4659725,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Çadırları kurduk göl kenarına\nHava kararınca yaktık ateşi\nKözde patates pişirdik, paylaştık hep\nBir de bol kahkaha, bol sohbet\n\nKamp ateşi dostları toplandık yine\nHer yaz aynı yerde buluşuruz\nKamp ateşi dostları, el ele\nŞarkılarla geçer gecemiz\n\nBiri yıldızları anlattı, takımyıldızları\nBiri komik bir hikâye, hepimiz güldük\nGöl sakindi, ay yansıdı üstüne\nBu anlar hiç bitmesin istedik\n\nKamp ateşi dostları toplandık yine\nHer yaz aynı yerde buluşuruz\nKamp ateşi dostları, el ele\nŞarkılarla geçer gecemiz\n\nŞarkılarla geçer gecemiz"
     },
     {
       "id": "pop-000",
