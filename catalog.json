@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:59:31+03:00",
+  "updated": "2026-12-30T17:01:05+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -689,6 +689,20 @@
       "lyrics": "Bir bavul hazırladım, içine koydum hayallerimi\nBir de cesaret, bir de biraz sabır ekledim\nKapıyı açtım, dışarıda koca bir dünya\nBilmediğim yollar beni bekliyor uzakta\n\nKorksam da yürürüm, durmam hiç\nHayallerin peşinden gitmek gerek\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nTren kalktı, camdan el salladım şehre\nYeni insanlar, yeni yerler, yeni hikâyeler\nYorulursam dinlenirim bir gölgede\nSonra yine devam ederim yoluma\n\nHayaller bavulda, yol açık önümde\nHer adımda biraz daha yaklaşırım kendime\nHayaller bavulda, kalbim pusula\nGideceğim yere varacağım mutlaka\n\nBir gün dönüp bakacağım geriye\nİyi ki yürümüşüm diyeceğim\n\nYol açık önümde"
     },
     {
+      "id": "rap-000",
+      "title": "Sokak Lambası",
+      "genre": "Rap",
+      "mood": null,
+      "bpm": null,
+      "durationSec": 173.4,
+      "sizeBytes": 4186449,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-000.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/rap-000.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": null
+    },
+    {
       "id": "rap-001",
       "title": "Erken Kalkan Kazanır",
       "genre": "Rap",
@@ -939,6 +953,20 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Gece lambası yanar başucumuzda\nSen uyursun, ben sana bakarım\nYüzünde huzurlu bir ifade\nNefesin yavaş, düzenli\n\nBu anı saklamak isterim\nZamanın durmasını dilerim\n\nGece lambası yanarken\nSeni izlerim sessizce\nGece lambası yanarken\nİyi ki varsın derim içimden\n\nDışarıda rüzgâr eser hafifçe\nPerde kıpırdar usulca\nBen de uzanırım yanına\nGözlerimi kapatırım huzurla\n\nGece lambası yanarken\nSeni izlerim sessizce\nGece lambası yanarken\nİyi ki varsın derim içimden\n\nİyi ki varsın"
+    },
+    {
+      "id": "turku-000",
+      "title": "Dağlar Yol Verir",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": null,
+      "durationSec": 177.4,
+      "sizeBytes": 4282869,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-000.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-000.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": null
     },
     {
       "id": "turku-001",
