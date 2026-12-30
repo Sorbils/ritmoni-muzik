@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:20:43+03:00",
+  "updated": "2026-12-30T16:22:39+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -295,6 +295,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Uzaktan duyuldu davulun sesi\nÇocuklar koştu, haber verdi herkese\nDavulcu geldi, zurnacı yanında\nMeydan bir anda doldu insanlarla\n\nDavul zurna meydana geldi\nOyun havası başladı, herkes güldü\nDavul zurna meydana geldi\nHaydi kalk, sen de katıl halaya\n\nEsnaf dükkânından çıktı, izledi\nTeyzeler pencereden mendil salladı\nGençler halka oldu, başladı oyun\nMeydan şenlendi, unutuldu yorgunluk\n\nDavul zurna meydana geldi\nOyun havası başladı, herkes güldü\nDavul zurna meydana geldi\nHaydi kalk, sen de katıl halaya\n\nVur davulcu, üfle zurnacı\nBu neşe hiç bitmesin\n\nHaydi kalk, katıl halaya!"
+    },
+    {
+      "id": "halay-005",
+      "title": "El Ele Tutuşalım",
+      "genre": "Halay",
+      "mood": "birlik, neşe",
+      "bpm": 122,
+      "durationSec": 192.5,
+      "sizeBytes": 4643361,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-005.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-005.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gelin dostlar, gelin kardeşler\nHalay için toplanalım bu meydanda\nKimseyi dışarıda bırakmayalım\nHerkese yer var bu halkada\n\nEl ele tutuşalım, halaya duralım\nBirlikte oynayalım, birlikte gülelim\nEl ele tutuşalım, omuz omuza\nBirlik olunca güçlenir her halka\n\nDavul çalar, zurna söyler\nAyaklarımız aynı anda yere değer\nBir sağa, bir sola, uyum içinde\nHalay bize öğretir birlikte olmayı\n\nEl ele tutuşalım, halaya duralım\nBirlikte oynayalım, birlikte gülelim\nEl ele tutuşalım, omuz omuza\nBirlik olunca güçlenir her halka\n\nHalka büyüsün, herkes katılsın\nNeşemiz çoğalsın, dostluk artsın\n\nEl ele tutuşalım!"
+    },
+    {
+      "id": "halay-006",
+      "title": "Harman Sonu Oyun Havası",
+      "genre": "Halay",
+      "mood": "bereket, coşku",
+      "bpm": 128,
+      "durationSec": 191.6,
+      "sizeBytes": 4625190,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-006.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/halay-006.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Harman bitti, buğday ambara girdi\nKöylü yorgun ama yüzü gülüyor\nAkşam olunca meydanda toplandık\nEmeğin sonunda oyun başladı\n\nHarman sonu oyun havası çalsın\nDavul vursun, zurna coşsun\nHarman sonu oyun havası çalsın\nBütün köy halaya dursun\n\nÇocuklar koşar harman yerinde\nGençler oynar, yaşlılar el çırpar\nBir yılın emeği bereketle bitti\nŞimdi gülmenin, oynamanın vakti\n\nHarman sonu oyun havası çalsın\nDavul vursun, zurna coşsun\nHarman sonu oyun havası çalsın\nBütün köy halaya dursun\n\nBütün köy halaya dursun!"
     },
     {
       "id": "pop-000",
