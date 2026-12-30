@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-30T16:11:41+03:00",
+  "updated": "2026-12-30T16:13:04+03:00",
   "songs": [
     {
       "id": "akustik-002",
@@ -71,6 +71,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Çadırları kurduk göl kenarına\nHava kararınca yaktık ateşi\nKözde patates pişirdik, paylaştık hep\nBir de bol kahkaha, bol sohbet\n\nKamp ateşi dostları toplandık yine\nHer yaz aynı yerde buluşuruz\nKamp ateşi dostları, el ele\nŞarkılarla geçer gecemiz\n\nBiri yıldızları anlattı, takımyıldızları\nBiri komik bir hikâye, hepimiz güldük\nGöl sakindi, ay yansıdı üstüne\nBu anlar hiç bitmesin istedik\n\nKamp ateşi dostları toplandık yine\nHer yaz aynı yerde buluşuruz\nKamp ateşi dostları, el ele\nŞarkılarla geçer gecemiz\n\nŞarkılarla geçer gecemiz"
+    },
+    {
+      "id": "akustik-007",
+      "title": "Sabah Kahvesi Ezgisi",
+      "genre": "Akustik",
+      "mood": "rahat, sabah",
+      "bpm": 90,
+      "durationSec": 194.4,
+      "sizeBytes": 4691953,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-007.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-007.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Cezveyi koydum ocağa, kahve köpürdü\nFincana döktüm, kokusu yayıldı eve\nPencereyi açtım, içeri girdi sabah\nGitarımı aldım, birkaç nota çaldım\n\nSabah kahvesi ezgisi bu\nGüne yavaşça başlamanın şarkısı\nSabah kahvesi ezgisi bu\nBir yudum kahve, bir akor, bir gülüş\n\nRadyoyu açmadım bugün, gerek yok\nKendi ezgim yeter bana bu sabah\nDışarıda hayat başlıyor yavaşça\nBen de hazırlanırım yeni bir güne\n\nSabah kahvesi ezgisi bu\nGüne yavaşça başlamanın şarkısı\nSabah kahvesi ezgisi bu\nBir yudum kahve, bir akor, bir gülüş\n\nBir yudum kahve, bir akor"
+    },
+    {
+      "id": "akustik-008",
+      "title": "Deniz Kenarındaki Bank",
+      "genre": "Akustik",
+      "mood": "sakin, deniz",
+      "bpm": 78,
+      "durationSec": 189.9,
+      "sizeBytes": 4586085,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-008.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-008.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sahilde eski bir bank var\nBoyası dökülmüş, biraz eskimiş\nAma manzarası en güzel oradan\nDeniz uzanır gider ufka kadar\n\nDeniz kenarındaki bankta otururum\nDalgaları izler, martıları dinlerim\nDeniz kenarındaki bankta otururum\nDüşüncelerim deniz gibi sakinleşir\n\nBazen bir balıkçı geçer oltasıyla\nBazen çocuklar koşar sahil boyunca\nBen otururum, izlerim hayatı\nSonra kalkar, yürürüm eve doğru\n\nDeniz kenarındaki bankta otururum\nDalgaları izler, martıları dinlerim\nDeniz kenarındaki bankta otururum\nDüşüncelerim deniz gibi sakinleşir\n\nDeniz bana sabrı öğretir\nHer dalga gelir, sonra geri döner\n\nDeniz gibi sakinleşir"
+    },
+    {
+      "id": "akustik-009",
+      "title": "Ahşap Evin Kapısı",
+      "genre": "Akustik",
+      "mood": "nostaljik, sıcak",
+      "bpm": 86,
+      "durationSec": 192.5,
+      "sizeBytes": 4644414,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-009.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/akustik-009.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Köyün girişinde ahşap bir ev\nKapısı mavi, pencereleri beyaz\nBahçesinde elma ağacı, bir de salıncak\nOrası babaannemin evi, çocukluğum\n\nAhşap evin kapısı hep açık olurdu\nGelen girer, sofraya otururdu\nAhşap evin kapısı, gıcırdayan kapı\nO sesi duyunca içim ısınır\n\nYazları giderdik oraya kardeşimle\nAğaca tırmanır, elma toplardık\nBabaannem seslenirdi, dikkat edin diye\nSonra bize reçelli ekmek verirdi\n\nAhşap evin kapısı hep açık olurdu\nGelen girer, sofraya otururdu\nAhşap evin kapısı, gıcırdayan kapı\nO sesi duyunca içim ısınır\n\nO sesi duyunca içim ısınır"
     },
     {
       "id": "pop-000",
