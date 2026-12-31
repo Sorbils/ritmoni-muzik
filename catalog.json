@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T14:05:18+03:00",
+  "updated": "2026-12-31T18:49:04+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2367,6 +2367,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Ela gözlüm, nerdesin, görünmezsin\nYollarına baka baka kör oldum\nBir selamın bile gelmez oldu\nSensiz bu köyde garip kaldım\n\nEla gözlüm nerdesin\nHangi dağın ardındasın\nGel artık, dayanamaz oldum\nYüreğim seni arıyor\n\nÇeşmeye giden kızlara sordum\n\"Görmedik\" dediler, başım eğildi\nBelki de unuttun beni çoktan\nAma ben unutamam, ela gözlüm\n\nEla gözlüm nerdesin\nHangi dağın ardındasın\nGel artık, dayanamaz oldum\nYüreğim seni arıyor\n\nBir haber yolla, bir mendil gönder\nBileyim ki sen de beni özlersin\n\nEla gözlüm nerdesin\nHangi dağın ardındasın\nGel artık, dayanamaz oldum\nYüreğim seni arıyor\n\nEla gözlüm, gel artık"
+    },
+    {
+      "id": "turku-024",
+      "title": "Yaylada Kalan Sevdam",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 193.8,
+      "sizeBytes": 4688092,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-024.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-024.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Oy yaylalar, oy\n\nYaylaya çıktık yazın, koyunlarla\nOrada gördüm seni, pınar başında\nSaçında çiçek, elinde bakraç\nO gün bıraktım kalbimi yaylada\n\nYaylada kalan sevdam\nKar altında uyur şimdi\nBahar gelir, karlar erir\nSevdam yine uyanır mı\n\nGüz geldi, indik köye\nSen başka yöne, ben başka yöne\nHer yaz çıkarım aynı yaylaya\nSeni ararım, bulamam yine\n\nYaylada kalan sevdam\nKar altında uyur şimdi\nBahar gelir, karlar erir\nSevdam yine uyanır mı\n\nOy sevdam, yaylada kaldın"
+    },
+    {
+      "id": "turku-025",
+      "title": "Anamın Türküsü",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 193.0,
+      "sizeBytes": 4667911,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-025.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-025.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Anam beşikte söylerdi bana\nBir türkü, yumuşak, ninni gibi\nŞimdi büyüdüm, anam yok artık\nO türkü kaldı kulağımda\n\nAnamın türküsü dilimde\nHer gece söylerim kendime\nSanki anam yine yanımda\nSaçımı okşar usulca\n\nEvimiz sessiz, ocağımız sönük\nAnamın yeri boş kaldı sofrada\nKardeşlerim sorar \"Anne nerede?\"\nNe diyeyim, nasıl anlatayım\n\nAnamın türküsü dilimde\nHer gece söylerim kendime\nSanki anam yine yanımda\nSaçımı okşar usulca\n\nAna, duyuyor musun beni\nTürkünü söylüyorum sana\n\nAnamın türküsü dilimde\nHer gece söylerim kendime\nSanki anam yine yanımda\nSaçımı okşar usulca\n\nAna, türkünü söylüyorum"
+    },
+    {
+      "id": "turku-026",
+      "title": "Kara Yazmalı Gelin",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 90,
+      "durationSec": 193.6,
+      "sizeBytes": 4686750,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-026.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-026.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kara yazmalı gelin, neden solgunsun\nDüğününde bile gülmedi yüzün\nSevdiğin başkaydı, biliriz\nVerdiler seni, sormadılar gönlünü\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nPencere önünde oturur, yol gözler\nGelen geçen sorar, cevap vermez\nİçinde bir türkü, kimse duymaz\nKara yazması saklar gözyaşını\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nYazmanı çıkar, yüzünü göster\nSen de gülmeyi hak edersin\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nSabret, kara yazmalı gelin"
     }
   ]
 }
