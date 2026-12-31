@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T11:21:25+03:00",
+  "updated": "2026-12-31T11:26:37+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2283,6 +2283,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Aman aman, dağlar aramıza girdi\n\nDağlar aramıza girdi, yol vermez\nYarimin selamı bana gelmez\nHer sabah bakarım o yamaca\nGözlerim yollarda, yar görünmez\n\nDağlar, dağlar, yüce dağlar\nArdında yarim beni ağlar\nYıkılsan da yol açsan da\nKavuşsak bir gün, dağlar\n\nBir kuş olsam, kanat çırpsam\nO dağların üstünden aşsam\nYarimin kapısına konsam\nHasretimi bir bir anlatsam\n\nDağlar, dağlar, yüce dağlar\nArdında yarim beni ağlar\nYıkılsan da yol açsan da\nKavuşsak bir gün, dağlar\n\nAman dağlar, yol ver bana"
+    },
+    {
+      "id": "turku-018",
+      "title": "Köyümün Yolu Taşlı",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 96,
+      "durationSec": 192.2,
+      "sizeBytes": 4651836,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-018.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-018.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Köyümün yolu taşlı, yürünmez\nGurbete düşen geri dönmez\nÇocukluğum kaldı o harman yerinde\nŞimdi şehirde içim yanar, yüzüm gülmez\n\nKöyümün yolu taşlı\nGözlerim yaşlı yaşlı\nBir gün dönerim elbet\nAnamın yanına, başım dik\n\nSabah ezanıyla uyanırdık\nTandır ekmeğinin kokusu sarardı\nŞimdi alarm çalar, koşarım işe\nO günlerin tadı dilimde kaldı\n\nKöyümün yolu taşlı\nGözlerim yaşlı yaşlı\nBir gün dönerim elbet\nAnamın yanına, başım dik\n\nTaşları tek tek sayarım\nHer taşta bir anım var\n\nKöyümün yolu taşlı\nGözlerim yaşlı yaşlı\nBir gün dönerim elbet\nAnamın yanına, başım dik\n\nAnamın yanına dönerim"
+    },
+    {
+      "id": "turku-019",
+      "title": "Anamın Duası Üstümde",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 84,
+      "durationSec": 193.7,
+      "sizeBytes": 4688889,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-019.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-019.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Gurbete çıkarken anam ağladı\nAlnımdan öptü, saçımı okşadı\n\"Oğlum, kendine iyi bak\" dedi\nArkamdan su döktü, dua yolladı\n\nAnamın duası üstümde\nHer darda, her gecede\nYolum uzak, gönlüm sılada\nAnamın duası üstümde\n\nHastalanınca anam gelir aklıma\nEli alnımda, sesi kulağımda\nKimse onun gibi sevemez beni\nAnamın yeri başka bu dünyada\n\nAnamın duası üstümde\nHer darda, her gecede\nYolum uzak, gönlüm sılada\nAnamın duası üstümde\n\nAna, ana, canım ana\nKurban olayım sana\n\nAnamın duası üstümde\nHer darda, her gecede\nYolum uzak, gönlüm sılada\nAnamın duası üstümde\n\nCanım ana"
+    },
+    {
+      "id": "turku-020",
+      "title": "Sevdan Bir Ateş Oldu",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 90,
+      "durationSec": 193.7,
+      "sizeBytes": 4688114,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-020.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-020.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Seni gördüğüm gün yandım, tutuştum\nAklım başımdan gitti, savruldum\nNe yedim ne içtim, ne uyudum\nSevdan bir ateş oldu, kavruldum\n\nSevdan bir ateş oldu, söndüremem\nSensiz bu dünyada duramam\nYanarım, yanarım, kül olurum\nYine de senden vazgeçemem\n\nKöyün kızları sorar \"Neyin var?\"\nDiyemem ki yandım, diyemem ki yar\nGözlerin bir kere değdi gözüme\nO günden beri gönlüm sana esir\n\nSevdan bir ateş oldu, söndüremem\nSensiz bu dünyada duramam\nYanarım, yanarım, kül olurum\nYine de senden vazgeçemem\n\nSu dökseler sönmez bu ateş\nBu sevda benimle mezara gider\n\nSevdan bir ateş oldu, söndüremem\nSensiz bu dünyada duramam\nYanarım, yanarım, kül olurum\nYine de senden vazgeçemem\n\nSenden vazgeçemem"
     }
   ]
 }
