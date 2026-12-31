@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T18:49:04+03:00",
+  "updated": "2026-12-31T19:24:54+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2409,6 +2409,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Kara yazmalı gelin, neden solgunsun\nDüğününde bile gülmedi yüzün\nSevdiğin başkaydı, biliriz\nVerdiler seni, sormadılar gönlünü\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nPencere önünde oturur, yol gözler\nGelen geçen sorar, cevap vermez\nİçinde bir türkü, kimse duymaz\nKara yazması saklar gözyaşını\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nYazmanı çıkar, yüzünü göster\nSen de gülmeyi hak edersin\n\nKara yazmalı gelin, ağlama\nGözyaşın düşer toprağa\nBir gün elbet güler yüzün\nSabret, kara yazmalı gelin\n\nSabret, kara yazmalı gelin"
+    },
+    {
+      "id": "turku-027",
+      "title": "Sılaya Dönemedim",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 88,
+      "durationSec": 190.9,
+      "sizeBytes": 4618829,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-027.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-027.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yıllar oldu çıkalı köyden\nHer bayram \"Geleceğim\" dedim\nAma iş, ama para, ama yol\nSılaya dönemedim, dönemedim\n\nSılaya dönemedim\nAnamın elini öpemedim\nBabamın mezarına gidemedim\nAffet beni, sılaya dönemedim\n\nBabam öldüğünde buradaydım\nYetişemedim, göremedim son kez\nO gün bugündür içim yanar\nBu acıyı kimseye anlatamam\n\nSılaya dönemedim\nAnamın elini öpemedim\nBabamın mezarına gidemedim\nAffet beni, sılaya dönemedim\n\nBu yıl döneceğim, söz\nAnamın dizine yatacağım\n\nSılaya dönemedim\nAnamın elini öpemedim\nBabamın mezarına gidemedim\nAffet beni, sılaya dönemedim\n\nAffet beni"
+    },
+    {
+      "id": "turku-028",
+      "title": "Mezar Taşında Adın",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 68,
+      "durationSec": 194.2,
+      "sizeBytes": 4698664,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-028.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-028.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Oy oy, yandım oy\n\nMezar taşında adın yazılı\nAltında iki tarih, bir ömür\nHer cuma gelirim yanına\nToprağına su döker, konuşurum\n\nMezar taşında adın\nKalbimde ise sen varsın\nÖlüm aldı seni benden\nAma sevgimi alamadı\n\nÇocuklar büyüdü, seni sorar\n\"Babamız nasıl biriydi?\" derler\nAnlatırım, gözlerim dolar\nGülüşleri tıpkı senin gibi\n\nMezar taşında adın\nKalbimde ise sen varsın\nÖlüm aldı seni benden\nAma sevgimi alamadı\n\nSevgimi alamadı"
+    },
+    {
+      "id": "turku-029",
+      "title": "Çeşmenin Başında Kaldım",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 94,
+      "durationSec": 191.2,
+      "sizeBytes": 4629171,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-029.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-029.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Çeşmenin başında bekledim seni\nTestim doldu taştı, sen gelmedin\nKızlar geçti, güldü, fısıldaştı\nBen yine de bekledim, gitmedim\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nAnam çağırdı, \"Kızım, geç oldu\"\n\"Geliyorum\" dedim, ama gidemedim\nBelki yarın gelirsin diye\nHer gün aynı yerde bekledim\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nSu akar, zaman geçer\nBenim bekleyişim bitmez\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nSeni bekledim"
     }
   ]
 }
