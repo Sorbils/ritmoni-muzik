@@ -12,13 +12,13 @@ Bu müzikler **ücretsizdir** ve **ticari olmayan** kullanım içindir. Ritmoni 
 
 ## Türler ve şarkı sayısı
 
-Toplam **160** onaylı şarkı.
+Toplam **163** onaylı şarkı.
 
 | Tür | Şarkı |
 |---|---|
 | Pop | 11 |
 | Rap | 11 |
-| Türkü | 16 |
+| Türkü | 18 |
 | Arabesk | 17 |
 | Slow | 10 |
 | Halay | 10 |
@@ -28,6 +28,6 @@ Toplam **160** onaylı şarkı.
 | Arabesk Rap | 3 |
 | Klasik Pop | 3 |
 | Dertli Rap | 38 |
-| Duygusal Pop | 18 |
+| Duygusal Pop | 19 |
 
-_Son güncelleme: 2026-12-31T10:17:42+03:00_
+_Son güncelleme: 2026-12-31T11:21:25+03:00_

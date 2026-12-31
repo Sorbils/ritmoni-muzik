@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T10:17:42+03:00",
+  "updated": "2026-12-31T11:21:25+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -1207,6 +1207,20 @@
       "lyrics": "Bahar geldi, ağaçlar çiçek açtı\nParklar doldu, insanlar güldü\nAma ben fark etmedim baharı\nÇünkü sen yoktun yanımda\n\nMevsimler geçiyor bir bir\nBen hâlâ aynı yerdeyim\n\nSensiz geçen mevsim\nRengini kaybetmiş bir tablo\nSensiz geçen mevsim\nNe bahar ne yaz, sadece boşluk\n\nYaz geldi, deniz kenarına gittim\nBir zamanlar birlikte gittiğimiz yere\nKumda ayak izleri vardı\nAma hiçbiri bizim değildi\n\nMevsimler geçiyor bir bir\nBen hâlâ aynı yerdeyim\n\nSensiz geçen mevsim\nRengini kaybetmiş bir tablo\nSensiz geçen mevsim\nNe bahar ne yaz, sadece boşluk\n\nBelki yeni bir mevsim gelir\nSeninle değil, ama yine de güzel\n\nSensiz geçen mevsim\nRengini kaybetmiş bir tablo\nSensiz geçen mevsim\nNe bahar ne yaz, sadece boşluk\n\nSensiz geçen mevsim"
     },
     {
+      "id": "duygusalpop-020",
+      "title": "Bir Gün Dönersen",
+      "genre": "Duygusal Pop",
+      "mood": null,
+      "bpm": 80,
+      "durationSec": 192.6,
+      "sizeBytes": 4662170,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-020.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/duygusalpop-020.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Kapının önüne bir anahtar bıraktım\nSaksının altında, bildiğin yerde\nBelki bir gün dönersen diye\nBelki bir gün hatırlarsan diye\n\nBeklemiyorum artık, ama\nKapım sana hep açık\n\nBir gün dönersen\nBeni burada bulursun\nBir gün dönersen\nHer şeye yeniden başlarız\n\nEv değişmedi, eşyalar aynı\nSenin koltuğun hâlâ pencere önünde\nBazen otururum oraya, bakarım sokağa\nSenin baktığın gibi, uzaklara\n\nBeklemiyorum artık, ama\nKapım sana hep açık\n\nBir gün dönersen\nBeni burada bulursun\nBir gün dönersen\nHer şeye yeniden başlarız\n\nGelmesen de olur\nBen seni yine de güzel hatırlarım\n\nBir gün dönersen\nBeni burada bulursun\nBir gün dönersen\nHer şeye yeniden başlarız\n\nKapım sana hep açık"
+    },
+    {
       "id": "halay-001",
       "title": "Düğün Avlusu Şen Olsun",
       "genre": "Halay",
@@ -2241,6 +2255,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Ağla sazım, benim yerime ağla\nDilim lal oldu, söyleyemem\nTeline düşsün gözümün yaşı\nBu derdi kimselere diyemem\n\nAğla sazım, ağla\nYar gitti, yollar dağla\nAğla sazım, inle\nDerdimi bir sen dinle\n\nGece yarısı aldım seni koynuma\nBir türkü çaldım, yar duysun diye\nRüzgâr götürsün sesini uzağa\nBelki bir gün döner bu köye\n\nAğla sazım, ağla\nYar gitti, yollar dağla\nAğla sazım, inle\nDerdimi bir sen dinle\n\nDerdimi bir sen dinle"
+    },
+    {
+      "id": "turku-016",
+      "title": "Turnam Selam Götür",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 92,
+      "durationSec": 192.7,
+      "sizeBytes": 4663562,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-016.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-016.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Turnam yükseklerden uçup gidersin\nBizim köyün üstünden geçer misin\nAnam çeşme başında yol gözler\nSelamımı ona iletir misin\n\nTurnam selam götür sılaya\nHasretimi anlat anama\nDe ki oğlun iyi, merak etmesin\nGözlerinden yaşlar akmasın\n\nGurbet elde yıllar geçti saymadım\nHer baharda dönüş yolu aradım\nCebimde bir bilet, yüreğimde sızı\nDönemedim, kaderime yanarım\n\nTurnam selam götür sılaya\nHasretimi anlat anama\nDe ki oğlun iyi, merak etmesin\nGözlerinden yaşlar akmasın\n\nKanadına yazdım adımı\nUnutma turnam, unutma yurdumu\n\nTurnam selam götür sılaya\nHasretimi anlat anama\nDe ki oğlun iyi, merak etmesin\nGözlerinden yaşlar akmasın\n\nTurnam, selam götür"
+    },
+    {
+      "id": "turku-017",
+      "title": "Dağlar Aramıza Girdi",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 70,
+      "durationSec": 194.1,
+      "sizeBytes": 4696830,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-017.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-017.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Aman aman, dağlar aramıza girdi\n\nDağlar aramıza girdi, yol vermez\nYarimin selamı bana gelmez\nHer sabah bakarım o yamaca\nGözlerim yollarda, yar görünmez\n\nDağlar, dağlar, yüce dağlar\nArdında yarim beni ağlar\nYıkılsan da yol açsan da\nKavuşsak bir gün, dağlar\n\nBir kuş olsam, kanat çırpsam\nO dağların üstünden aşsam\nYarimin kapısına konsam\nHasretimi bir bir anlatsam\n\nDağlar, dağlar, yüce dağlar\nArdında yarim beni ağlar\nYıkılsan da yol açsan da\nKavuşsak bir gün, dağlar\n\nAman dağlar, yol ver bana"
     }
   ]
 }
