@@ -31,3 +31,9 @@ Toplam **186** onaylı şarkı.
 | Duygusal Pop | 19 |
 
 _Son güncelleme: 2027-01-01T17:11:50+03:00_
+
+## Geliştirici Notları (Ritmoni v0.9.6 İncelemesi)
+
+- **APK İnceleme ve Katalog Denetimi:** [`APK-INCELEME.md`](APK-INCELEME.md)
+- **Hazır AI Düzeltme Promptu:** [`AI-DUZELTME-PROMPTU.md`](AI-DUZELTME-PROMPTU.md)
+- **Sürümler (Releases):** [github.com/Sorbils/ritmoni-muzik/releases](https://github.com/Sorbils/ritmoni-muzik/releases)
