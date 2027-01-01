@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-31T19:24:54+03:00",
+  "updated": "2027-01-01T08:36:14+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2451,6 +2451,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Çeşmenin başında bekledim seni\nTestim doldu taştı, sen gelmedin\nKızlar geçti, güldü, fısıldaştı\nBen yine de bekledim, gitmedim\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nAnam çağırdı, \"Kızım, geç oldu\"\n\"Geliyorum\" dedim, ama gidemedim\nBelki yarın gelirsin diye\nHer gün aynı yerde bekledim\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nSu akar, zaman geçer\nBenim bekleyişim bitmez\n\nÇeşmenin başında kaldım\nYoluna baka baka yoruldum\nGelmedin, bir haber salmadın\nBen yine de seni bekledim\n\nSeni bekledim"
+    },
+    {
+      "id": "turku-030",
+      "title": "Dağlara Kar Düştü",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 190.0,
+      "sizeBytes": 4598590,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-030.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-030.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Dağlara kar düştü, yollar kapandı\nKöyde kimse kalmadı, herkes göçtü\nBen kaldım bu eski evde yalnız\nSobam söndü, içim üşüdü\n\nDağlara kar düştü\nYüreğime de kar yağdı\nBahar gelir mi bir daha\nBu soğuk geçer mi, bilmem\n\nPencereden bakarım beyazlığa\nBir iz yok, bir ses yok dışarıda\nKomşunun köpeği bile gitmiş\nSessizlik çöker üstüme akşamları\n\nDağlara kar düştü\nYüreğime de kar yağdı\nBahar gelir mi bir daha\nBu soğuk geçer mi, bilmem\n\nKar erir, toprak uyanır\nBelki benim de içim ısınır\n\nDağlara kar düştü\nYüreğime de kar yağdı\nBahar gelir mi bir daha\nBu soğuk geçer mi, bilmem\n\nBu soğuk geçer mi"
+    },
+    {
+      "id": "turku-031",
+      "title": "Yârim Gurbete Gitti",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 92,
+      "durationSec": 193.0,
+      "sizeBytes": 4674346,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-031.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-031.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yârim gurbete gitti, ekmek parası\nBeni bıraktı köyde, gözüm yaşlı\n\"Az kaldı, döneceğim\" dedi\nAma yıllar geçti, gelmedi\n\nYârim gurbete gitti\nBeni hasrete bıraktı\nHer mektubunda \"Bekle\" yazar\nBen beklerim, ömrüm biter\n\nÇocuklar büyüdü, babasını sorar\nFotoğrafını gösteririm, öperler\n\"Babam ne zaman gelecek?\" derler\nNe diyeyim, nasıl avutayım\n\nYârim gurbete gitti\nBeni hasrete bıraktı\nHer mektubunda \"Bekle\" yazar\nBen beklerim, ömrüm biter\n\nGurbet, zalim gurbet\nYuvamızı böldün\n\nYârim gurbete gitti\nBeni hasrete bıraktı\nHer mektubunda \"Bekle\" yazar\nBen beklerim, ömrüm biter\n\nÖmrüm biter beklerken"
+    },
+    {
+      "id": "turku-032",
+      "title": "Yârin Mendili Bende",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 92,
+      "durationSec": 193.7,
+      "sizeBytes": 4685076,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-032.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-032.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Ayrılırken bir mendil verdi yârim\nKenarı oyalı, üstünde adı\n\"Beni unutma\" dedi, ağladı\nO mendil hâlâ koynumda saklı\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nYıllar geçti, mendil sarardı\nAma oyası hâlâ canlı\nYârim gitti, dönmedi bir daha\nMendili kaldı bana hatıra\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nMendilim, sırdaşım\nYârimin emaneti\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nYârimin emaneti"
     }
   ]
 }
