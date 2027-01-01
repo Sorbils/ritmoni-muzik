@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T08:36:14+03:00",
+  "updated": "2027-01-01T10:08:54+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2493,6 +2493,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Ayrılırken bir mendil verdi yârim\nKenarı oyalı, üstünde adı\n\"Beni unutma\" dedi, ağladı\nO mendil hâlâ koynumda saklı\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nYıllar geçti, mendil sarardı\nAma oyası hâlâ canlı\nYârim gitti, dönmedi bir daha\nMendili kaldı bana hatıra\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nMendilim, sırdaşım\nYârimin emaneti\n\nYârin mendili bende\nKokusu hâlâ üstünde\nNe zaman özlesem çıkarırım\nBakarım, öperim, ağlarım\n\nYârimin emaneti"
+    },
+    {
+      "id": "turku-033",
+      "title": "Kervan Yolda Kaldı",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 191.6,
+      "sizeBytes": 4639103,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-033.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-033.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Aman yolcu, yol uzun\n\nKervan yolda kaldı, gece bastırdı\nYıldızlar uzak, ateşimiz söndü\nYolcular yorgun, develer bitkin\nSıla uzak, hasret içimizde\n\nKervan yolda kaldı\nVaramadık sılaya\nSabah ola, yol açıla\nKavuşalım sevdiklerimize\n\nBir yolcu türkü söyler usulca\nAnasını anlatır, köyünü anlatır\nHerkes susar, dinler, iç çeker\nHerkesin içinde bir sıla var\n\nKervan yolda kaldı\nVaramadık sılaya\nSabah ola, yol açıla\nKavuşalım sevdiklerimize\n\nSabah ola, yol açıla"
+    },
+    {
+      "id": "turku-034",
+      "title": "Sevdiğimi Eller Aldı",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 96,
+      "durationSec": 192.6,
+      "sizeBytes": 4659406,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-034.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-034.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Sevdiğimi eller aldı, duydum dün\nDüğünü varmış, davullar çalmış\nBen burada haber beklerken\nO başkasına gelin olmuş\n\nSevdiğimi eller aldı\nBeni dertlere saldı\nNe olurdu bir kez sorsaydı\nGönlüm kimde, kime yanardı\n\nBabası vermedi onu bana\n\"Fakir\" dedi, \"Evi yok\" dedi\nŞimdi zengin birine verdiler\nAma sevgi parayla alınmaz\n\nSevdiğimi eller aldı\nBeni dertlere saldı\nNe olurdu bir kez sorsaydı\nGönlüm kimde, kime yanardı\n\nMutlu olsun, ne diyeyim\nAma ben unutamam\n\nSevdiğimi eller aldı\nBeni dertlere saldı\nNe olurdu bir kez sorsaydı\nGönlüm kimde, kime yanardı\n\nBen unutamam"
+    },
+    {
+      "id": "turku-035",
+      "title": "Anam Yollara Bakar",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 90,
+      "durationSec": 194.2,
+      "sizeBytes": 4699586,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-035.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-035.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Her akşam anam kapıya çıkar\nYollara bakar, oğlunu bekler\nKomşular \"Gelir\" der, avutur\nAnam inanır, yine bekler\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nTelefonda \"İyiyim\" derim\nO \"Sen iyi ol, yeter\" der\nAma sesinden bilirim\nHer gece ağladığını\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nGeleceğim ana, bekle beni\nKapıda karşılayacağım seni\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nBekle beni, ana"
     }
   ]
 }
