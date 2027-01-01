@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T10:08:54+03:00",
+  "updated": "2027-01-01T14:40:43+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2535,6 +2535,48 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Her akşam anam kapıya çıkar\nYollara bakar, oğlunu bekler\nKomşular \"Gelir\" der, avutur\nAnam inanır, yine bekler\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nTelefonda \"İyiyim\" derim\nO \"Sen iyi ol, yeter\" der\nAma sesinden bilirim\nHer gece ağladığını\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nGeleceğim ana, bekle beni\nKapıda karşılayacağım seni\n\nAnam yollara bakar\nGözleri yaşlı, yüreği yanık\nAnam yollara bakar\nBen burada, gurbette, çaresiz\n\nBekle beni, ana"
+    },
+    {
+      "id": "turku-036",
+      "title": "Gönlüm Sılada Kaldı",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 88,
+      "durationSec": 193.5,
+      "sizeBytes": 4683838,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-036.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-036.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Bedenim burada, gurbet elde\nAma gönlüm sılada kaldı\nRüyalarımda köyümün yolları\nAnamın sesi, babamın ocağı\n\nGönlüm sılada kaldı\nBen burada yarım kaldım\nNe gülerim ne ağlarım\nİçimde bir hasret büyür\n\nBayram gelir, kimsem yok yanımda\nElimi öpecek bir büyük yok\nTelefonda bayramlaşırız\nSonra kapatırım, sessizce ağlarım\n\nGönlüm sılada kaldı\nBen burada yarım kaldım\nNe gülerim ne ağlarım\nİçimde bir hasret büyür\n\nBir gün dönerim sılaya\nGönlümü de alırım yanıma\n\nGönlüm sılada kaldı\nBen burada yarım kaldım\nNe gülerim ne ağlarım\nİçimde bir hasret büyür\n\nGönlüm sılada kaldı"
+    },
+    {
+      "id": "turku-037",
+      "title": "Kara Sevda Düştü Başıma",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 72,
+      "durationSec": 192.9,
+      "sizeBytes": 4665610,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-037.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-037.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Aman aman, kara sevda\n\nKara sevda düştü başıma\nDerman bulamadım yarama\nHekimler geldi, baktı, gitti\n\"Bu sevda\" dediler, \"geçmez\"\n\nKara sevda düştü başıma\nYaktı beni, kül eyledi\nNe gündüzüm gündüz\nNe gecem gece oldu\n\nYârim bilmez hâlimi\nGüler geçer karşıdan\nBir bakışı yeter bana\nBir ömür yanmaya\n\nKara sevda düştü başıma\nYaktı beni, kül eyledi\nNe gündüzüm gündüz\nNe gecem gece oldu\n\nAman kara sevda"
+    },
+    {
+      "id": "turku-038",
+      "title": "Köyün Çeşmesi Kurudu",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 88,
+      "durationSec": 195.1,
+      "sizeBytes": 4719400,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-038.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-038.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Köyün çeşmesi kurudu, su akmaz\nEskiden kızlar gelir, türkü söylerdi\nŞimdi taşları yosun tutmuş\nKimse gelmez, kimse içmez\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nOkulun bahçesinde otlar bitmiş\nÇocuk sesleri yok artık\nBen son kalanlardanım\nHer gün biraz daha yalnızım\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nBir gün dönerler mi bilmem\nBen beklerim burada\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nKöyümüz ıssız kaldı"
     }
   ]
 }
