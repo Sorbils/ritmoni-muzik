@@ -52,3 +52,53 @@ Ritmoni Android projemde (`com.sescep.app`, `v0.9.6`, `versionCode 17`, `minSdk 
 - 97 şarkıda `mood` alanı boş (`Dertli Rap`: 38, `Türkü`: 28, `Duygusal Pop`: 16, `Arabesk`: 7, `Arabesk Rap`: 3, `Hip-hop`: 3, `Pop`: 1, `Rap`: 1).
 Mevcut şemayı, `id`'leri ve `songs-v1` URL'lerini bozmadan bu eksik meta verileri doldur ve JSON doğrulaması yap.
 ```
+
+---
+
+## Faz 2 / İsteğe Bağlı Geliştirme Promptu (Önce Faz 1 Bitince)
+
+Faz 1 düzeltmeleri tamamlandıktan ve derleme yeşil geçtikten sonra aşağıdaki prompttan **istediğin maddeleri seçerek** (veya tamamını aşama aşama) uygulatabilirsin:
+
+```markdown
+Ritmoni Android projemde (`com.sescep.app`, v0.9.6) Faz 1 düzeltmeleri tamamlandı. Şimdi aşağıdaki Faz 2 / isteğe bağlı geliştirmeleri küçük, güvenli, test edilebilir adımlarla uygula.
+
+ÖNEMLİ: Şu özellikler projede ZATEN VAR — yeniden yazma, bozma ve mevcut yapıyı yeniden kullan:
+`gapless`, `playbackSpeed`, `preamp`, `BassBoost`/`Virtualizer`/`LoudnessEnhancer`, `fadeIn`/`fadeOut`, `sleep fade`, `M3U/M3U8` dışa aktarma, `CSV`, `QR`, `Wrapped`, çift şarkı bulucu, klasör filtreleme, `Wi-Fi only`, `USLT` (gömülü söz okuma), `APIC` (gömülü kapak), `batchTag`, `undo`, `collage` kapak, `Turkish` karakter eşleme, `hapticFeedback`, `swipe/drag`, `bookmark`, `ChorusDetector`, `math`/`snooze` alarm, `CommandButton`, `history`, `audiobook`, `bitDepth`/`sampleRate`, `lockscreen` ve yapay zeka açıklaması.
+
+Tam referans: https://github.com/Sorbils/ritmoni-muzik/blob/main/APK-INCELEME.md#7-ek-%C3%B6neriler--faz-2--i%CC%87ste%C4%9Fe-ba%C4%9Fl%C4%B1-yol-haritas%C4%B1
+
+### Faz 2A — Öncelikli Kalite ve Günlük Kullanım
+1. **Kuyruk ve kalınan yeri kalıcı kaydetme:** Uygulama kapatılıp açıldığında aktif kuyruk, shuffle durumu ve şarkıdaki tam saniyeyi geri yükle.
+2. **Çalma listesi ve kuyrukta sürükle–bırak sıralama (`reorder`).**
+3. **Yerel çökme/hata günlüğü:** Dışarı veri göndermeyen `UncaughtExceptionHandler` + Ayarlar'da *"Son hata günlüğünü kopyala/paylaş"* seçeneği.
+4. **Pil optimizasyonu / arka plan rehberi:** Xiaomi/Samsung/Huawei cihazlarda alarm ve çalmanın kapanmaması için `isIgnoringBatteryOptimizations` kontrolü + yönlendirme ekranı.
+5. **Üçüncü parti lisans dosyasını güncelle:** `assets/licenses/third_party_licenses.txt` içine eksik `OkHttp`, `Glance`, `DataStore`, `WorkManager` ve dış servis atıflarını ekle (veya `AboutLibraries` kur).
+6. **Baseline Profile (`baseline.prof`)** ekle ve release'te R8 `mapping.txt` arşivleme notu oluştur.
+7. **Gizlilik Politikası:** Uygulama içi bağlantı + tek sayfalık `PRIVACY.md` taslağı (izin amaçları + dış servis çağrıları).
+
+### Faz 2B — Ses, Alarm ve Arayüz İyileştirmeleri
+8. **Yavaşça yükselen alarm sesi (Gentle Wake)** (30–60 sn kademeli ses artışı; isteğe bağlı TTS saat anonsu).
+9. **A–B döngü**, **sessizliği atlama (`skipSilenceEnabled`)**, **sol–sağ kanal dengesi**, **LRC zaman ofseti (`-0.5s`/`+0.5s`)** ve **yerel söz düzenleme**.
+10. **Uzun kayıt/sesli kitapta (10+ dk) otomatik kaldığın yerden devam etme.**
+11. **AMOLED saf siyah tema (`#000000`)**, isteğe bağlı **Material You** (Android 12+ dinamik renk) ve **Battery Saver** modunda sade görselleştirici.
+12. **Uygulama kısayolları (`shortcuts.xml`)**, **Quick Settings kutucuğu (`TileService`)**, **widget `previewLayout`/`previewImage`** ve **`fontScale` (%130–%150) taşma kontrolü**.
+13. **Yazım hatasına toleranslı (fuzzy) arama** ve `feat.`/`&` sanatçı gruplama.
+
+### Faz 2C — Ritmoni Müzik (186 Şarkı), Büyüme ve Otomasyon
+14. **Toplu çevrimdışı indirme** (tür / liste + toplam boyut göstergesi).
+15. **Sonsuz çalma / "Benzerini Çal" radyosu** (`genre` + `mood` + `bpm`).
+16. **Mevcut `ChorusDetector` ile "15 sn Nakarat Önizleme"** keşfet modu.
+17. **Şarkı sözü paylaşım kartı** (kapak rengiyle Story/WhatsApp görseli).
+18. **`catalog.json` uyumlu opsiyonel alanlar:** `syncedLyrics`/`lrc`, `sha256`, `lang`, `addedAt`, `featured` ve "Bunu Gösterme" gizleme listesi.
+19. **Zaman bazlı akıllı listeler** (*uzun süredir çalmadığın favoriler*, *haftanın en çokları*, *geçen yıl bugün*).
+20. **Geliştirici / CI:** `debugImplementation` altında `LeakCanary` + `StrictMode` ve GitHub Actions CI (`test` + `lint` + `assembleRelease` boyut kontrolü).
+
+### Uzun Vadeli (İsteğe Bağlı)
+- GitHub Pages paylaşılabilir şarkı oynatıcı + App Link, Google Drive (`drive.file`)/WebDAV kişisel bulut yedeği, ListenBrainz scrobbling, AutoEQ/parametrik EQ, ayrı `pitch` ayarı, sesli arama, tablet/katlanabilir `NavigationRail` düzeni, `values-en` İngilizce arayüz, Wear OS, Chromecast, sürüş modu, kulaklık tuşu özelleştirme.
+
+### Çıktı Kuralları
+- Önce hangi maddeleri uygulayacağını planla, her maddeyi ayrı küçük commit/diff hâlinde yap.
+- Mevcut `catalog.json` şeması ve kullanıcı verileriyle geriye dönük uyumluluğu bozma.
+- `com.sescep.app` paket adını **ben açıkça onaylamadan değiştirme**.
+- Sonunda derleme, test ve yeni APK boyut özetini paylaş.
+```
