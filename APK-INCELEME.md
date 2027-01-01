@@ -92,3 +92,61 @@ Uygulamada `SesCepUserAgent` sınıfı mevcut olmasına rağmen birden fazla mod
 - [ ] `UpdateManifestLogic` içinde indirme/manifest URL'si için `https://` zorunluluğunu ve gerekirse APK imza kontrolünü doğrulayın.
 - [ ] `catalog.json` içinde `pop-000`, `rap-000`, `turku-000` için eksik `lyrics`/`bpm` alanlarını ve isteğe bağlı olarak 97 şarkının `mood` alanlarını doldurun.
 - [ ] Son kullanıcı dağıtımı için release keystore ile imzalanmış `release` APK/AAB üretin.
+
+## 7. Ek Öneriler — Faz 2 / İsteğe Bağlı Yol Haritası
+
+> APK taramasında **zaten mevcut olduğu doğrulanan** özellikler (tekrar yazılmaması için): `gapless`, `playbackSpeed`, `preamp`, `BassBoost`/`Virtualizer`/`LoudnessEnhancer`, `fadeIn`/`fadeOut`, `sleep fade`, `M3U/M3U8` dışa aktarma, `CSV`, `QR`, `Wrapped`/özet, çift şarkı bulucu, klasör gizleme/filtreleme, `Wi-Fi only`, `USLT` (gömülü söz okuma), `APIC` (gömülü kapak), `batchTag`, `undo` (`geri al`), `collage` liste kapağı, `Turkish` karakter eşleme, `hapticFeedback`, `swipe/drag`, `bookmark`, `chorus` (`ChorusDetector`), `math`/`snooze` alarm, `CommandButton`, `history`, `audiobook`, `bitDepth`/`sampleRate`, `lockscreen` ve `yapay zeka` açıklaması.
+
+Aşağıdaki maddeler APK ve `catalog.json` incelemelerinde **henüz yer almadığı doğrulanan** isteğe bağlı geliştirmelerdir:
+
+### A. Altyapı, Gizlilik ve Yayın Kalitesi
+* **Yerel çökme / hata günlüğü:** `Crashlytics`, `Sentry` veya özel `UncaughtExceptionHandler` yok. Dışarıya veri göndermeyen yerel *"Son hata günlüğünü kopyala / paylaş"* ekranı eklenebilir.
+* **Üçüncü parti lisans dosyasını güncelle:** `assets/licenses/third_party_licenses.txt` içinde `Media3`, `Coil` ve `Compose` var; ancak `OkHttp`, `Glance`, `DataStore`, `WorkManager` ve dış servis atıfları (`LrcLib`, `MusicBrainz`, `Internet Archive`, `ccMixter`, `Wikimedia`) eksik. `AboutLibraries` gibi otomatik bir araçla güncellenebilir.
+* **Baseline Profile (`baseline.prof`):** `profileinstaller` dahil ama özel `baseline.prof` dosyası yok. Compose ilk açılış ve kaydırma performansını artırır.
+* **Gizlilik Politikası ekranı / sayfası:** APK'da gizlilik politikası ekranı veya bağlantısı görünmüyor. Dış servis çağrıları ve izin amaçlarını açıklayan tek sayfalık `PRIVACY.md` / GitHub Pages metni (Google Play için de zorunludur).
+* **Pil kısıtlaması / arka plan rehberi:** `isIgnoringBatteryOptimizations` kontrolü yok. Özellikle Xiaomi/Redmi/POCO, Samsung ve Huawei cihazlarda alarm ve arka plan çalmanın kapanmaması için Ayarlar'da tek dokunuşlu kontrol ekranı.
+* **Paket adı kararı (`com.sescep.app`):** Uygulama **henüz Google Play'de yayınlanmadıysa** kalıcı bir `applicationId`'ye (`com.ritmoni.app` gibi) geçilebilir. *(Play'e yüklendiyse değiştirilmemelidir.)*
+
+### B. Oynatıcı, Liste, Alarm ve Ses Deneyimi
+* **Kuyruk ve kalınan yeri kalıcı kaydetme:** Uygulama kapatılıp/öldürülüp açıldığında aktif kuyruk, karışık çalma modu ve şarkı içindeki tam saniyenin geri yüklenmesi.
+* **Çalma listesinde sürükle–bırak sıralama:** Listelerde ve aktif sırada şarkıları parmakla taşıyarak sıralama (`reorder` / `moveItem`).
+* **A–B döngü (tekrar):** Şarkının belirli bir aralığını işaretleyip döngüde çalma.
+* **Yavaşça yükselen alarm sesi (Gentle Wake):** Alarm sesinin 30–60 saniyede kademeli yükselmesi; isteğe bağlı `TextToSpeech` ile saat anonsu.
+* **Parça bazlı otomatik kaldığın yer:** Uzun kayıt/sesli kitap/mix'lerde (ör. 10+ dk) manuel yer imi koymadan son saniyeden devam ettirme.
+* **LRC zaman kaydırma ve söz düzenleme:** Senkron söz için `-0.5s` / `+0.5s` ofset ayarı ve yerel söz düzeltme/kaydetme.
+* **Sol–sağ kanal dengesi (Stereo Balance):** Tek kulaklık veya işitme farkı için erişilebilirlik ayarı.
+* **Sessizliği atlama (`Skip Silence`):** Media3 `skipSilenceEnabled` desteği (sesli kitap/podcast için).
+* **Hızdan bağımsız ton/perde (`Pitch`) ayarı:** Enstrüman/şarkı pratiği için perdeyi ayrı değiştirme.
+* **Hazır kulaklık EQ profilleri (AutoEQ / Parametrik EQ):** Mevcut `DeviceEqProfileRouter` üstüne kulaklık modeli düzeltme profilleri.
+* **Kilit ekranı / Android Auto özel butonları:** Mevcut `CommandButton` yapısıyla *Favori* ve *Karıştır* aksiyonlarının bildirimde ve Android Auto'da erişilebilirliğinin doğrulanması.
+
+### C. *Ritmoni Müzik* (186 Şarkı), Keşfet ve Büyüme
+* **Toplu çevrimdışı indirme:** Tür veya çalma listesini tek tıkla çevrimdışı indirme + toplam alan göstergesi.
+* **Sonsuz çalma / "Benzerini Çal" radyosu:** Liste bittiğinde `genre`, `mood` ve yakın `bpm` ile otomatik devam etme.
+* **Nakaratla hızlı keşfetme ("15 sn Önizleme"):** Mevcut `ChorusDetector` ile şarkıların nakarat bölümünden kısa önizleme çalma.
+* **Şarkı sözü paylaşım kartı:** Seçilen 2–4 satır sözü kapak renkleriyle görsel kart (WhatsApp/Story) olarak paylaşma.
+* **Paylaşılabilir şarkı linki + web oynatıcı:** GitHub Pages üzerinden tek sayfalık hafif oynatıcı + Android App Link.
+* **`catalog.json` şema eklemeleri:** Zaman senkronlu söz (`lrc`/`syncedLyrics`), dosya doğrulama (`sha256`), dil (`lang: "tr"`), vitrin/tarih (`addedAt`, `featured`).
+* **Beğenmediğini gizle ("Bunu Gösterme"):** İstenmeyen tür veya şarkıları keşfet ve radyodan çıkarma.
+* **Zaman bazlı akıllı listeler:** *"Uzun süredir çalmadığın favoriler"*, *"Geçen yıl bugün"*, *"Bu hafta en çok dinlediklerin"*.
+* **AI müzik rozeti & SynthID notu:** Şarkı detayında `aiGenerated` / `Google Flow Music` ve *"ticari olmayan kullanım"* bilgisinin net rozet olarak gösterilmesi.
+
+### D. Arayüz, Erişilebilirlik, Arama ve Platform
+* **AMOLED saf siyah tema:** `#000000` arka plan seçeneği (koyu temanın yanında).
+* **Material You (dinamik renk) seçeneği:** Android 12+ için `dynamicDarkColorScheme` / `dynamicLightColorScheme`.
+* **Düşük pilde görselleştiriciyi sadeleştirme:** `Battery Saver` modunda animasyon/görselleştirici FPS'ini düşürme.
+* **Tablet / katlanabilir ekran düzeni:** `WindowSizeClass`, `NavigationRail` ve iki bölmeli görünüm.
+* **Büyük sistem yazı tipi (`fontScale`) uyumu:** `%130–%150` yazı ölçeğinde `FloatingGlassBottomBar`, çalar ve widget taşma testi.
+* **Yazım hatasına toleranslı (fuzzy) arama ve `feat.` gruplama:** Türkçe karakter eşlemenin üstüne 1–2 harf hata toleransı ve ortak sanatçı birleştirme.
+* **Sesli arama:** Tek elle / araçta kullanım için mikrofonlu arama (`RecognizerIntent` / `SpeechRecognizer`).
+* **Uygulama kısayolları (`shortcuts.xml`) ve Quick Settings kutucuğu (`TileService`):** İkona uzun basma kısayolları ve bildirim panelinden hızlı kontrol.
+* **Widget önizleme (`previewLayout`/`previewImage`):** `appwidget_info_4x1.xml` ve `4x2` için seçici önizlemesi.
+* **Sürüş modu, İngilizce arayüz (`values-en`), Wear OS, Chromecast:** Uzun vadeli genişleme fikirleri.
+* **Kulaklık tuşu özelleştirme:** Çift/üçlü tıklama ile favoriye ekleme, geri sarma veya uyku zamanlayıcısı uzatma.
+
+### E. Yedekleme, Entegrasyon ve Geliştirici Otomasyonu
+* **İsteğe bağlı kişisel bulut yedeği (`drive.file` / WebDAV) & tek tıkla yedek paylaş/içe aktar:** Cihaz değiştirirken kayıpsız taşıma.
+* **ListenBrainz / Last.fm scrobbling:** Dinleme geçmişini senkronlama.
+* **GitHub Actions CI:** Her push/PR'da `test`, `lint`, `release` derleme ve APK boyut/izin kontrolü.
+* **`LeakCanary` + `StrictMode` (`debugImplementation`):** Bellek sızıntısı ve ana thread disk/ağ uyarılarını erken yakalama.
+* **R8 `mapping.txt` arşivleme:** Her release sürümüyle birlikte çökme izi çözme dosyasını saklama.
