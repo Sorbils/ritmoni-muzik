@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01T14:40:43+03:00",
+  "updated": "2027-01-01T17:11:50+03:00",
   "songs": [
     {
       "id": "akustik-001",
@@ -2577,6 +2577,34 @@
       "aiGenerated": true,
       "generator": "Google Flow Music",
       "lyrics": "Köyün çeşmesi kurudu, su akmaz\nEskiden kızlar gelir, türkü söylerdi\nŞimdi taşları yosun tutmuş\nKimse gelmez, kimse içmez\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nOkulun bahçesinde otlar bitmiş\nÇocuk sesleri yok artık\nBen son kalanlardanım\nHer gün biraz daha yalnızım\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nBir gün dönerler mi bilmem\nBen beklerim burada\n\nKöyün çeşmesi kurudu\nKöyümüz ıssız kaldı\nGöçenler geri dönmedi\nEvler boş, ocaklar söndü\n\nKöyümüz ıssız kaldı"
+    },
+    {
+      "id": "turku-039",
+      "title": "Yârimin Yolu Uzun",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 90,
+      "durationSec": 191.8,
+      "sizeBytes": 4641491,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-039.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-039.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Yârimin yolu uzun, gelmez bilirim\nAma ben beklerim, sabrederim\nHer sabah bakarım o patikaya\nBelki bugün gelir, kim bilir\n\nYârimin yolu uzun\nBenim sabrım daha uzun\nGelse de gelmese de\nSevdam hiç bitmez\n\nDağlar aşar, dereler geçer\nYorulur belki, dinlenir\nBen burada dua ederim\nYolu açık olsun yârimin\n\nYârimin yolu uzun\nBenim sabrım daha uzun\nGelse de gelmese de\nSevdam hiç bitmez\n\nYol uzun, ömür kısa\nAma sevdam ikisinden de uzun\n\nYârimin yolu uzun\nBenim sabrım daha uzun\nGelse de gelmese de\nSevdam hiç bitmez\n\nSevdam hiç bitmez"
+    },
+    {
+      "id": "turku-040",
+      "title": "Anamın Ak Saçları",
+      "genre": "Türkü",
+      "mood": null,
+      "bpm": 86,
+      "durationSec": 192.5,
+      "sizeBytes": 4657120,
+      "url": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-040.mp3",
+      "coverUrl": "https://github.com/Sorbils/ritmoni-muzik/releases/download/songs-v1/turku-040.jpg",
+      "aiGenerated": true,
+      "generator": "Google Flow Music",
+      "lyrics": "Anamın saçları ağardı artık\nHer teli bir dert, bir yıl demek\nBizi büyütürken gençliğini verdi\nŞimdi biz büyüdük, o yaşlandı\n\nAnamın ak saçları\nÖmrünün izleri\nHer telinde bir dua\nHer telinde bir sevgi\n\nEllerini tutarım, öperim\n\"Kızım\" der, gülümser\nGözlerinin kenarında çizgiler\nHer biri bizim için çekilmiş\n\nAnamın ak saçları\nÖmrünün izleri\nHer telinde bir dua\nHer telinde bir sevgi\n\nAna, sen hep genç kal\nBenim gözümde hep öylesin\n\nAnamın ak saçları\nÖmrünün izleri\nHer telinde bir dua\nHer telinde bir sevgi\n\nAna, canım ana"
     }
   ]
 }
